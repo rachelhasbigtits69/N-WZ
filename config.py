@@ -45,6 +45,7 @@ CLEAN_LOG_MSG = False
 
 # Disable feature surfaces
 DISABLE_TORRENTS = False
+DISABLE_QBIT = True  # False re-enables qbmirror/qbleech/search (more RAM)
 DISABLE_LEECH = False
 DISABLE_BULK = False
 DISABLE_MULTI = False
@@ -58,7 +59,7 @@ USER_TIME_INTERVAL = 0
 VERIFY_TIMEOUT = 0
 
 # Task size limits in GB (0 = unlimited)
-DIRECT_LIMIT = 0
+DIRECT_LIMIT = 0.7  # GB, fits a 1 GB disk
 MEGA_LIMIT = 0
 TORRENT_LIMIT = 0
 GDRIVE_LIMIT = 0  # download + upload
@@ -68,14 +69,14 @@ JD_LIMIT = 0
 YTDLP_LIMIT = 0
 PLAYLIST_LIMIT = 0
 LEECH_LIMIT = 0
-EXTRACT_LIMIT = 0
-ARCHIVE_LIMIT = 0
+EXTRACT_LIMIT = 0.35  # GB, fits a 1 GB disk
+ARCHIVE_LIMIT = 0.35  # GB, fits a 1 GB disk
 STORAGE_LIMIT = 0  # min free disk GB
 
 # Queueing (0 = no cap)
-QUEUE_ALL = 0
-QUEUE_DOWNLOAD = 0
-QUEUE_UPLOAD = 0
+QUEUE_ALL = 1
+QUEUE_DOWNLOAD = 1
+QUEUE_UPLOAD = 1
 
 # Filename rules
 MIRROR_PREFIX = ""
@@ -194,6 +195,6 @@ SEARCH_PLUGINS = [
 # Self-update
 UPSTREAM_REPO = "https://github.com/rachelhasbigtits69/N-WZ"
 UPSTREAM_BRANCH = "master"
-AUTO_UPDATE = True
+AUTO_UPDATE = False  # True overwrites local changes with UPSTREAM_REPO
 UPDATE_PKGS = False
 UPGRADE_PACKAGES = False
