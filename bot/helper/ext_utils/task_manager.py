@@ -172,10 +172,7 @@ async def start_from_queued():
 
 
 async def limit_checker(listener, yt_playlist=0):
-    if await CustomFilters.sudo("", listener.message):
-        LOGGER.info("SUDO User. Skipping Size Limit...")
-        return
-
+    # Size limits apply to the owner too: the container disk is small
     user_id, size = listener.user_id, listener.size
 
     async def recurr_limits(limits):
@@ -210,7 +207,7 @@ async def limit_checker(listener, yt_playlist=0):
         (listener.is_rclone or (not listener.is_leech and not is_gdrive_id(listener.up_dest) and listener.up_dest), "RCLONE_LIMIT", "RClone"),
         (listener.is_ytdlp, "YTDLP_LIMIT", "YT-DLP"),
         (bool(yt_playlist), "PLAYLIST_LIMIT", "Playlist"),
-        (True, "DIRECT_LIMIT", "Direct"),
+        (not listener.is_clone, "DIRECT_LIMIT", "Direct"),
     ]
     limit_exceeded = await recurr_limits(limits)
     daily_task_ok = True

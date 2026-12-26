@@ -9,10 +9,19 @@ from bot.helper.ext_utils.help_messages import get_bot_commands
 from bot.helper.telegram_helper.bot_commands import BotCommands
 from bot.helper.telegram_helper.filters import CustomFilters
 from bot.modules import *
+from bot.modules.stream_leech import cancel_stream_leech, stream_leech
 from bot.core.tg_client import TgClient
 
 
 def add_handlers():
+    for cmd, func in (("sleech", stream_leech), ("cancelsleech", cancel_stream_leech)):
+        TgClient.bot.add_handler(
+            MessageHandler(
+                func,
+                filters=command(f"{cmd}{Config.CMD_SUFFIX}", case_sensitive=True)
+                & CustomFilters.sudo,
+            )
+        )
     TgClient.bot.add_handler(
         MessageHandler(
             authorize,
@@ -439,4 +448,9 @@ def add_handlers():
                     BotCommand(f"{cmd.lower()}{Config.CMD_SUFFIX}", description)
                 )
 
-        TgClient.bot.set_bot_commands(telegram_commands)
+        telegram_commands += [
+            BotCommand(f"sleech{Config.CMD_SUFFIX}", "Stream leech link/magnet/torrent"),
+            BotCommand(f"cancelsleech{Config.CMD_SUFFIX}", "Cancel stream leech"),
+        ]
+
+        TgClient.bot.set_bot_commands(telegram_commands[:100])
