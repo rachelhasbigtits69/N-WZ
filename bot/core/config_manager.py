@@ -24,6 +24,7 @@ class Config:
     REAL_DEBRID_API = ""
     GDTOT_CRYPT = ""
     JIODRIVE_TOKEN = ""
+    DISABLE_QBIT = True
     DISABLE_TORRENTS = False
     DISABLE_LEECH = False
     DISABLE_BULK = False

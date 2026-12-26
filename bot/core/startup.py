@@ -62,6 +62,8 @@ async def _ensure_qbit_web_password(bot_id=None):
 
 
 async def update_qb_options():
+    if not TorrentManager.qbittorrent:
+        return
     LOGGER.info("Get qBittorrent options from server")
     if not qbit_options:
         if not TorrentManager.qbittorrent:
@@ -302,7 +304,10 @@ async def save_settings():
         await database.db.settings.aria2c.update_one(
             {"_id": TgClient.ID}, {"$set": aria2_options}, upsert=True
         )
-    if await database.db.settings.qbittorrent.find_one({"_id": TgClient.ID}) is None:
+    if (
+        TorrentManager.qbittorrent
+        and await database.db.settings.qbittorrent.find_one({"_id": TgClient.ID}) is None
+    ):
         await database.save_qbit_settings()
 
 
@@ -392,10 +397,10 @@ async def load_configurations():
     aria2_cmd = (
         f"{BinConfig.ARIA2_NAME} --allow-overwrite=true --auto-file-renaming=true "
         f"--bt-enable-lpd=true --bt-detach-seed-only=true --bt-remove-unselected-file=true "
-        f"--bt-max-peers=0 --enable-rpc=true --rpc-listen-port=6800 --rpc-listen-all=true --rpc-max-request-size=1024M "
-        f"--max-connection-per-server=10 --max-concurrent-downloads=1000 --split=10 "
+        f"--bt-max-peers=30 --enable-rpc=true --rpc-listen-port=6800 --rpc-listen-all=false --rpc-max-request-size=8M "
+        f"--max-connection-per-server=4 --max-concurrent-downloads=3 --split=4 "
         f"--seed-ratio=0 --check-integrity=true --continue=true --daemon=true "
-        f"--disk-cache=40M --force-save=true --min-split-size=10M --follow-torrent=mem "
+        f"--disk-cache=4M --file-allocation=none --force-save=true --min-split-size=10M --follow-torrent=mem "
         f"--check-certificate=false --optimize-concurrent-downloads=true "
         f"--http-accept-gzip=true --max-file-not-found=0 --max-tries=20 "
         f"--peer-id-prefix=-qB4520- --reuse-uri=true --content-disposition-default-utf8=true "
@@ -405,9 +410,11 @@ async def load_configurations():
     await (await create_subprocess_shell(aria2_cmd)).wait()
 
     PORT = getenv("PORT", "") or Config.BASE_URL_PORT
+    if str(PORT) in ("6800", "8090"):  # reserved for aria2 / qBittorrent
+        PORT = 7860
     if PORT:
         await create_subprocess_shell(
-            f"gunicorn -k uvicorn.workers.UvicornWorker -w 1 web.wserver:app --bind 0.0.0.0:{PORT}"
+            f"uvicorn web.wserver:app --host 0.0.0.0 --port {PORT} --no-access-log"
         )
         await create_subprocess_shell("python3 cron_boot.py")
 
@@ -446,8 +453,8 @@ async def load_configurations():
     await TorrentManager.initiate()
     LOGGER.info("TorrentManager initialized successfully")
 
-    if Config.DISABLE_TORRENTS:
-        LOGGER.info("Torrents are disabled. Skipping qBittorrent initialization.")
+    if not TorrentManager.qbittorrent:
+        LOGGER.info("Skipping qBittorrent initialization.")
     else:
         try:
             await _ensure_qbit_web_password(TgClient.ID)

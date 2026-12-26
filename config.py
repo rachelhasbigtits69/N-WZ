@@ -45,6 +45,7 @@ CLEAN_LOG_MSG = False
 
 # Disable feature surfaces
 DISABLE_TORRENTS = False
+DISABLE_QBIT = True  # False re-enables qbmirror/qbleech/search (more RAM)
 DISABLE_LEECH = False
 DISABLE_BULK = False
 DISABLE_MULTI = False
@@ -73,9 +74,9 @@ ARCHIVE_LIMIT = 0
 STORAGE_LIMIT = 0  # min free disk GB
 
 # Queueing (0 = no cap)
-QUEUE_ALL = 0
-QUEUE_DOWNLOAD = 0
-QUEUE_UPLOAD = 0
+QUEUE_ALL = 2
+QUEUE_DOWNLOAD = 1
+QUEUE_UPLOAD = 1
 
 # Filename rules
 MIRROR_PREFIX = ""
@@ -194,6 +195,6 @@ SEARCH_PLUGINS = [
 # Self-update
 UPSTREAM_REPO = "https://github.com/rachelhasbigtits69/N-WZ"
 UPSTREAM_BRANCH = "master"
-AUTO_UPDATE = True
+AUTO_UPDATE = False  # True overwrites local changes with UPSTREAM_REPO
 UPDATE_PKGS = False
 UPGRADE_PACKAGES = False
