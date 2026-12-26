@@ -1,4 +1,4 @@
-name: Unzip and Commit
+name: Unzip and Commit to New Branch
 on:
   push:
     paths:
@@ -11,16 +11,21 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v4
+
+      - name: Create and switch to new branch
+        run: git checkout -b extracted-files
+
       - name: Extract ZIP and clean up
         run: |
           for z in *.zip; do
             unzip -o "$z"
             rm "$z"
           done
-      - name: Commit extracted files
+
+      - name: Commit and push to new branch
         run: |
           git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git config user.email "github-actions[bot]@https://github.com"
           git add .
           git commit -m "Unzip archive contents"
-          git push
+          git push -u origin extracted-files
