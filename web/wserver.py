@@ -68,13 +68,17 @@ SERVICES = {
 async def lifespan(app: FastAPI):
     global aria2, qbittorrent, proxy_session
     aria2 = Aria2HttpClient("http://localhost:6800/jsonrpc")
-    qbittorrent = await create_client(
-        SERVICES["qbit"]["url"].rstrip("/") + "/api/v2/"
-    )
+    try:
+        qbittorrent = await create_client(
+            SERVICES["qbit"]["url"].rstrip("/") + "/api/v2/"
+        )
+    except Exception:
+        qbittorrent = None  # qBittorrent is disabled
     proxy_session = ClientSession(auto_decompress=True)
     yield
     await aria2.close()
-    await qbittorrent.close()
+    if qbittorrent is not None:
+        await qbittorrent.close()
     if proxy_session is not None:
         await proxy_session.close()
 

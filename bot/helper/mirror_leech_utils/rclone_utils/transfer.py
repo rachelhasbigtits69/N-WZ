@@ -190,7 +190,7 @@ class RcloneTransferHelper:
                 (
                     "--drive-acknowledge-abuse",
                     "--drive-chunk-size",
-                    "128M",
+                    "16M",
                     "--tpslimit",
                     "1",
                     "--tpslimit-burst",
@@ -473,7 +473,10 @@ class RcloneTransferHelper:
         cmd = [
             BinConfig.RCLONE_NAME,
             method,
-            "--fast-list",
+            "--buffer-size=0",
+            "--use-mmap",
+            "--transfers=1",
+            "--checkers=2",
             "--config",
             config_path,
             "-P",
