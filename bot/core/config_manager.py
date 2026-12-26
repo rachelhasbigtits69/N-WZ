@@ -24,6 +24,7 @@ class Config:
     REAL_DEBRID_API = ""
     GDTOT_CRYPT = ""
     JIODRIVE_TOKEN = ""
+    DISABLE_QBIT = True
     DISABLE_TORRENTS = False
     DISABLE_LEECH = False
     DISABLE_BULK = False
@@ -59,7 +60,7 @@ class Config:
     MEGA_ENABLED = True
     TERABOX_ENABLED = True
     TERABOX_UPLOAD_PATH = ""
-    DIRECT_LIMIT = 0
+    DIRECT_LIMIT = 0.0
     MEGA_LIMIT = 0
     TERABOX_LIMIT = 0
     TORRENT_LIMIT = 0
@@ -73,8 +74,8 @@ class Config:
     DAILY_TASK_LIMIT = 0
     DAILY_MIRROR_LIMIT = 0
     DAILY_LEECH_LIMIT = 0
-    EXTRACT_LIMIT = 0
-    ARCHIVE_LIMIT = 0
+    EXTRACT_LIMIT = 0.0
+    ARCHIVE_LIMIT = 0.0
     STORAGE_LIMIT = 0
     LEECH_DUMP_CHAT = ""
     LINKS_LOG_ID = ""

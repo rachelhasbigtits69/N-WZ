@@ -1,8 +1,9 @@
 # This file is a part of NEO-WZML (github.com/irisXDR/NEO-WZML)
 
-from asyncio import TimeoutError, gather
+from asyncio import TimeoutError, create_subprocess_exec, gather
 from contextlib import suppress
 from inspect import iscoroutinefunction
+from os import getcwd
 from pathlib import Path
 
 from aioaria2 import Aria2WebsocketClient
@@ -16,7 +17,7 @@ from tenacity import (
 )
 
 from bot import LOGGER, aria2_options
-from bot.core.config_manager import Config
+from bot.core.config_manager import BinConfig, Config
 
 
 def wrap_with_retry(obj, max_retries=3):
@@ -50,13 +51,14 @@ class TorrentManager:
             cls.aria2 = await Aria2WebsocketClient.new("http://localhost:6800/jsonrpc")
             LOGGER.info("Aria2 initialized successfully.")
 
-            if Config.DISABLE_TORRENTS:
-                LOGGER.info("Torrents are disabled.")
+            if Config.DISABLE_TORRENTS or Config.DISABLE_QBIT:
+                LOGGER.info("qBittorrent is disabled.")
                 return
 
-            from time import time as current_time
-            from bot import qb_start_time
-            LOGGER.info(f"Connecting qBittorrent ({current_time() - qb_start_time:.2f}s since start)")
+            proc = await create_subprocess_exec(
+                BinConfig.QBIT_NAME, "-d", f"--profile={getcwd()}"
+            )
+            await proc.wait()
             cls.qbittorrent = wrap_with_retry(
                 await create_client("http://localhost:8090/api/v2/")
             )

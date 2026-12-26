@@ -212,7 +212,7 @@ async def confirm_restart(_, query):
             "pkill",
             "-9",
             "-f",
-            f"gunicorn|{BinConfig.ARIA2_NAME}|{BinConfig.QBIT_NAME}|"
+            f"web.wserver|{BinConfig.ARIA2_NAME}|{BinConfig.QBIT_NAME}|"
             f"{BinConfig.FFMPEG_NAME}|{BinConfig.RCLONE_NAME}|"
             f"JDownloader\\.jar|7z|split",
         )

@@ -106,7 +106,7 @@ async def _restart_web_server():
     """
     try:
         await (
-            await create_subprocess_exec("pkill", "-9", "-f", "gunicorn")
+            await create_subprocess_exec("pkill", "-9", "-f", "web.wserver")
         ).wait()
     except Exception as e:
         LOGGER.warning(f"_restart_web_server: pkill failed: {e}")
@@ -117,8 +117,8 @@ async def _restart_web_server():
             port = 80
         try:
             await create_subprocess_shell(
-                "gunicorn -k uvicorn.workers.UvicornWorker -w 1 "
-                f"web.wserver:app --bind 0.0.0.0:{port}"
+                "uvicorn web.wserver:app --no-access-log "
+                f"--host 0.0.0.0 --port {port}"
             )
             LOGGER.info(f"gunicorn restarted on port {port} for BASE_URL={Config.BASE_URL!r}")
         except Exception as e:
@@ -137,7 +137,8 @@ async def get_buttons(key=None, edit_type=None, edit_mode=False, message=None):
         buttons.data_button("Config Variables", "botset var")
         buttons.data_button("JDownloader Sync", "botset syncjd")
         buttons.data_button("Private Files", "botset private open")
-        buttons.data_button("Qbit Settings", "botset qbit")
+        if TorrentManager.qbittorrent:
+            buttons.data_button("Qbit Settings", "botset qbit")
         buttons.data_button("Universal Tasks", "botset universal")
         buttons.data_button("Close", "botset close")
         msg = '<blockquote><b><i>Bot Settings:</i></b></blockquote>'

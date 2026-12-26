@@ -48,8 +48,8 @@ def _get_hash_magnet(mgt: str):
 
 
 async def add_qb_torrent(listener, path, ratio, seed_time):
-    if Config.DISABLE_TORRENTS:
-        await listener.on_download_error("Torrents are disabled in the configuration.")
+    if Config.DISABLE_TORRENTS or not TorrentManager.qbittorrent:
+        await listener.on_download_error("qBittorrent is disabled. Use mirror or leech instead.")
         return
 
     try:
