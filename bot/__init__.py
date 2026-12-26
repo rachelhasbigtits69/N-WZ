@@ -48,7 +48,7 @@ basicConfig(
 
 LOGGER = getLogger(__name__)
 cpu_no = cpu_count()
-threads = max(1, cpu_no // 2)
+threads = 1  # fewer FFmpeg threads = less RAM
 cores = ",".join(str(i) for i in range(threads))
 
 bot_cache = {}
@@ -101,19 +101,7 @@ categories_dict = {}
 extra_buttons = {}
 shorteners_list = []
 
-try:
-    srun([BinConfig.QBIT_NAME, "-d", f"--profile={getcwd()}"], check=False)
-    qb_start_time = time()
-    LOGGER.info(f"qBittorrent process started: {BinConfig.QBIT_NAME}")
-except FileNotFoundError:
-    qb_start_time = 0
-    LOGGER.error(
-        f"qBittorrent binary not found: {BinConfig.QBIT_NAME}. "
-        "qBittorrent features will be unavailable until installed."
-    )
-except Exception as e:
-    qb_start_time = 0
-    LOGGER.error(f"Failed to start qBittorrent ({BinConfig.QBIT_NAME}): {e}")
+qb_start_time = 0
 
 async def load_v15_configs():
     from aiofiles import open as aiopen
