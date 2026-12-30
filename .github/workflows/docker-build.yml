@@ -3,10 +3,10 @@ name: Build and Push Docker Image
 on:
   push:
     branches:
-      - main
+      - render
   pull_request:
     branches:
-      - main
+      - render
 
 jobs:
   build-and-push:
@@ -36,8 +36,8 @@ jobs:
           file: ./Dockerfile
           push: true
           tags: |
-            ${{ secrets.DOCKERHUB_USERNAME }}/myapp:latest
-            ${{ secrets.DOCKERHUB_USERNAME }}/myapp:${{ github.sha }}
+            ${{ secrets.DOCKERHUB_USERNAME }}/nwz:render
+            ${{ secrets.DOCKERHUB_USERNAME }}/nwz:30dec
           cache-from: type=gha
           cache-to: type=gha,mode=max
           
