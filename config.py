@@ -5,7 +5,7 @@
 # UPSTREAM_REPO, UPSTREAM_BRANCH, AUTO_UPDATE and UPDATE_PKGS may also be set via env vars.
 
 # REQUIRED
-BOT_TOKEN = "5034144892:AAFM842reMevhgzdAt4Ms8gLCMXmri9nlbU"
+BOT_TOKEN = "5079545449:AAG5EcpNxN8-dfS1TC-2P3L1AXwXTekoI0g"
 OWNER_ID = 680745190
 TELEGRAM_API = 2175637
 TELEGRAM_HASH = "3768f77fa58f2ac3ab5e72f7bfa6df34"
@@ -59,7 +59,7 @@ USER_TIME_INTERVAL = 0
 VERIFY_TIMEOUT = 0
 
 # Task size limits in GB (0 = unlimited)
-DIRECT_LIMIT = 0.7  # GB, fits a 1 GB disk
+DIRECT_LIMIT = 0  # GB, fits a 1 GB disk
 MEGA_LIMIT = 0
 TORRENT_LIMIT = 0
 GDRIVE_LIMIT = 0  # download + upload
@@ -69,8 +69,8 @@ JD_LIMIT = 0
 YTDLP_LIMIT = 0
 PLAYLIST_LIMIT = 0
 LEECH_LIMIT = 0
-EXTRACT_LIMIT = 0.35  # GB, fits a 1 GB disk
-ARCHIVE_LIMIT = 0.35  # GB, fits a 1 GB disk
+EXTRACT_LIMIT = 0  # GB, fits a 1 GB disk
+ARCHIVE_LIMIT = 0  # GB, fits a 1 GB disk
 STORAGE_LIMIT = 0  # min free disk GB
 
 # Queueing (0 = no cap)
@@ -119,7 +119,7 @@ HELPER_TOKENS = ""
 # Mega
 MEGA_EMAIL = ""
 MEGA_PASSWORD = ""
-MEGA_ENABLED = True
+MEGA_ENABLED = False
 
 # JDownloader
 JD_EMAIL = ""
@@ -194,7 +194,7 @@ SEARCH_PLUGINS = [
 
 # Self-update
 UPSTREAM_REPO = "https://github.com/rachelhasbigtits69/N-WZ"
-UPSTREAM_BRANCH = "master"
-AUTO_UPDATE = False  # True overwrites local changes with UPSTREAM_REPO
+UPSTREAM_BRANCH = "render"
+AUTO_UPDATE = True # True overwrites local changes with UPSTREAM_REPO
 UPDATE_PKGS = False
 UPGRADE_PACKAGES = False
