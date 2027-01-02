@@ -1,4 +1,5 @@
 name: Unzip and Commit to New Branch
+
 on:
   push:
     paths:
@@ -9,23 +10,34 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
+
     steps:
       - uses: actions/checkout@v4
 
       - name: Create and switch to new branch
-        run: git checkout -b extracted-files
+        run: |
+          git checkout -B extracted-files
 
-      - name: Extract ZIP and clean up
+      - name: Remove all existing repository files
+        run: |
+          git rm -rf .
+          # Also remove untracked files and directories, preserving .git
+          find . -mindepth 1 -maxdepth 1 ! -name '.git' -exec rm -rf {} +
+
+      - name: Extract ZIP contents into repository root
         run: |
           for z in *.zip; do
-            unzip -o "$z"
-            rm "$z"
+            [ -f "$z" ] || continue
+            unzip -o "$z" -d .
+            rm -f "$z"
           done
 
-      - name: Commit and push to new branch
+      - name: Commit and push
         run: |
           git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@https://github.com"
-          git add .
-          git commit -m "Unzip archive contents"
-          git push -u origin extracted-files
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add -A
+          git commit -m "Replace repository with extracted ZIP contents"
+
+          git push -u origin extracted-files --force
