@@ -1,0 +1,9 @@
+.git
+.github
+target
+**/target
+config.toml
+.env
+data
+downloads
+*.log

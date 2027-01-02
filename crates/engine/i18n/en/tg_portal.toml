@@ -1,0 +1,25 @@
+# Strings for settings export and import in Telegram, and telemetry reports.
+
+[tg_portal]
+exported = "Your settings are in this file"
+count = "Settings saved: {count}. To import the file you need the same passphrase, so keep it somewhere safe."
+import_failed = "Nothing was imported"
+no_caption = "Send the file again, with the passphrase as its caption."
+too_big = "That file is too big to hold exported settings. Send the file you got from Export."
+restored = "Your settings are back"
+restored_count = "Settings restored: {count}"
+ignored = "Skipped"
+
+[tg_portal.export]
+title = "Export settings"
+about = "Get all your settings as one locked file, as a backup or for another bot."
+ask = "Now send a passphrase to lock the file with. You need the same one to import it. Nobody can find it for you if you forget it."
+
+[tg_portal.import]
+title = "Import settings"
+about = "Bring back settings from a file you got from Export."
+ask = "Now send that file, with its passphrase as the caption. Your rights in the bot, uploaded files and sign-ins are not in it, so set those again."
+
+[tg_portal.crash]
+title = "Crash report"
+version = "RMLX {version}"

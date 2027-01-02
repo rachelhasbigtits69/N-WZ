@@ -1,0 +1,12 @@
+# Strings for self-update's answers; `/restart update`'s own texts are the frontend's.
+
+[update]
+no_source = "Updates are off, because UPDATE_URL is empty in config.toml."
+in_container = "This bot runs in a container. Pull the new image and start it again instead."
+fetch_failed = "The new version could not be downloaded. Try again later."
+bad_signature = "The new version is not signed by the right key, so it was not installed."
+older = "You already have this version or a newer one, so nothing was installed."
+no_asset = "The new version has no build for this system."
+bad_checksum = "The download is damaged, so nothing was installed. Try again."
+bad_archive = "The downloaded file is damaged, so nothing was installed. Try again."
+swap_failed = "The new version did not start, so the old one is back."

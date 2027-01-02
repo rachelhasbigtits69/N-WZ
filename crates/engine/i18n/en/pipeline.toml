@@ -1,0 +1,18 @@
+# Strings for the engine's pipeline module.
+
+[pipeline]
+panicked = "Something went wrong inside the task, so it stopped."
+unknown_task = "The bot no longer knows this task."
+resolve_failed = "{error}"
+debrid = "{id} can't open this link."
+needs_plugin = "This site needs the {plugin} plugin. The bot's owner can add it in /plugins, Marketplace."
+needs_debrid = "This option needs the {plugin} plugin. The bot's owner can add it in /plugins, Marketplace."
+resolve_depth = "This folder has folders inside folders, more than 3 deep. Send a link to one of them instead."
+resolve_mixed = "This folder holds a torrent or an NZB file. Send that one by itself."
+all_failed = "None of the files could be downloaded."
+resolve_empty = "There are no files to download at this link."
+bad_path = "This link has a file or folder name that is not allowed: {path}"
+duplicate = "This is already in Google Drive ({count} found)."
+unsafe_file = "A file of this task pointed outside its own folder, so the bot stopped it."
+merge_waiting = "{name} is downloaded.\n\nWaiting for the other tasks of this group."
+hosts_failed = "The file could not be uploaded to any of the hosts."

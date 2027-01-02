@@ -1,0 +1,9 @@
+---
+source: crates/frontend-telegram/src/commands/start.rs
+expression: "call(&h, super::login, STRANGER, \"\").await.1"
+---
+⧉ Sign in
+Write the bot's password after the command.
+/login password
+~ Heading 0+9 "⧉ Sign in"
+~ Pre("") 54+15 "/login password"

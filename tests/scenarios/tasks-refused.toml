@@ -1,0 +1,13 @@
+name = "tasks-refused"
+
+[[step]]
+send = "/leech https://a.b/f -sp 2xg"
+
+[[step]]
+expect = "tasks_bad_flag"
+
+[[step]]
+send = "/mirror -b"
+
+[[step]]
+expect = "tasks_bulk_empty"

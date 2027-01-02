@@ -1,0 +1,38 @@
+[package]
+name = "rmlx-tools"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+description = "Finding, confining and supervising the external programs the RMLX Telegram bot runs"
+license.workspace = true
+repository.workspace = true
+readme = "README.md"
+
+[dependencies]
+async-trait = "0.1.92"
+futures-util = { version = "0.3.34", default-features = false, features = ["std"] }
+getrandom = "0.4.3"
+rmlx-types.workspace = true
+serde = { version = "1.0.229", features = ["derive"] }
+sysinfo = { version = "0.40.5", default-features = false, features = ["disk", "system"] }
+thiserror = "2.0.21"
+tokio = { version = "1.54.1", features = ["io-util", "macros", "net", "process", "rt", "sync", "time"] }
+toml = { version = "1.2.3", default-features = false, features = ["std", "serde", "parse"] }
+
+[target.'cfg(unix)'.dependencies]
+rustix.workspace = true
+
+[target.'cfg(target_os = "linux")'.dependencies]
+landlock.workspace = true
+
+[target.'cfg(windows)'.dependencies]
+win32job.workspace = true
+
+[lints]
+workspace = true
+
+[dev-dependencies]
+bytes = "1.12.2"
+proptest = "1.12.0"
+tempfile = "3.27.0"
+tokio = { version = "1.54.1", features = ["rt", "macros", "test-util"] }

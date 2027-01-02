@@ -1,0 +1,37 @@
+# The plugin SDK; its version is the interface's, not the bot's. The host-side features (wasmtime bindings, the
+# `plugin.toml` parser) are never for a plugin's own build.
+
+[package]
+name = "rmlx-plugin-api"
+version = "0.3.2"
+description = "Write plugins for the RMLX bot: the WIT interface and a Rust SDK over it"
+edition.workspace = true
+rust-version.workspace = true
+license = "MIT OR Apache-2.0"
+repository.workspace = true
+readme = "README.md"
+documentation = "https://docs.rs/rmlx-plugin-api"
+keywords = ["rmlx", "telegram", "plugin", "wasm", "wit"]
+categories = ["api-bindings", "wasm"]
+
+[dependencies]
+semver = { version = "1.0.28", features = ["serde"], optional = true }
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.154"
+thiserror = { version = "2.0.21", optional = true }
+toml = { version = "1.2.3", default-features = false, features = ["std", "serde", "parse", "display"], optional = true }
+wasmtime = { workspace = true, optional = true }
+wit-bindgen.workspace = true
+
+[features]
+host = ["dep:wasmtime"]
+manifest = ["dep:semver", "dep:thiserror", "dep:toml"]
+
+[dev-dependencies]
+wit-parser.workspace = true
+
+[package.metadata.docs.rs]
+all-features = true
+
+[lints]
+workspace = true

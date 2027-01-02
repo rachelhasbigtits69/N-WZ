@@ -1,0 +1,18 @@
+# Strings for /addimage, /images and banners.
+
+[tg_images]
+fetching = "Adding the image…"
+not_added = "Image not added"
+not_link = "The link must start with https://."
+not_photo = "This photo is over 10 MB. Send a smaller one."
+usage = "Reply to a photo with /{cmd}, or send the command with a link to an image."
+example = "/{cmd} https://example.com/photo.jpg"
+added = "Image added"
+total = "{total} in the list. See them all with /{cmd}."
+title = "Images"
+about = "The bot shows these with its messages when USE_IMAGES is on."
+none = "There are no images. Add one with /{cmd}."
+remove = "Remove"
+remove_all = "Remove all"
+removed = "Image removed."
+removed_all = "All images removed."

@@ -1,0 +1,659 @@
+{
+ "settings.deployConfig": [
+  {
+   "_id": "7000000001",
+   "BOT_TOKEN": "7000000001:AAfixture-not-a-real-token",
+   "OWNER_ID": {
+    "$numberLong": "6000000001"
+   },
+   "TELEGRAM_API": {
+    "$numberInt": "12345"
+   },
+   "TELEGRAM_HASH": "0123456789abcdef0123456789abcdef",
+   "DATABASE_URL": "mongodb://fixture.invalid",
+   "ENABLE_SHELL": true,
+   "STATUS_LIMIT": {
+    "$numberInt": "4"
+   },
+   "QUEUE_ALL": {
+    "$numberInt": "3"
+   },
+   "LEECH_DUMP_CHAT": "-100777",
+   "AUTHOR_NAME": "Deploy",
+   "LOGIN_PASS": "fixture-pass",
+   "VERIFY_TIMEOUT": {
+    "$numberInt": "3600"
+   },
+   "UPSTREAM_REPO": "https://example.invalid/wzml-x"
+  }
+ ],
+ "settings.config": [
+  {
+   "_id": "7000000001",
+   "ALLDEBRID_API_KEY": "",
+   "ALLDEBRID_NO_SEED_TIMEOUT": {
+    "$numberInt": "180"
+   },
+   "AS_DOCUMENT": false,
+   "AUTHORIZED_CHATS": "",
+   "BASE_URL": "",
+   "BOT_TOKEN": "7000000001:AAfixture-not-a-real-token",
+   "HELPER_TOKENS": "",
+   "HELPER_STRINGS": "",
+   "STREAM_TOKENS": "",
+   "HELPER_BOT_PROXIES": "",
+   "HELPER_USER_PROXIES": "",
+   "BOT_MAX_TASKS": {
+    "$numberInt": "0"
+   },
+   "BOT_PM": false,
+   "CMD_SUFFIX": "",
+   "DEFAULT_LANG": "en",
+   "DATABASE_URL": "mongodb://fixture.invalid",
+   "DEFAULT_UPLOAD": "rc",
+   "DELETE_LINKS": false,
+   "DEBRID_LINK_API": "",
+   "DISABLE_TORRENTS": false,
+   "DISABLE_LEECH": false,
+   "DISABLE_MIRROR": false,
+   "DISABLE_BULK": false,
+   "DISABLE_MULTI": false,
+   "DISABLE_SEED": false,
+   "DISABLE_FF_MODE": false,
+   "DISABLE_MEGA": false,
+   "DISABLE_PLUGINS": false,
+   "DISABLE_JD": true,
+   "DISABLE_NZB": true,
+   "DISABLE_SEEDR": true,
+   "DISABLE_RSS": false,
+   "DISABLE_SEARCH": false,
+   "DISABLE_STREAM": false,
+   "DISABLE_YTDLP": false,
+   "PLUGIN_INDEXES": [],
+   "EQUAL_SPLITS": false,
+   "EXCLUDED_EXTENSIONS": "",
+   "FFMPEG_CMDS": {},
+   "FILELION_API": "",
+   "MEDIA_STORE": true,
+   "FORCE_SUB_IDS": "",
+   "GOFILE_API": "",
+   "GOFILE_FOLDER_ID": "",
+   "GOFILE_AUTO_CREATE_FOLDER": false,
+   "PIXELDRAIN_KEY": "",
+   "PROTECTED_API": "",
+   "BUZZHEAVIER_API": "",
+   "DEVUPLOADS_KEY": "",
+   "DEVUPLOADS_FOLDER": "",
+   "VIKINGFILE_HASH": "",
+   "VIKINGFILE_FOLDER": "",
+   "GDRIVE_ID": "",
+   "GD_DESP": "Uploaded with WZ Bot",
+   "AUTHOR_NAME": "Fixture",
+   "AUTHOR_URL": "https://t.me/WZML_X",
+   "INSTADL_API": "",
+   "IMDB_TEMPLATE": "",
+   "IMAGES": [],
+   "IMG_SEARCH": "",
+   "IMG_PAGE": {
+    "$numberInt": "1"
+   },
+   "USE_IMAGES": false,
+   "IMG_SOURCES": [
+    "wallpaperflare"
+   ],
+   "INC_TASK_NOTIFY": false,
+   "INC_TASK_RESUME": false,
+   "INDEX_URL": "",
+   "IS_TEAM_DRIVE": false,
+   "JD_EMAIL": "",
+   "JD_PASS": "",
+   "MEGA_EMAIL": "",
+   "MEGA_PASSWORD": "hunter2",
+   "SEEDR_EMAIL": "",
+   "SEEDR_PASSWORD": "",
+   "SEEDR_DELETE_FOLDER": false,
+   "DIRECT_LIMIT": {
+    "$numberInt": "0"
+   },
+   "MEGA_LIMIT": {
+    "$numberInt": "0"
+   },
+   "TORRENT_LIMIT": {
+    "$numberInt": "0"
+   },
+   "GD_DL_LIMIT": {
+    "$numberInt": "0"
+   },
+   "RC_DL_LIMIT": {
+    "$numberInt": "0"
+   },
+   "CLONE_CONTENT_TYPE": "all",
+   "CLONE_DUMP_CHATS": {},
+   "CLONE_EXCLUDED_EXTENSIONS": "",
+   "CLONE_FILTERS": {},
+   "CLONE_LIMIT": {
+    "$numberInt": "0"
+   },
+   "CLONE_TG_LIMIT": {
+    "$numberInt": "10000"
+   },
+   "JD_LIMIT": {
+    "$numberInt": "0"
+   },
+   "NZB_LIMIT": {
+    "$numberInt": "0"
+   },
+   "SEEDR_LIMIT": {
+    "$numberInt": "0"
+   },
+   "YTDLP_LIMIT": {
+    "$numberInt": "0"
+   },
+   "PLAYLIST_LIMIT": {
+    "$numberInt": "0"
+   },
+   "LEECH_LIMIT": {
+    "$numberInt": "0"
+   },
+   "EXTRACT_LIMIT": {
+    "$numberInt": "0"
+   },
+   "ARCHIVE_LIMIT": {
+    "$numberInt": "50"
+   },
+   "STORAGE_LIMIT": {
+    "$numberInt": "0"
+   },
+   "LEECH_LOG_CHAT": "",
+   "LEECH_DUMP_CHATS": {},
+   "LINKS_LOG_ID": "",
+   "MIRROR_LOG_ID": "",
+   "LEECH_PREFIX": "",
+   "LEECH_CAPTION": "",
+   "LEECH_SUFFIX": "",
+   "LEECH_FONT": "",
+   "LEECH_SPLIT_SIZE": {
+    "$numberInt": "2097152000"
+   },
+   "MEDIA_GROUP": false,
+   "USE_HYPER": true,
+   "HYPER_THREADS": {
+    "$numberInt": "0"
+   },
+   "HYPER_PIPELINE": {
+    "$numberInt": "4"
+   },
+   "HYPER_CHUNK": {
+    "$numberInt": "524288"
+   },
+   "MEM_BUDGET": {
+    "$numberInt": "256"
+   },
+   "MEM_DEEP_STATS": true,
+   "STREAM_PIPELINE": {
+    "$numberInt": "8"
+   },
+   "STREAM_CHUNK": {
+    "$numberInt": "1048576"
+   },
+   "STREAM_PER_CLIENT": {
+    "$numberInt": "6"
+   },
+   "STREAM_GATE": {
+    "$numberInt": "96"
+   },
+   "CPU_LIMIT": {
+    "$numberInt": "20"
+   },
+   "FFMPEG_CORES": "auto",
+   "THROTTLE_SERVICES": "auto",
+   "HYDRA_IP": "",
+   "HYDRA_API_KEY": "",
+   "NAME_SWAP": "",
+   "OWNER_ID": {
+    "$numberLong": "6000000001"
+   },
+   "QUEUE_ALL": {
+    "$numberInt": "3"
+   },
+   "QUEUE_DOWNLOAD": {
+    "$numberInt": "0"
+   },
+   "QUEUE_UPLOAD": {
+    "$numberInt": "0"
+   },
+   "RCLONE_FLAGS": "",
+   "RCLONE_PATH": "",
+   "RCLONE_SERVE_URL": "",
+   "SHOW_CLOUD_LINK": true,
+   "RCLONE_SERVE_USER": "",
+   "RCLONE_SERVE_PASS": "",
+   "RCLONE_SERVE_PORT": {
+    "$numberInt": "8081"
+   },
+   "RSS_CHAT": "",
+   "RSS_DELAY": {
+    "$numberInt": "600"
+   },
+   "RSS_SIZE_LIMIT": {
+    "$numberInt": "0"
+   },
+   "SEARCH_API_LINK": "",
+   "SEARCH_LIMIT": {
+    "$numberInt": "0"
+   },
+   "SEARCH_PLUGINS": [],
+   "SET_COMMANDS": true,
+   "STATUS_LIMIT": {
+    "$numberInt": "6"
+   },
+   "STATUS_UPDATE_INTERVAL": {
+    "$numberInt": "15"
+   },
+   "STOP_DUPLICATE": false,
+   "STREAMWISH_API": "",
+   "SUDO_USERS": "",
+   "TELEGRAM_API": {
+    "$numberInt": "12345"
+   },
+   "TELEGRAM_HASH": "0123456789abcdef0123456789abcdef",
+   "TG_PROXY": null,
+   "THUMBNAIL_LAYOUT": "",
+   "TMDB_ACCESS_TOKEN": "",
+   "AUTO_THUMBNAIL": false,
+   "VERIFY_TIMEOUT": {
+    "$numberInt": "3600"
+   },
+   "LOGIN_PASS": "fixture-pass",
+   "TORRENT_TIMEOUT": {
+    "$numberInt": "0"
+   },
+   "TIMEZONE": "Asia/Kolkata",
+   "USER_MAX_TASKS": {
+    "$numberInt": "0"
+   },
+   "USER_TIME_INTERVAL": {
+    "$numberInt": "0"
+   },
+   "UPLOAD_PATHS": {},
+   "DRIVE_CATEGORY_MODE": false,
+   "DRIVE_CATEGORY_SA": "",
+   "UPSTREAM_REPO": "https://example.invalid/wzml-x",
+   "UPSTREAM_BRANCH": "wzv3",
+   "USENET_SERVERS": [],
+   "USER_SESSION_STRING": "",
+   "USER_SESSION_KEY_TTL": {
+    "$numberInt": "43200"
+   },
+   "USER_SESSION_IDLE": {
+    "$numberInt": "600"
+   },
+   "USER_SESSION_MAX_CLIENTS": {
+    "$numberInt": "8"
+   },
+   "TRANSMISSION_MODE": "both",
+   "USE_SERVICE_ACCOUNTS": false,
+   "ENABLE_TELEMETRY": true,
+   "WEB_ACCESS_PASSWORD": "",
+   "WEB_PINCODE": true,
+   "YT_DLP_OPTIONS": {
+    "format": "best"
+   },
+   "YT_DESP": "Uploaded with WZML-X bot",
+   "YT_TAGS": [
+    "telegram",
+    "bot",
+    "youtube"
+   ],
+   "YT_CATEGORY_ID": {
+    "$numberInt": "22"
+   },
+   "YT_PRIVACY_STATUS": "unlisted",
+   "LEECH_DUMP_CHAT": "-100888"
+  },
+  {
+   "_id": "7000000002",
+   "BOT_TOKEN": "7000000002:BBsecond-bot",
+   "STATUS_LIMIT": {
+    "$numberInt": "9"
+   }
+  }
+ ],
+ "settings.aria2c": [
+  {
+   "_id": "7000000001",
+   "max-connection-per-server": "16",
+   "split": "10",
+   "seed-ratio": "1.0"
+  }
+ ],
+ "settings.qbittorrent": [
+  {
+   "_id": "7000000001",
+   "MaxRatio": {
+    "$numberDouble": "1.5"
+   },
+   "DHT": true,
+   "max_ratio_act": {
+    "$numberInt": "1"
+   }
+  }
+ ],
+ "settings.files": [
+  {
+   "_id": "7000000001",
+   "accounts__zip": {
+    "$binary": {
+     "base64": "UEsDBCBhY2NvdW50cw==",
+     "subType": "00"
+    }
+   },
+   "__netrc": {
+    "$binary": {
+     "base64": "bWFjaGluZSBleGFtcGxlLmNvbSBsb2dpbiBtZSBwYXNzd29yZCBwdwo=",
+     "subType": "00"
+    }
+   },
+   "config__py": {
+    "$binary": {
+     "base64": "Qk9UX1RPS0VOID0gJycK",
+     "subType": "00"
+    }
+   },
+   "rclone__conf": {
+    "$binary": {
+     "base64": "W2JvdF0KdHlwZSA9IGRyaXZlCg==",
+     "subType": "00"
+    }
+   }
+  }
+ ],
+ "settings.nzb": [
+  {
+   "_id": "7000000001",
+   "SABnzbd__ini": {
+    "$binary": {
+     "base64": "W21pc2NdCmJhbmR3aWR0aF9tYXggPSA1ME0KZGlyZWN0X3VucGFjayA9IDAKc2NyaXB0X2RpciA9IC94CmFwaV9rZXkgPSBhYmMKW3NlcnZlcnNdCltbbWFpbl1dCmhvc3QgPSBuZXdzLmV4YW1wbGUuY29tCmNvbm5lY3Rpb25zID0gOApwb3J0ID0gNTYzCnVzZXJuYW1lID0gdQpwYXNzd29yZCA9ICJzM2NyZXRwdyIKW1tiYWNrdXBdXQpob3N0ID0gbmV3czIuZXhhbXBsZS5jb20KcG9ydCA9IDExOQpbW2VtcHR5XV0KaG9zdCA9IAo=",
+     "subType": "00"
+    }
+   }
+  }
+ ],
+ "users.7000000001": [
+  {
+   "_id": {
+    "$numberLong": "6000000001"
+   },
+   "RCLONE_FLAGS": "--fast-list",
+   "AS_DOCUMENT": true
+  },
+  {
+   "_id": {
+    "$numberLong": "6000000002"
+   },
+   "SUDO": true,
+   "YT_DLP_OPTIONS": {
+    "format": "bv*+ba"
+   },
+   "LEECH_PREFIX": "@me",
+   "YT_DESP": "Sudo's uploads",
+   "THUMBNAIL": {
+    "$binary": {
+     "base64": "/9j/4CB0aHVtYm5haWwgb2YgNjAwMDAwMDAwMg==",
+     "subType": "00"
+    }
+   },
+   "RCLONE_CONFIG": {
+    "$binary": {
+     "base64": "W3JlbW90ZV0KdHlwZSA9IGRyaXZlCg==",
+     "subType": "00"
+    }
+   },
+   "TOKEN_PICKLE": {
+    "$binary": {
+     "base64": "gAQgcGlja2xl",
+     "subType": "00"
+    }
+   },
+   "USER_COOKIE_FILE": {
+    "$binary": {
+     "base64": "IyBOZXRzY2FwZSBIVFRQIENvb2tpZSBGaWxlCg==",
+     "subType": "00"
+    }
+   }
+  },
+  {
+   "_id": {
+    "$numberLong": "6000000003"
+   },
+   "AUTH": true,
+   "DEFAULT_LANG": "bn",
+   "BOT_PM": true,
+   "THUMBNAIL": {
+    "$binary": {
+     "base64": "/9j/4CB0aHVtYm5haWwgb2YgNjAwMDAwMDAwMw==",
+     "subType": "00"
+    }
+   },
+   "RCLONE_CONFIG": {
+    "$binary": {
+     "base64": "W3JlbW90ZV0KdHlwZSA9IGRyaXZlCg==",
+     "subType": "00"
+    }
+   },
+   "TOKEN_PICKLE": {
+    "$binary": {
+     "base64": "gAQgcGlja2xl",
+     "subType": "00"
+    }
+   },
+   "USER_COOKIE_FILE": {
+    "$binary": {
+     "base64": "IyBOZXRzY2FwZSBIVFRQIENvb2tpZSBGaWxlCg==",
+     "subType": "00"
+    }
+   }
+  },
+  {
+   "_id": {
+    "$numberLong": "6000000004"
+   },
+   "BLACKLIST": {
+    "$numberDouble": "1893456000.5"
+   }
+  },
+  {
+   "_id": {
+    "$numberLong": "6000000005"
+   },
+   "BLACKLIST": true
+  },
+  {
+   "_id": {
+    "$numberLong": "6000000006"
+   },
+   "VERIFY_TOKEN": "6f1c2d3e-0000-4000-8000-000000000001",
+   "VERIFY_TIME": {
+    "$numberDouble": "1765000000.25"
+   }
+  },
+  {
+   "_id": {
+    "$numberLong": "6000000007"
+   },
+   "VERIFY_TOKEN": "Fixture-Pass",
+   "AUTH": true
+  },
+  {
+   "_id": {
+    "$numberLong": "6000000008"
+   },
+   "USER_SESSION": {
+    "v": {
+     "$numberInt": "1"
+    },
+    "kdf": "scrypt",
+    "n": {
+     "$numberInt": "32768"
+    },
+    "r": {
+     "$numberInt": "8"
+    },
+    "p": {
+     "$numberInt": "1"
+    },
+    "salt": "2ZnMzL5V0ByN86BQjAvqVg==",
+    "nonce": "TVVlU4MTnoa5IvQI",
+    "ct": "94TstlT0+K8TokcvDW5HY6qxRS7sMgw+hPOS4VHUsd3hOTEpzPKmnQRq"
+   },
+   "VERIFY_TOKEN": "6f1c2d3e-0000-4000-8000-000000000002"
+  },
+  {
+   "_id": {
+    "$numberLong": "6000000009"
+   },
+   "ldump": "-100123456789",
+   "METADATA_CMDS": "-map 0"
+  },
+  {
+   "_id": {
+    "$numberLong": "-1001000000001"
+   },
+   "AUTH": true,
+   "thread_ids": [
+    {
+     "$numberInt": "3"
+    },
+    {
+     "$numberInt": "7"
+    }
+   ]
+  },
+  {
+   "_id": {
+    "$numberLong": "-1001000000002"
+   },
+   "AUTH": true
+  }
+ ],
+ "users.7000000002": [
+  {
+   "_id": {
+    "$numberLong": "6000000099"
+   },
+   "SUDO": true
+  }
+ ],
+ "rss.7000000001": [
+  {
+   "_id": {
+    "$numberLong": "6000000002"
+   },
+   "Feed One": {
+    "link": "https://example.com/feed.xml",
+    "last_feed": "https://example.com/item/1",
+    "last_title": "Item 1",
+    "inf": [
+     [
+      "720p"
+     ]
+    ],
+    "exf": [],
+    "paused": false,
+    "command": "/mirror",
+    "sensitive": false,
+    "tag": "@sudo"
+   }
+  }
+ ],
+ "tasks.7000000001": [
+  {
+   "_id": "https://example.com/file.bin",
+   "cid": {
+    "$numberLong": "-1001000000002"
+   },
+   "tag": "@user6000000003"
+  },
+  {
+   "_id": "magnet:?xt=urn:btih:0123456789abcdef0123456789abcdef01234567",
+   "cid": {
+    "$numberLong": "6000000002"
+   },
+   "tag": "@user6000000002"
+  }
+ ],
+ "streams.7000000001": [
+  {
+   "_id": "stream-token-one",
+   "cid": {
+    "$numberLong": "-1001000000002"
+   },
+   "mid": {
+    "$numberInt": "100"
+   }
+  },
+  {
+   "_id": "stream-token-two",
+   "cid": {
+    "$numberLong": "-1001000000002"
+   },
+   "mid": {
+    "$numberInt": "101"
+   },
+   "exp": {
+    "$numberInt": "1893456000"
+   },
+   "pl": "playlist-token",
+   "pi": {
+    "$numberInt": "0"
+   }
+  }
+ ],
+ "playlists.7000000001": [
+  {
+   "_id": "playlist-token",
+   "name": "Season 1",
+   "items": [
+    "stream-token-two"
+   ],
+   "merged": false,
+   "durs": [
+    {
+     "$numberInt": "60"
+    }
+   ],
+   "trims": [
+    {
+     "$numberInt": "0"
+    }
+   ],
+   "purl": null,
+   "pcid": null,
+   "pmid": null,
+   "exp": {
+    "$numberInt": "1893456000"
+   }
+  }
+ ],
+ "plugins.7000000001": [
+  {
+   "_id": "imdb",
+   "enabled": true,
+   "config": {
+    "template": "default"
+   }
+  }
+ ],
+ "pm_users.7000000001": [
+  {
+   "_id": {
+    "$numberLong": "6000000002"
+   }
+  },
+  {
+   "_id": {
+    "$numberInt": "1234"
+   }
+  }
+ ]
+}

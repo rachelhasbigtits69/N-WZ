@@ -1,0 +1,35 @@
+---
+source: crates/frontend-telegram/src/commands/tasks/seedr/tests.rs
+expression: result
+---
+⧉ Seedr ⟩ Finished
+❯ Name    Big Buck Bunny
+❯ Status  Finished
+❯ Size    6 KB
+❯ User    u101
+Time   0s
+Files  3
+Files List
+1. file-00.mkv  ·  1 KB
+2. file-01.mkv  ·  2 KB
+3. file-02.mkv  ·  3 KB
+~ Heading 0+18 "⧉ Seedr ⟩ Finished"
+~ Code 19+9 "❯\u{a0}Name\u{a0}\u{a0}\u{a0}"
+~ Bold 29+14 "Big Buck Bunny"
+~ Code 44+9 "❯\u{a0}Status\u{a0}"
+~ Bold 54+8 "Finished"
+~ Code 63+9 "❯\u{a0}Size\u{a0}\u{a0}\u{a0}"
+~ Bold 73+4 "6 KB"
+~ Code 78+9 "❯\u{a0}User\u{a0}\u{a0}\u{a0}"
+~ Mention(101) 88+4 "u101"
+~ Bold 88+4 "u101"
+~ Blockquote { expandable: true } 93+18 "Time\u{a0}\u{a0} 0s\nFiles\u{a0} 3"
+~ Code 93+6 "Time\u{a0}\u{a0}"
+~ Code 103+6 "Files\u{a0}"
+~ Bold 112+10 "Files List"
+~ Blockquote { expandable: true } 123+71 "1. file-00.mkv  ·  1 KB\n2. file-01.mkv  ·  2 KB\n3. file-02.mkv  ·  3 KB"
+~ Link("https://seedr.example/d/0") 126+11 "file-00.mkv"
+~ Link("https://seedr.example/d/1") 150+11 "file-01.mkv"
+~ Link("https://seedr.example/d/2") 174+11 "file-02.mkv"
+[File 1 -> https://seedr.example/d/0] [File 2 -> https://seedr.example/d/1]
+[File 3 -> https://seedr.example/d/2]

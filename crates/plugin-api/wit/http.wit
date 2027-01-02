@@ -1,0 +1,97 @@
+// Requests to the hosts the owner approved (`net:<host-glob>`), never to a private address. `send`: runs a `request`.
+// `body`: bytes, a file streamed by the host, or that many zeros; `sink`: returns the response body up to the limit,
+// or counts and drops it; `save-to`: writes it to an open file instead. With `follow-redirects` false the redirect
+// itself is the response, its target never reached.
+
+/// Web requests to the hosts the owner approved, each a `net:` permission.
+///
+/// An address in a private, loopback or link-local range is always refused, also when a public name points to it. There
+/// is no proxy and no cookie jar.
+interface http {
+    use types.{error, file-handle};
+
+    /// The HTTP method.
+    enum method {
+        /// `GET`.
+        get,
+        /// `HEAD`.
+        head,
+        /// `POST`.
+        post,
+        /// `PUT`.
+        put,
+        /// `PATCH`.
+        patch,
+        /// `DELETE`.
+        delete,
+    }
+
+    /// What a request sends.
+    variant body {
+        /// Nothing.
+        empty,
+        /// These bytes. The bot sets the `Content-Length`, but no `Content-Type`.
+        bytes(list<u8>),
+        /// An open file, streamed from disk, with its `Content-Length`. It goes from the handle's position to the end,
+        /// so a file that was read before is sent from there on. The handle must be open for reading.
+        file(file-handle),
+        /// This many zero bytes, made while sending. For speed tests.
+        zeros(u64),
+    }
+
+    /// What happens to the response's body when `save-to` isn't set.
+    enum sink {
+        /// It comes back in `body`. A body over 16 MiB is an error.
+        bytes,
+        /// It is read and counted in `received`, and dropped.
+        discard,
+    }
+
+    /// One request.
+    record request {
+        /// The method.
+        method: method,
+        /// An `http` or `https` address. Its host must match a `net:` permission.
+        url: string,
+        /// The headers to send, as names and values. The bot adds no `User-Agent`.
+        headers: list<tuple<string, string>>,
+        /// What to send.
+        body: body,
+        /// What to do with the response's body.
+        sink: sink,
+        /// An open file to write the response's body to, of any size, whatever its status is. The handle must be open
+        /// for writing or appending. `body` is then empty.
+        save-to: option<file-handle>,
+        /// The longest time for the whole request, with its body and the response's, in milliseconds.
+        ///
+        /// Without it only the call into the plugin ends the wait: 120 seconds for a command or search, never for a
+        /// plugin that works on a task.
+        timeout-ms: option<u32>,
+        /// True follows up to 10 redirects. Each host on the way needs a permission too. False returns the redirect
+        /// itself, with an empty `body`, and never contacts its target.
+        follow-redirects: bool,
+    }
+
+    /// What the server answered.
+    record response {
+        /// The status code. 404 and 500 are answers, not errors.
+        status: u16,
+        /// The address that answered, after redirects.
+        url: string,
+        /// The headers, with names in lower case. A repeated header is listed each time.
+        headers: list<tuple<string, string>>,
+        /// The body, or nothing when it was saved, dropped or never read.
+        body: list<u8>,
+        /// The bytes of the body that arrived.
+        received: u64,
+        /// The time from sending the request to the end of the body, in milliseconds.
+        elapsed-ms: u64,
+    }
+
+    /// Sends a request and waits for the answer.
+    ///
+    /// Any status is a success. Fails with `refused` for a host without a permission or a private address, with
+    /// `timeout` when `timeout-ms` is over, with `too-large` for a body over 16 MiB in memory, and with `failed` for a
+    /// bad address or header or a broken connection.
+    send: func(request: request) -> result<response, error>;
+}

@@ -1,0 +1,6 @@
+# Strings for /api/v1 errors.
+
+[web_api]
+scope = "This token's scope doesn't allow that."
+bad_link = "That link isn't one the bot can download."
+origin = "This origin may not open the events stream."

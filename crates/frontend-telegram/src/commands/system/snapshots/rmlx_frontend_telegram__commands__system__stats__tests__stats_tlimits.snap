@@ -1,0 +1,56 @@
+---
+source: crates/frontend-telegram/src/commands/system/stats.rs
+expression: sent(edit).1
+---
+⧉ Limits
+Tasks per User   No limit
+Tasks in All     No limit
+Wait             30s
+Daily Tasks      No limit
+Daily Mirror     No limit
+Daily Leech      No limit
+Access Lasts     1h
+Playlist Videos  20
+Free Space Kept  No limit
+
+Largest size of one task
+Direct links      50 GB
+Torrents          No limit
+Google Drive      No limit
+Video sites       No limit
+MEGA              No limit
+Cloud copies      No limit
+Telegram uploads  No limit
+RClone            No limit
+JDownloader       No limit
+Usenet            No limit
+Seedr             No limit
+Zipping           No limit
+Unzipping         No limit
+~ Heading 0+8 "⧉ Limits"
+~ Blockquote { expandable: true } 9+216 "Tasks\u{a0}per\u{a0}User\u{a0}\u{a0} No limit\nTasks\u{a0}in\u{a0}All\u{a0}\u{a0}\u{a0}\u{a0} No limit\nWait\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} 30s\nDaily\u{a0}Tasks\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} No limit\nDaily\u{a0}Mirror\u{a0}\u{a0}\u{a0}\u{a0} No limit\nDaily\u{a0}Leech\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} No limit\nAccess\u{a0}Lasts\u{a0}\u{a0}\u{a0}\u{a0} 1h\nPlaylist\u{a0}Videos\u{a0} 20\nFree\u{a0}Space\u{a0}Kept\u{a0} No limit"
+~ Code 9+16 "Tasks\u{a0}per\u{a0}User\u{a0}\u{a0}"
+~ Code 35+16 "Tasks\u{a0}in\u{a0}All\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 61+16 "Wait\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 82+16 "Daily\u{a0}Tasks\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 108+16 "Daily\u{a0}Mirror\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 134+16 "Daily\u{a0}Leech\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 160+16 "Access\u{a0}Lasts\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 180+16 "Playlist\u{a0}Videos\u{a0}"
+~ Code 200+16 "Free\u{a0}Space\u{a0}Kept\u{a0}"
+~ Bold 227+24 "Largest size of one task"
+~ Blockquote { expandable: true } 252+347 "Direct\u{a0}links\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} 50 GB\nTorrents\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} No limit\nGoogle\u{a0}Drive\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} No limit\nVideo\u{a0}sites\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} No limit\nMEGA\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} No limit\nCloud\u{a0}copies\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} No limit\nTelegram\u{a0}uploads\u{a0} No limit\nRClone\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} No limit\nJDownloader\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} No limit\nUsenet\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} No limit\nSeedr\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} No limit\nZipping\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} No limit\nUnzipping\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} No limit"
+~ Code 252+17 "Direct\u{a0}links\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 276+17 "Torrents\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 303+17 "Google\u{a0}Drive\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 330+17 "Video\u{a0}sites\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 357+17 "MEGA\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 384+17 "Cloud\u{a0}copies\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 411+17 "Telegram\u{a0}uploads\u{a0}"
+~ Code 438+17 "RClone\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 465+17 "JDownloader\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 492+17 "Usenet\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 519+17 "Seedr\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 546+17 "Zipping\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 573+17 "Unzipping\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+[← Back => stats:home]:Primary [✕ Close => stats:close]:Danger

@@ -1,0 +1,31 @@
+---
+source: crates/frontend-telegram/src/commands/settings/user/tests.rs
+expression: "page(&h, menu, data).await"
+---
+⧉ Settings
+Name      u101
+UserID    101
+Username  None
+DC        None
+Language  English
+Today     No limit
+~ Heading 0+10 "⧉ Settings"
+~ Blockquote { expandable: true } 11+95 "Name\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} u101\nUserID\u{a0}\u{a0}\u{a0} 101\nUsername\u{a0} None\nDC\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} None\nLanguage\u{a0} English\nToday\u{a0}\u{a0}\u{a0}\u{a0} No limit"
+~ Code 11+9 "Name\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Mention(101) 21+4 "u101"
+~ Bold 21+4 "u101"
+~ Code 26+9 "UserID\u{a0}\u{a0}\u{a0}"
+~ Code 36+3 "101"
+~ Code 40+9 "Username\u{a0}"
+~ Italic 50+4 "None"
+~ Code 55+9 "DC\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Italic 65+4 "None"
+~ Code 70+9 "Language\u{a0}"
+~ Code 88+9 "Today\u{a0}\u{a0}\u{a0}\u{a0}"
+[General Settings => userset:page:general]
+[Mirror Settings => userset:page:mirror]:Primary [Leech Settings => userset:page:leech]:Primary
+[Uphoster Settings => userset:page:uphoster] [FF Media Settings => userset:page:ffset]
+[Clone Settings => userset:page:clone] [YT-DLP Settings => userset:page:ytdlp]
+[AI Settings => userset:page:ai]
+[Export => userset:export]:Success [Import => userset:import]:Success
+[Reset All => userset:ask_reset]:Danger [✕ Close => userset:close]:Danger

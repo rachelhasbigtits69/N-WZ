@@ -1,0 +1,21 @@
+# Strings for dump chats and copies.
+
+[ul_dump]
+unknown = "There is no dump chat named {name}. Add it in /usetting first."
+cancelled = "The task was cancelled."
+timed_out = "Nobody pressed Done in time, so the bot uses {name}."
+not_found = "The chat was not found. Add the bot to it and try again."
+no_rights = "The bot or you may not post in this chat."
+start_bot = "Open a private chat with the bot, press Start and try again."
+not_member = "You can't post in {chat}, so the bot won't upload there for you."
+
+[ul_dump.picker]
+dump = "Choose where to send the files"
+category = "Choose the folder to upload to"
+unknown = "No chat named"
+dump_chat = "Chat"
+upload_category = "Folder"
+timeout = "Closes in"
+seconds = "{seconds}s"
+cancel = "Cancel"
+done = "Done ({left})"

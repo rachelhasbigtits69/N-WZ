@@ -1,0 +1,5 @@
+---
+source: crates/frontend-telegram/src/testing/scenario.rs
+expression: "said(&h, \"/mirror -b\", None).await[0]"
+---
+Reply with -b to a message or a text file that has one link per line.

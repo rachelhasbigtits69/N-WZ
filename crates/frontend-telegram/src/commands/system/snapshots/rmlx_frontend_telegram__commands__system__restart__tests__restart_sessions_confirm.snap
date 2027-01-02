@@ -1,0 +1,8 @@
+---
+source: crates/frontend-telegram/src/commands/system/restart.rs
+expression: menu
+---
+⧉ Restart the user sessions?
+The bot connects every user session again.
+~ Heading 0+28 "⧉ Restart the user sessions?"
+[Restart => restartses:confirm]:Danger [Back out => restartses:cancel]

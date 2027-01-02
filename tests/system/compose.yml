@@ -1,0 +1,74 @@
+# `just system`: one task through `/api/v1`. `fixture` serves a file (`fixture.test`: a link needs a dotted host),
+# `rmlx` is the published image with the test binary RMLX_BIN mounted over its own; it runs `test-serve` and writes an
+# owner token into its folder. `check` submits the link with it, waits for an empty task list and compares the kept
+# file by hash. RMLX_IMAGE names another image.
+name: rmlx-system
+
+services:
+  fixture:
+    image: busybox:1.37@sha256:a7dbc319b1438115a207e11930dc4bb3e643dcb3ec0bdd694bb36cd8fad289ec
+    command: ["httpd", "-f", "-p", "8000", "-h", "/srv"]
+    volumes:
+      - ./fixture:/srv:ro
+    networks:
+      default:
+        aliases: [fixture.test]
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:8000/file.txt"]
+      interval: 1s
+      retries: 30
+
+  rmlx:
+    image: ${RMLX_IMAGE:-mysterysd/rmlx:latest}
+    init: true
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+    user: "1000:1000"
+    depends_on:
+      fixture:
+        condition: service_healthy
+    environment:
+      OWNER_ID: "1"
+      PORT: "8080"
+    command: ["test-serve", "/rmlx/token"]
+    volumes:
+      - work:/rmlx
+      - type: bind
+        source: ${RMLX_BIN:-../../target/x86_64-unknown-linux-musl/release/rmlx}
+        target: /usr/local/bin/rmlx
+        read_only: true
+        bind: { create_host_path: false }
+    healthcheck:
+      test: ["CMD", "rmlx", "health"]
+      interval: 1s
+      retries: 60
+
+  check:
+    image: busybox:1.37@sha256:a7dbc319b1438115a207e11930dc4bb3e643dcb3ec0bdd694bb36cd8fad289ec
+    depends_on:
+      rmlx:
+        condition: service_healthy
+    volumes:
+      - ./fixture:/srv:ro
+      - work:/bot:ro
+    command:
+      - sh
+      - -ec
+      - |
+        auth="Authorization: Bearer $$(cat /bot/token)"
+        wget -q -O - --header "$$auth" --header "Content-Type: application/json" \
+          --post-data '{"link": "http://fixture.test:8000/file.txt", "args": ""}' http://rmlx:8080/api/v1/tasks
+        echo
+        for i in $$(seq 120); do
+          [ "$$(wget -q -O - --header "$$auth" http://rmlx:8080/api/v1/tasks)" = "[]" ] && break
+          sleep 1
+        done
+        sha256sum /srv/file.txt /bot/output/file.txt
+        [ "$$(sha256sum < /srv/file.txt)" = "$$(sha256sum < /bot/output/file.txt)" ]
+
+volumes:
+  work:

@@ -1,0 +1,15 @@
+---
+source: crates/frontend-telegram/src/commands/system/memory.rs
+expression: "sent(&h.fake.take()[1]).1"
+---
+⧉ Top programs ⟩ by memory
+1  aria2c  1.5% · pid 77
+2  rmlx  0.3% · pid 4242
+~ Heading 0+26 "⧉ Top programs ⟩ by memory"
+~ Blockquote { expandable: true } 27+49 "1\u{a0} aria2c  1.5% · pid 77\n2\u{a0} rmlx  0.3% · pid 4242"
+~ Code 27+2 "1\u{a0}"
+~ Code 30+6 "aria2c"
+~ Code 52+2 "2\u{a0}"
+~ Code 55+4 "rmlx"
+[⟳ Refresh => memory:top]:Primary
+[← Back => memory:main]:Primary [✕ Close => memory:close]:Danger

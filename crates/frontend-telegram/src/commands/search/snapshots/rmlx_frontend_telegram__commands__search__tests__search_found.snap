@@ -1,0 +1,12 @@
+---
+source: crates/frontend-telegram/src/commands/search/tests.rs
+expression: "head(&table(), \"Torrents found: 12\", \"all\", \"plugin\", Some(\"dune\"))"
+---
+⧉ Torrents found: 12
+Words  dune
+Site   All sites
+~ Heading 0+20 "⧉ Torrents found: 12"
+~ Blockquote { expandable: true } 21+28 "Words\u{a0} dune\nSite\u{a0}\u{a0} All sites"
+~ Code 21+6 "Words\u{a0}"
+~ Code 28+4 "dune"
+~ Code 33+6 "Site\u{a0}\u{a0}"

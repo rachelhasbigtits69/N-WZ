@@ -1,0 +1,35 @@
+name = "status-pages"
+config = "STATUS_LIMIT = 1"
+
+[[step]]
+send = "/leech magnet:?xt=urn:btih:0123456789abcdef0123456789abcdef -n task-1.bin"
+
+[[step]]
+send = "/leech magnet:?xt=urn:btih:0123456789abcdef0123456789abcdef -n task-2.bin"
+
+[[step]]
+wait = 90
+
+[[step]]
+send = "/status"
+
+[[step]]
+expect = "status_pages_open"
+
+[[step]]
+press = "status:nex"
+
+[[step]]
+expect = "status_pages_next"
+
+[[step]]
+press = "status:ov"
+
+[[step]]
+expect = "status_pages_overview"
+
+[[step]]
+press = "status:ref"
+
+[[step]]
+expect = "status_pages_next"

@@ -1,0 +1,71 @@
+# The fuzz targets, a workspace of their own: cargo-fuzz needs nightly.
+
+[package]
+name = "rmlx-fuzz"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+[package.metadata]
+cargo-fuzz = true
+
+[workspace]
+
+[dependencies]
+libfuzzer-sys = "0.4.10"
+rmlx-engine = { path = "../crates/engine" }
+rmlx-plugin-api = { path = "../crates/plugin-api", features = ["manifest"] }
+rmlx-plugin-host = { path = "../crates/plugin-host" }
+rmlx-provider-gdrive = { path = "../crates/providers/gdrive" }
+rmlx-telegram = { path = "../crates/telegram" }
+rmlx-types = { path = "../crates/types" }
+tempfile = "3"
+
+[[bin]]
+name = "session"
+path = "fuzz_targets/session.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "args_parse"
+path = "fuzz_targets/args_parse.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "args_classify"
+path = "fuzz_targets/args_classify.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "token_pickle"
+path = "fuzz_targets/token_pickle.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "rclone_conf"
+path = "fuzz_targets/rclone_conf.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "plugin_toml"
+path = "fuzz_targets/plugin_toml.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "plugin_archive"
+path = "fuzz_targets/plugin_archive.rs"
+test = false
+doc = false
+bench = false

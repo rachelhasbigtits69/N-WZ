@@ -1,0 +1,14 @@
+---
+source: crates/frontend-telegram/src/commands/drive/clean/tests.rs
+expression: "super::view::picker_page(&tr, &cats, 1, true)"
+---
+⧉ Clean Google Drive
+Choose a drive to look through. Nothing is deleted until you confirm it.
+Drive      TV Shows
+Closes in  1m
+~ Heading 0+20 "⧉ Clean Google Drive"
+~ Blockquote { expandable: true } 94+33 "Drive\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} TV Shows\nCloses\u{a0}in\u{a0} 1m"
+~ Code 94+10 "Drive\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 114+10 "Closes\u{a0}in\u{a0}"
+[⬠ Default => gdclean:cat:0] [⬟ TV Shows => gdclean:cat:1]:Success
+[Open => gdclean:cstart]:Primary [Cancel => gdclean:ccancel]:Danger

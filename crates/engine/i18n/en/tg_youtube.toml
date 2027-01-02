@@ -1,0 +1,13 @@
+# Strings for YouTube uploads.
+
+[ul_youtube]
+no_token = "No YouTube account is connected. Add your token.pickle in /usetting, Mirror, GDrive."
+auth_failed = "YouTube didn't accept the login: {error}"
+failed = "{error}"
+
+[tg_youtube]
+playlist_failed = "YouTube didn't make the playlist. Try again later."
+empty_folder = "There are no videos in {name}."
+view_video = "Watch Video"
+view_playlist = "Open Playlist"
+cancelled = "The YouTube upload was cancelled."

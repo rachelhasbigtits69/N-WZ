@@ -1,0 +1,4 @@
+name = "search"
+version = "0.1.0"
+kind = "search"
+api = "0.3"

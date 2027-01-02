@@ -1,0 +1,7 @@
+---
+source: crates/frontend-telegram/src/commands/drive/clean/tests.rs
+expression: "super::view::failed(&tr, \"boom\".into())"
+---
+⧉ The folder could not be opened
+boom
+~ Heading 0+32 "⧉ The folder could not be opened"

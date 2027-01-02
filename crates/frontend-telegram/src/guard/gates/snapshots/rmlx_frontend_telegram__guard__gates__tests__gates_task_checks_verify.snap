@@ -1,0 +1,8 @@
+---
+source: crates/frontend-telegram/src/guard/gates/tests.rs
+expression: "s.show(s.check(USER, Role::User).await.unwrap_err())"
+---
+Before you start:
+
+Confirm your access. It lasts 1h.
+[Confirm access -> https://sho.rt/1]

@@ -1,0 +1,5 @@
+name = "downloader"
+version = "0.1.0"
+kind = "downloader"
+api = "0.3"
+permissions = ["fs:task"]

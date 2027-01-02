@@ -1,0 +1,25 @@
+name = "system-stats"
+
+[[step]]
+send = "/stats"
+
+[[step]]
+expect = "stats_home"
+
+[[step]]
+press = "stats:stbot"
+
+[[step]]
+expect = "stats_stbot"
+
+[[step]]
+press = "stats:home"
+
+[[step]]
+expect = "stats_home"
+
+[[step]]
+press = "stats:stsys"
+
+[[step]]
+expect = "stats_stsys"

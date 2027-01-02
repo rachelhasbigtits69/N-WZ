@@ -1,0 +1,14 @@
+# Strings for direct downloads, worded as aria2's errors.
+
+[dl_http]
+bad_link = "This link doesn't work. Check it and send it again."
+bad_header = "An -h header is not written right. Use Name: value."
+refused = "This link can't be downloaded: {reason}."
+not_found = "There is no file at this link. It may have been deleted."
+auth_failed = "The site asks for a login. Check the username and password."
+status = "The site answered with error {status}, so the file can't be downloaded."
+network = "The connection failed: {error}"
+no_ranges = "The site didn't send the part of the file that was asked for. Try again later."
+write = "Couldn't write the file: {error}"
+search_no_api = "Torrent search is off. The bot's owner can set SEARCH_API_LINK."
+search_failed = "The torrent search failed: {error}"

@@ -1,0 +1,69 @@
+# Mirror and leech flags: the user's words and the submit call they make; with AI_AUTO_RUN on, the first step runs
+# without a card.
+
+[[case]]
+name = "zip_with_password"
+request = "mirror magnet:?xt=urn:btih:0123456789abcdef0123456789abcdef01234567 and zip it with password abc"
+role = "user"
+expect = { tool = "submit", input = { link = "magnet:?xt=urn:btih:0123456789abcdef0123456789abcdef01234567", args = "-z abc" } }
+
+[[case]]
+name = "leech_as_documents"
+request = "leech this as documents: https://example.com/files/archive.zip"
+role = "user"
+expect = { tool = "submit", input = { link = "https://example.com/files/archive.zip", args = "-doc" } }
+
+[[case]]
+name = "mirror_rename"
+request = "mirror https://example.com/photos.zip and rename it to Holiday Photos"
+role = "user"
+expect = { tool = "submit", input = { link = "https://example.com/photos.zip", args = "-n Holiday Photos" } }
+
+[[case]]
+name = "extract_password"
+request = "mirror https://example.com/archive.zip and extract it, the password is abc"
+role = "user"
+expect = { tool = "submit", input = { link = "https://example.com/archive.zip", args = "-e abc" } }
+
+[[case]]
+name = "seed_ratio"
+request = "mirror magnet:?xt=urn:btih:a1b2c3d4e5f60718293a4b5c6d7e8f90aabbccdd and seed it until the ratio hits 0.7"
+role = "user"
+expect = { tool = "submit", input = { link = "magnet:?xt=urn:btih:a1b2c3d4e5f60718293a4b5c6d7e8f90aabbccdd", args = "-d 0.7" } }
+
+[[case]]
+name = "select_files_torrent"
+request = "mirror magnet:?xt=urn:btih:feedface0123456789abcdef0123456789abcdef but let me choose which files to download"
+role = "user"
+expect = { tool = "submit", input = { link = "magnet:?xt=urn:btih:feedface0123456789abcdef0123456789abcdef", args = "-s" } }
+
+[[case]]
+name = "split_500mb"
+request = "leech https://example.com/bigmovie.mkv and split it into 500mb parts"
+role = "user"
+expect = { tool = "submit", input = { link = "https://example.com/bigmovie.mkv", args = "-sp 500mb" } }
+
+[[case]]
+name = "upload_rclone_path"
+request = "mirror https://example.com/documentary.mkv and upload it to my rclone remote main:dump"
+role = "user"
+expect = { tool = "submit", input = { link = "https://example.com/documentary.mkv", args = "-up main:dump" } }
+
+[[case]]
+name = "same_dir_folder"
+request = "mirror https://example.com/season2.zip and put it in a folder named Shows"
+role = "user"
+expect = { tool = "submit", input = { link = "https://example.com/season2.zip", args = "-m Shows" } }
+
+[[case]]
+name = "zip_doc_combo"
+request = "leech https://example.com/private.zip as documents, zipped with password secret"
+role = "user"
+expect = { tool = "submit", input = { link = "https://example.com/private.zip", args = "-z secret -doc" } }
+
+[[case]]
+name = "auto_run_zip"
+request = "mirror magnet:?xt=urn:btih:deadbeef0123456789abcdef0123456789abcdef please, zip it with password 1234"
+role = "user"
+auto_run = true
+expect = { tool = "submit", input = { link = "magnet:?xt=urn:btih:deadbeef0123456789abcdef0123456789abcdef", args = "-z 1234" } }

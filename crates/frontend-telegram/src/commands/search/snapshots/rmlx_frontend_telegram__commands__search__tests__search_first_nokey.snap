@@ -1,0 +1,13 @@
+---
+source: crates/frontend-telegram/src/commands/search/tests.rs
+expression: sent(first).1
+---
+⧉ Torrent search
+Finds torrents by name on many sites and lists them with their size and seeders.
+/search ubuntu 24.04
+
+Or see what is popular or new now.
+~ Heading 0+16 "⧉ Torrent search"
+~ Pre("") 98+20 "/search ubuntu 24.04"
+[Popular now => torser:apitrend] [Newest => torser:apirecent]
+[← All commands => run:cmd:help]:Primary

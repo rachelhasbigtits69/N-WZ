@@ -1,0 +1,99 @@
+# Strings for /authorize to /rmblacklist, /users and /broadcast.
+
+[tg_admin]
+authorized = "Access given"
+already_authorized = "Already has access"
+unauthorized = "Access removed"
+already_unauthorized = "Has no access"
+web_authorized = "Access and web sign-in given"
+web_already = "Already has web sign-in"
+web_removed = "Web sign-in removed, the bot still works"
+web_none = "Has no web sign-in"
+web_sudo = "Sudo users and the owner always have web sign-in"
+web_person = "Web sign-in is for one person, not for a group"
+promoted = "Sudo user added"
+already_sudo = "Already a sudo user"
+demoted = "Sudo user removed"
+not_sudo = "Not a sudo user"
+
+[tg_admin.usage.give]
+title = "Give access"
+note = """
+Reply to a person's message, or send the id of a person or chat. Add -web to let a person sign in on the website too.
+For one topic of a group, send chat_id|topic_id."""
+
+[tg_admin.usage.take]
+title = "Remove access"
+note = """
+Reply to a person's message, or send the id of a person or chat. Add -web to remove only the web sign-in.
+For one topic of a group, send chat_id|topic_id."""
+
+[tg_admin.usage.add_sudo]
+title = "Add a sudo user"
+note = "Sudo users help you run the bot. Reply to a person's message, or send their id."
+
+[tg_admin.usage.rm_sudo]
+title = "Remove a sudo user"
+note = "Reply to a person's message, or send their id."
+
+[tg_admin.usage.block]
+title = "Block a user"
+note = """
+A blocked person can't use the bot. Reply to their message, or send their id.
+To block only for a while, add -t and a time such as 3d, 12h or 20m."""
+
+[tg_admin.usage.unblock]
+title = "Unblock a user"
+note = "Reply to a person's message, or send their id."
+
+[tg_admin.bl]
+applied = "Blocked"
+already = "Already blocked"
+removed = "Unblocked"
+freed = "Not blocked"
+period = "for {time}"
+forever = "until you unblock them"
+bad_time = "The bot can't read this time"
+bad_time_use = "Write it like 3d, 12h or 20m."
+
+[tg_admin.users]
+title = "Users and chats"
+saved = "{count} saved"
+chats = "Chats with access"
+web = "web sign-in"
+blocked = "blocked"
+left = "blocked, {time} left"
+owner = "Owner"
+sudo = "Sudo user"
+user = "User"
+no_telegram = "user {id}, no Telegram id"
+none = "Nobody has access yet. Use /authorize to add a person or a chat."
+
+[tg_admin.bc]
+title = "Broadcast"
+sending = "sending…"
+sent = "Broadcast sent"
+edited = "Broadcast edited"
+deleted = "Broadcast deleted"
+reached = "People reached: {done} of {total}"
+changed = "Messages changed: {done} of {total}"
+removed = "Messages deleted: {done} of {total}"
+blocked = "Blocked the bot"
+gone = "Deleted accounts"
+failed = "Not delivered"
+id = "Broadcast id"
+unknown = "The bot doesn't know this broadcast"
+unknown_note = "Check the id. After a restart the bot forgets old broadcasts, so they can't be edited or deleted."
+editing = "editing…"
+deleting = "deleting…"
+forwarded = "Forwarded messages can't be edited"
+forwarded_note = "You can only delete this broadcast, with -d."
+
+[tg_admin.bc.usage]
+about = "a message to everyone who uses the bot"
+note = "Reply to the message you want to send."
+forward = { label = "Forward", text = "-f shows who wrote the message" }
+quiet = { label = "No sound", text = "-q sends it without a notification sound" }
+edit = { label = "Edit", text = "reply to the new text with the broadcast id and -e" }
+delete = { label = "Delete", text = "send the broadcast id and -d" }
+limits = { label = "Good to know", text = "editing and deleting work only until the bot restarts" }

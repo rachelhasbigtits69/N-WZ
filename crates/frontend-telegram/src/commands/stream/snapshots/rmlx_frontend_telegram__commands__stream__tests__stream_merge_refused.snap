@@ -1,0 +1,7 @@
+---
+source: crates/frontend-telegram/src/commands/stream/tests.rs
+expression: "run(&h, \"-m https://t.me/c/1234/201-203\", None).await"
+---
+⧉ Some parts are missing
+Messages with a file: 2 of 3. Use -pl to get a playlist instead.
+~ Heading 0+24 "⧉ Some parts are missing"

@@ -1,0 +1,11 @@
+---
+source: crates/frontend-telegram/src/commands/images.rs
+expression: rendered
+---
+⧉ Images
+The bot shows these with its messages when USE_IMAGES is on.
+~ Heading 0+8 "⧉ Images"
+[← => images:turn:0] [2/2 => images:turn:1] [→ => images:turn:2]
+[Remove => images:remov:1]:Danger [Remove all => images:removall]:Danger
+[✕ Close => images:close]:Danger
+photo AgACAgUAAx0

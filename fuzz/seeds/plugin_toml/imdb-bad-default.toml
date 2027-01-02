@@ -1,0 +1,23 @@
+name = "imdb"
+version = "1.0.0"
+kind = "command"
+api = "0.3"
+min_bot = "0.1.0"
+permissions = ["net:imdb.com", "net:*.media-imdb.com", "fs:plugin-data"]
+
+[[commands]]
+name = "imdb"
+aliases = ["im"]
+access = "sudo"
+pending = "Searching IMDB…"
+attachment = { whole_up_to = 52428800, head = 5242880 }
+
+[config_schema.template]
+type = "string"
+default = ""
+
+[config_schema.results]
+type = "int"
+default = 99
+min = 1
+max = 50

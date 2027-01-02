@@ -1,0 +1,1 @@
+import{n,r}from"./B3UJv6nq.js";import{u as e}from"./B6osuMbf.js";var t={name:`folder`,size:24,node:[[`path`,{d:`M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z`}]]};t.node;var i=new Set([`$$slots`,`$$events`,`$$legacy`]);function a(a,o){let s=n(o,i);e(a,r(()=>s,{get icon(){return t}}))}export{a as t};

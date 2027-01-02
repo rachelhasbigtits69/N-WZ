@@ -1,0 +1,7 @@
+---
+source: crates/frontend-telegram/src/testing/scenario.rs
+expression: "said(&h, \"/authorize 555\", None).await[0]"
+---
+⧉ Access given ⟩ 555
+~ Heading 0+20 "⧉ Access given ⟩ 555"
+~ Code 17+3 "555"

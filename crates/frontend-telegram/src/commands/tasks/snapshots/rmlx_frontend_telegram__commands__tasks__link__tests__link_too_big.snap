@@ -1,0 +1,5 @@
+---
+source: crates/frontend-telegram/src/link.rs
+expression: too_big(&tr)
+---
+That file is over 10 MiB. Send its link instead.

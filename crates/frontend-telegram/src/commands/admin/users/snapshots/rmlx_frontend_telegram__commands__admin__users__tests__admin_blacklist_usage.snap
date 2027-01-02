@@ -1,0 +1,11 @@
+---
+source: crates/frontend-telegram/src/commands/admin/users/tests.rs
+expression: "run(&h, super::blacklist, bl(\"/bl -t 2h\")).await.unwrap()"
+---
+⧉ Block a user
+A blocked person can't use the bot. Reply to their message, or send their id.
+To block only for a while, add -t and a time such as 3d, 12h or 20m.
+/bl 123456789
+/bl 123456789 -t 2h
+~ Heading 0+14 "⧉ Block a user"
+~ Pre("") 162+33 "/bl 123456789\n/bl 123456789 -t 2h"

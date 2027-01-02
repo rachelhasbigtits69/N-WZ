@@ -1,0 +1,36 @@
+---
+source: crates/frontend-telegram/src/commands/settings/user/tests.rs
+expression: "page(&h, menu, data).await"
+---
+⧉ Settings ⟩ General
+Upload To        RClone
+Upload With      Owner's Account
+Language         English
+Rename Rules     None
+Skip File Types  None
+Upload Paths     None
+Bot PM           ⬟ On
+Save Mode        ⬠ Off
+~ Heading 0+20 "⧉ Settings ⟩ General"
+~ Blockquote { expandable: true } 21+192 "Upload\u{a0}To\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} RClone\nUpload\u{a0}With\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Owner's Account\nLanguage\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} English\nRename\u{a0}Rules\u{a0}\u{a0}\u{a0}\u{a0} None\nSkip\u{a0}File\u{a0}Types\u{a0} None\nUpload\u{a0}Paths\u{a0}\u{a0}\u{a0}\u{a0} None\nBot\u{a0}PM\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} ⬟ On\nSave\u{a0}Mode\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} ⬠ Off"
+~ Code 21+16 "Upload\u{a0}To\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Bold 38+6 "RClone"
+~ Code 45+16 "Upload\u{a0}With\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Bold 62+15 "Owner's Account"
+~ Code 78+16 "Language\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Bold 95+7 "English"
+~ Code 103+16 "Rename\u{a0}Rules\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Italic 120+4 "None"
+~ Code 125+16 "Skip\u{a0}File\u{a0}Types\u{a0}"
+~ Italic 142+4 "None"
+~ Code 147+16 "Upload\u{a0}Paths\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Italic 164+4 "None"
+~ Code 169+16 "Bot\u{a0}PM\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Bold 188+2 "On"
+~ Code 191+16 "Save\u{a0}Mode\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Italic 210+3 "Off"
+[Upload To => userset:swap] [Upload With => userset:tog:USER_TOKENS]
+[Language => userset:menu:DEFAULT_LANG] [Rename Rules => userset:menu:NAME_SWAP]
+[Skip File Types => userset:menu:EXCLUDED_EXTENSIONS] [Upload Paths => userset:menu:UPLOAD_PATHS]
+[⬟ Bot PM => userset:tog:BOT_PM]:Success [⬠ Save Mode => userset:tog:SAVE_MODE]
+[← Back => userset:page:main]:Primary [✕ Close => userset:close]:Danger

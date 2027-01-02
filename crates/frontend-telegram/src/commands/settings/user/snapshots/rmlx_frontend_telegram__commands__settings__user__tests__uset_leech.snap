@@ -1,0 +1,44 @@
+---
+source: crates/frontend-telegram/src/commands/settings/user/tests.rs
+expression: "page(&h, menu, data).await"
+---
+⧉ Settings ⟩ Leech
+Split Size     1.95 GB
+Dump Chats     Movies, Shows
+Prefix         None
+Suffix         None
+Caption        <b>{filename}</b>
+Caption Style  Plain
+MediaInfo      ⬟ On
+As Document    ⬟ On
+Equal Splits   ⬠ Off
+Media Group    ⬠ Off
+~ Heading 0+18 "⧉ Settings ⟩ Leech"
+~ Blockquote { expandable: true } 19+227 "Split\u{a0}Size\u{a0}\u{a0}\u{a0}\u{a0} 1.95 GB\nDump\u{a0}Chats\u{a0}\u{a0}\u{a0}\u{a0} Movies, Shows\nPrefix\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} None\nSuffix\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} None\nCaption\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} <b>{filename}</b>\nCaption\u{a0}Style\u{a0} Plain\nMediaInfo\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} ⬟ On\nAs\u{a0}Document\u{a0}\u{a0}\u{a0} ⬟ On\nEqual\u{a0}Splits\u{a0}\u{a0} ⬠ Off\nMedia\u{a0}Group\u{a0}\u{a0}\u{a0} ⬠ Off"
+~ Code 19+14 "Split\u{a0}Size\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Bold 34+7 "1.95 GB"
+~ Code 42+14 "Dump\u{a0}Chats\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 57+13 "Movies, Shows"
+~ Code 71+14 "Prefix\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Italic 86+4 "None"
+~ Code 91+14 "Suffix\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Italic 106+4 "None"
+~ Code 111+14 "Caption\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 126+17 "<b>{filename}</b>"
+~ Code 144+14 "Caption\u{a0}Style\u{a0}"
+~ Italic 159+5 "Plain"
+~ Code 165+14 "MediaInfo\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Bold 182+2 "On"
+~ Code 185+14 "As\u{a0}Document\u{a0}\u{a0}\u{a0}"
+~ Bold 202+2 "On"
+~ Code 205+14 "Equal\u{a0}Splits\u{a0}\u{a0}"
+~ Italic 222+3 "Off"
+~ Code 226+14 "Media\u{a0}Group\u{a0}\u{a0}\u{a0}"
+~ Italic 243+3 "Off"
+[Thumbnail => userset:page:thumb]:Primary
+[Split Size => userset:menu:LEECH_SPLIT_SIZE] [Dump Chats => userset:menu:LEECH_DUMP_CHATS]
+[Prefix => userset:menu:LEECH_PREFIX] [Suffix => userset:menu:LEECH_SUFFIX]
+[Caption => userset:menu:LEECH_CAPTION] [Caption Style => userset:menu:LEECH_FONT]
+[⬟ MediaInfo => userset:tog:SHOW_MEDIAINFO]:Success [⬟ As Document => userset:tog:AS_DOCUMENT]:Success
+[⬠ Equal Splits => userset:tog:EQUAL_SPLITS] [⬠ Media Group => userset:tog:MEDIA_GROUP]
+[← Back => userset:page:main]:Primary [✕ Close => userset:close]:Danger

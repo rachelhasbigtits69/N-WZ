@@ -1,0 +1,7 @@
+---
+source: crates/frontend-telegram/src/commands/start.rs
+expression: "call(&h, super::login, STRANGER, \"Hunter2\").await.1"
+---
+⧉ Wrong password
+Check it and try again.
+~ Heading 0+16 "⧉ Wrong password"

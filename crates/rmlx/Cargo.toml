@@ -1,0 +1,91 @@
+# The bot's binary. Each provider and frontend is a feature; `mega` needs the MEGA SDK, `mongo` is for release
+# builds, and `test-mode` adds test-only commands that never ship.
+
+[package]
+name = "rmlx"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish = false
+
+[dependencies]
+anyhow = "1.0.105"
+async-trait = "0.1.92"
+flate2.workspace = true
+minisign-verify.workspace = true
+rmlx-ai = { workspace = true, optional = true }
+rmlx-engine.workspace = true
+rmlx-frontend-telegram.workspace = true
+rmlx-frontend-web = { workspace = true, optional = true }
+rmlx-migrate.workspace = true
+rmlx-net.workspace = true
+rmlx-plugin-api = { workspace = true, optional = true, features = ["manifest"] }
+rmlx-plugin-host = { workspace = true, optional = true }
+rmlx-provider-archive = { workspace = true, optional = true }
+rmlx-provider-aria2 = { workspace = true, optional = true }
+rmlx-provider-gdrive = { workspace = true, optional = true }
+rmlx-provider-http = { workspace = true, optional = true }
+rmlx-provider-jdownloader = { workspace = true, optional = true }
+rmlx-provider-media = { workspace = true, optional = true }
+rmlx-provider-mega = { workspace = true, optional = true }
+rmlx-provider-qbittorrent = { workspace = true, optional = true }
+rmlx-provider-rclone = { workspace = true, optional = true }
+rmlx-provider-sabnzbd = { workspace = true, optional = true }
+rmlx-provider-seedr = { workspace = true, optional = true }
+rmlx-provider-tg-clone = { workspace = true, optional = true }
+rmlx-provider-tg-transfer = { workspace = true, optional = true }
+rmlx-provider-torrent = { workspace = true, optional = true }
+rmlx-provider-ytdlp = { workspace = true, optional = true }
+rmlx-provider-youtube = { workspace = true, optional = true }
+rmlx-store.workspace = true
+rmlx-telegram.workspace = true
+rmlx-tools.workspace = true
+rmlx-types.workspace = true
+semver.workspace = true
+sha2.workspace = true
+tar.workspace = true
+tokio = { version = "1.54.1", features = ["fs", "macros", "rt-multi-thread", "signal", "sync"] }
+tokio-util = { version = "0.7.20", default-features = false }
+toml = { version = "1.2.3", default-features = false, features = ["std", "parse"] }
+tracing = { version = "0.1.44", default-features = false, features = ["std"] }
+tracing-subscriber = { version = "0.3.23", default-features = false, features = ["fmt", "ansi", "registry", "std"] }
+zip.workspace = true
+
+[features]
+default = [
+    "http", "torrent", "aria2", "qbittorrent", "tg-transfer", "ytdlp", "gdrive", "rclone", "archive", "media",
+    "jdownloader", "sabnzbd", "seedr", "tg-clone", "youtube", "plugins", "web",
+]
+http = ["dep:rmlx-provider-http"]
+torrent = ["dep:rmlx-provider-torrent"]
+aria2 = ["dep:rmlx-provider-aria2"]
+qbittorrent = ["dep:rmlx-provider-qbittorrent"]
+tg-transfer = ["dep:rmlx-provider-tg-transfer"]
+ytdlp = ["dep:rmlx-provider-ytdlp"]
+gdrive = ["dep:rmlx-provider-gdrive"]
+rclone = ["dep:rmlx-provider-rclone"]
+archive = ["dep:rmlx-provider-archive"]
+media = ["dep:rmlx-provider-media"]
+mega = ["dep:rmlx-provider-mega"]
+jdownloader = ["dep:rmlx-provider-jdownloader"]
+sabnzbd = ["dep:rmlx-provider-sabnzbd"]
+seedr = ["dep:rmlx-provider-seedr"]
+tg-clone = ["dep:rmlx-provider-tg-clone"]
+youtube = ["dep:rmlx-provider-youtube"]
+plugins = ["dep:rmlx-plugin-api", "dep:rmlx-plugin-host"]
+web = ["dep:rmlx-frontend-web"]
+ai = ["dep:rmlx-ai"]
+mongo = ["rmlx-store/mongo", "rmlx-migrate/mongo"]
+test-mode = []
+
+[lints]
+workspace = true
+
+[dev-dependencies]
+aws-lc-rs.workspace = true
+base64.workspace = true
+blake2.workspace = true
+rmlx-plugin-template.workspace = true
+rmlx-testkit.workspace = true
+tempfile = "3.27.0"
+tokio = { version = "1.54.1", features = ["io-util", "net"] }

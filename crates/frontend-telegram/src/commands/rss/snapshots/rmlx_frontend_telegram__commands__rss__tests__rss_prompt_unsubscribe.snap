@@ -1,0 +1,12 @@
+---
+source: crates/frontend-telegram/src/commands/rss/tests.rs
+expression: rendered
+---
+⧉ Unsubscribe
+Send the names of the feeds to remove, with spaces between them.
+The bot waits 60 seconds for your message.
+Movies News
+~ Heading 0+13 "⧉ Unsubscribe"
+~ Pre("") 122+11 "Movies News"
+[Unsubscribe all mine => rss:uallunsub:101]:Danger
+[← Back => rss:back:101]:Primary [✕ Close => rss:close:101]:Danger

@@ -1,0 +1,7 @@
+# Strings for the engine's prompts module.
+
+[prompt]
+ended = "This question is already over."
+invalid = "That answer doesn't fit the question."
+rename_unsupported = "Files of a torrent downloaded with aria2 can't be renamed."
+bad_rename = "This name isn't allowed. Choose another one."

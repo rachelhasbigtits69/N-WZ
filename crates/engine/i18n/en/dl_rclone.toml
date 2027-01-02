@@ -1,0 +1,10 @@
+# Strings for rclone downloads.
+
+[dl_rclone]
+failed = "{error}"
+bad_path = "This rclone path is not right: {path}. Write it like remote:folder/file."
+no_config = "No rclone config is set. Add your rclone.conf in /usetting."
+no_remote = "The rclone config has no remote named {remote}."
+stat_failed = "rclone could not read {path}: {error}"
+json = "rclone's answer could not be read: {error}"
+no_accounts = "The service accounts can't be used: {error}"

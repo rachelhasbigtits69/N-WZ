@@ -1,0 +1,9 @@
+---
+source: crates/frontend-telegram/src/commands/tasks/cancel/tests.rs
+expression: "text(&press(&h, OWNER, *at, \"cancelall:bot:a\").await)"
+---
+⧉ Cancel tasks ⟩ everyone's
+~ Heading 0+27 "⧉ Cancel tasks ⟩ everyone's"
+[Downloading => cancelall:ms:DL:a] [Download queue => cancelall:ms:QD:a]
+[All tasks => cancelall:ms:ALL:a]
+[My tasks => cancelall:user:m] [✕ Close => cancelall:close]:Danger

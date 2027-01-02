@@ -1,0 +1,15 @@
+---
+source: crates/frontend-telegram/src/commands/start.rs
+expression: "shown.to_string().replace(&token.to_string(), \"<token>\")"
+---
+⧉ One more tap
+Confirm below to use the bot.
+Lasts  1h
+Pass   <token>
+~ Heading 0+14 "⧉ One more tap"
+~ Blockquote { expandable: true } 45+49 "Lasts\u{a0} 1h\nPass\u{a0}\u{a0} <token>"
+~ Code 45+6 "Lasts\u{a0}"
+~ Code 55+6 "Pass\u{a0}\u{a0}"
+~ Code 62+32 "<token>"
+[Confirm => start:pass:<token>]:Success
+[Source -> https://github.com/SilentDemonSD/RMLX] [Updates -> https://t.me/WZMLX_Updates]

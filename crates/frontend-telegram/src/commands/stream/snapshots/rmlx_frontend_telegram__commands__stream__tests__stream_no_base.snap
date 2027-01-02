@@ -1,0 +1,7 @@
+---
+source: crates/frontend-telegram/src/commands/stream/tests.rs
+expression: "ready(\"STREAM_TOKENS = [\\\"1:x\\\"]\", \"\").await"
+---
+⧉ Streaming has no web address
+The bot's owner needs to set BASE_URL in /bsetting.
+~ Heading 0+30 "⧉ Streaming has no web address"

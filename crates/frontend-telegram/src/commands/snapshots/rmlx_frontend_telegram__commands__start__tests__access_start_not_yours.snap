@@ -1,0 +1,7 @@
+---
+source: crates/frontend-telegram/src/commands/start.rs
+expression: shown
+---
+⧉ This link belongs to someone else
+Ask the bot for your own link.
+~ Heading 0+35 "⧉ This link belongs to someone else"

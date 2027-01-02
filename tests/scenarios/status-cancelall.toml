@@ -1,0 +1,14 @@
+name = "status-cancelall"
+config = "QUEUE_DOWNLOAD = 1"
+
+[[step]]
+send = "/leech magnet:?xt=urn:btih:0123456789abcdef0123456789abcdef"
+
+[[step]]
+send = "/leech magnet:?xt=urn:btih:0123456789abcdef0123456789abcdef"
+
+[[step]]
+send = "/cancelall"
+
+[[step]]
+expect = "cancelall_menu"

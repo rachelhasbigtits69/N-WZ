@@ -1,0 +1,20 @@
+---
+source: crates/frontend-telegram/src/commands/tasks/status.rs
+expression: "press(&h, OWNER, *at, \"status:ov\").await.unwrap()"
+---
+⧉ Tasks ⟩ Info
+Downloading  2  ·  0 B/s
+CPU: 12%  |  FREE: 120 GB
+RAM: 38%  |  UPTM: 1h 30m
+DL: 0 B/s  |  UL: 0 B/s
+~ Heading 0+14 "⧉ Tasks ⟩ Info"
+~ Blockquote { expandable: true } 15+24 "Downloading\u{a0} 2  ·  0 B/s"
+~ Code 15+12 "Downloading\u{a0}"
+~ Blockquote { expandable: true } 40+75 "CPU: 12%  |  FREE: 120 GB\nRAM: 38%  |  UPTM: 1h 30m\nDL: 0 B/s  |  UL: 0 B/s"
+~ Bold 40+4 "CPU:"
+~ Bold 53+5 "FREE:"
+~ Bold 66+4 "RAM:"
+~ Bold 79+5 "UPTM:"
+~ Bold 92+3 "DL:"
+~ Bold 106+3 "UL:"
+[← Back => status:ref]:Primary

@@ -1,0 +1,20 @@
+// The bot's log, tagged with the plugin's name and rate-limited. `log`: writes one message at a level.
+
+/// The bot's log. Each line carries the plugin's name.
+interface log {
+    /// How important a line is.
+    enum level {
+        /// For the author. The log hides it at its usual level.
+        debug,
+        /// What the plugin did.
+        info,
+        /// Something the owner may want to look at.
+        warn,
+        /// Something went wrong.
+        error,
+    }
+
+    /// Writes one line, cut at 4096 bytes. After 20 lines in 10 seconds the bot drops the rest of them and says so.
+    /// Never log a secret.
+    log: func(level: level, message: string);
+}

@@ -1,0 +1,6 @@
+---
+source: crates/frontend-telegram/src/commands/tasks/mirror/tests.rs
+expression: rendered
+---
+u  ·  The rest of these tasks were cancelled.
+~ Mention(101) 0+1 "u"

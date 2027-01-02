@@ -1,0 +1,7 @@
+---
+source: crates/frontend-telegram/src/commands/images.rs
+expression: "sent(&h.fake.take()[0]).1"
+---
+⧉ Images
+There are no images. Add one with /addimage.
+~ Heading 0+8 "⧉ Images"

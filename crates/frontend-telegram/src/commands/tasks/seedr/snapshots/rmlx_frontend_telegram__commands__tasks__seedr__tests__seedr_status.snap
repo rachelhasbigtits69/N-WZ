@@ -1,0 +1,11 @@
+---
+source: crates/frontend-telegram/src/commands/tasks/seedr/tests.rs
+expression: download
+---
+⧉ Seedr ⟩ Downloading
+❯ Name  Big Buck Bunny
+━━━━━━──────────  40.5%
+~ Heading 0+21 "⧉ Seedr ⟩ Downloading"
+~ Code 22+7 "❯\u{a0}Name\u{a0}"
+~ Bold 30+14 "Big Buck Bunny"
+~ Bold 63+5 "40.5%"

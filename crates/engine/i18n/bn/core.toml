@@ -1,0 +1,4 @@
+# Strings for the core, in Bengali; a missing key falls back to en.
+
+[prompt]
+timeout = "সময়ের মধ্যে উত্তর না পাওয়ায় টাস্কটি বন্ধ হয়েছে।"

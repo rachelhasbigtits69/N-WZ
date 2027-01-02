@@ -1,0 +1,1 @@
+function e(e){let t=[`B`,`KB`,`MB`,`GB`,`TB`],n=e,r=0;for(;n>=1024&&r<4;)n/=1024,r++;return n.toFixed(r&&n<100?1:0)+` `+t[r]}function t(e){let t=Math.floor(e/86400),n=Math.floor(e%86400/3600);return(t?t+`d `:``)+(n?n+`h `:``)+Math.floor(e%3600/60)+`m`}export{e as n,t};

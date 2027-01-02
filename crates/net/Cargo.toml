@@ -1,0 +1,27 @@
+[package]
+name = "rmlx-net"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+description = "The RMLX Telegram bot's guarded HTTP client: allowed schemes only, private addresses refused"
+license.workspace = true
+repository.workspace = true
+readme = "README.md"
+
+[dependencies]
+percent-encoding.workspace = true
+reqwest = { version = "0.13.5", default-features = false, features = ["rustls", "http2"] }
+rmlx-types.workspace = true
+serde = { version = "1.0.229", features = ["derive"] }
+serde-pickle.workspace = true
+serde_json = "1.0.154"
+thiserror = "2.0.21"
+tokio = { version = "1.54.1", features = ["net", "time"] }
+url = "2.5.9"
+
+[lints]
+workspace = true
+
+[dev-dependencies]
+proptest = "1.12.0"
+tokio = { version = "1.54.1", features = ["rt", "macros", "net", "io-util"] }

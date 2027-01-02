@@ -1,0 +1,32 @@
+---
+source: crates/frontend-telegram/src/commands/stream/tests.rs
+expression: "ready(\"STREAM_TOKENS = [\\\"1:x\\\"]\\nBASE_URL = \\\"https://x.example\\\"\", \"\").await"
+---
+⧉ Watch or download by link
+Turns a Telegram file into a link you can play in a browser or download. Reply to a file, or send its link.
+/stream https://t.me/c/1234/56
+Many files         /stream [link]-[last id]
+One playlist page  /stream -pl [name] [links]
+One long video     /stream -m [name] [links]
+Your own cover     /stream -t [photo link] [link]
+Link with an end   /stream -ttl 1d2h3m [link]
+Delete a link      /stream [link] -d
+Short command      /sl
+~ Heading 0+27 "⧉ Watch or download by link"
+~ Pre("") 136+30 "/stream https://t.me/c/1234/56"
+~ Blockquote { expandable: true } 167+290 "Many\u{a0}files\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} /stream [link]-[last id]\nOne\u{a0}playlist\u{a0}page\u{a0} /stream -pl [name] [links]\nOne\u{a0}long\u{a0}video\u{a0}\u{a0}\u{a0}\u{a0} /stream -m [name] [links]\nYour\u{a0}own\u{a0}cover\u{a0}\u{a0}\u{a0}\u{a0} /stream -t [photo link] [link]\nLink\u{a0}with\u{a0}an\u{a0}end\u{a0}\u{a0} /stream -ttl 1d2h3m [link]\nDelete\u{a0}a\u{a0}link\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} /stream [link] -d\nShort\u{a0}command\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} /sl"
+~ Code 167+18 "Many\u{a0}files\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 186+24 "/stream [link]-[last id]"
+~ Code 211+18 "One\u{a0}playlist\u{a0}page\u{a0}"
+~ Code 230+26 "/stream -pl [name] [links]"
+~ Code 257+18 "One\u{a0}long\u{a0}video\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 276+25 "/stream -m [name] [links]"
+~ Code 302+18 "Your\u{a0}own\u{a0}cover\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 321+30 "/stream -t [photo link] [link]"
+~ Code 352+18 "Link\u{a0}with\u{a0}an\u{a0}end\u{a0}\u{a0}"
+~ Code 371+26 "/stream -ttl 1d2h3m [link]"
+~ Code 398+18 "Delete\u{a0}a\u{a0}link\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 417+17 "/stream [link] -d"
+~ Code 435+18 "Short\u{a0}command\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 454+3 "/sl"
+[← All commands => run:cmd:help]:Primary

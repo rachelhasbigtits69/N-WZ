@@ -1,0 +1,13 @@
+---
+source: crates/frontend-telegram/src/commands/settings/bot/tests.rs
+expression: "edited(&tap(&h, OWNER, menu, \"botset:key:LEECH_PREFIX\").await)"
+---
+⧉ LEECH_PREFIX
+Text put before each leeched file's caption.
+Now  [a]
+~ Heading 0+14 "⧉ LEECH_PREFIX"
+~ Blockquote { expandable: true } 60+8 "Now\u{a0} [a]"
+~ Code 60+4 "Now\u{a0}"
+~ Code 65+3 "[a]"
+[Change => botset:edit:LEECH_PREFIX]:Primary [Reset => botset:reset:LEECH_PREFIX]:Danger
+[← Back => botset:var:80]:Primary [✕ Close => botset:close]:Danger

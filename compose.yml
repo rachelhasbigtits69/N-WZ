@@ -1,0 +1,67 @@
+# Runs RMLX from the published image, in the folder that holds this file and config.toml, mounted as /rmlx. Start:
+# `docker compose up -d`; the folder must belong to uid 1000. For a second bot, make another folder with its own copy
+# of this file, its own config.toml and, for web pages, its own PORT; every folder is a separate bot. The commented
+# blocks are options: uncomment one whole.
+services:
+  rmlx:
+    image: ${RMLX_IMAGE:-rmlx-custom:latest}
+    build:
+      context: .
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    init: true
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    stop_grace_period: 30s
+    user: "1000:1000"
+    volumes:
+      - ./:/rmlx
+      # Downloads on another disk:
+      # - /mnt/disk/downloads:/rmlx/downloads
+      # With the tunnel below:
+      # - tunnel:/tunnel:ro
+    logging:
+      driver: local
+      options: { max-size: 10m, max-file: "3" }
+    # Web pages, with PORT=8080 in .env:
+    # environment:
+    #   PORT: ${PORT:?set PORT in .env}
+    #   TUNNEL_URL_FILE: /tunnel/tunnel_url.txt
+    #   TRUSTED_PROXIES: 127.0.0.1
+    # ports: ["${PORT}:${PORT}"]
+    # All traffic through the VPN below (then ports go under gluetun instead):
+    # network_mode: service:gluetun
+    # depends_on: [gluetun]
+
+  # A public trycloudflare.com address for the web pages, without opening a port:
+  # tunnel:
+  #   image: mysterysd/rmlx:tunnel
+  #   restart: unless-stopped
+  #   network_mode: service:rmlx
+  #   read_only: true
+  #   tmpfs: [/tmp]
+  #   cap_drop: [ALL]
+  #   security_opt: [no-new-privileges:true]
+  #   environment: { PORT: "${PORT}" }
+  #   volumes: [tunnel:/tunnel]
+
+  # A VPN, with your provider's settings in vpn.env (https://github.com/qdm12/gluetun-wiki):
+  # gluetun:
+  #   image: qmcgaw/gluetun:v3.41.3@sha256:fa19cc76b2af13d57a8d3dc3066f2ada061b1c761b8aecf989b3877c0486e027
+  #   restart: unless-stopped
+  #   cap_add: [NET_ADMIN]
+  #   devices: [/dev/net/tun:/dev/net/tun]
+  #   env_file: vpn.env
+
+  # Your own MongoDB, with DATABASE_URL = "mongodb://mongo:27017" in config.toml. Never publish its port:
+  # mongo:
+  #   image: mongo:8.0
+  #   command: ["--wiredTigerCacheSizeGB", "0.25"]
+  #   restart: unless-stopped
+  #   volumes: [mongo:/data/db]
+
+# volumes:
+#   tunnel:
+#   mongo:

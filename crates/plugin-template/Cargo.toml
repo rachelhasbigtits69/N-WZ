@@ -1,0 +1,30 @@
+# The plugin authors' test host, published beside `rmlx-plugin-api` under the same version. Its tests build the
+# plugin-host fixtures, so they stay out of the package.
+
+[package]
+name = "rmlx-plugin-template"
+version = "0.3.2"
+description = "Test RMLX plugins without a bot: a mock host with recorded HTTP, AI and tool answers"
+edition.workspace = true
+rust-version.workspace = true
+license = "MIT OR Apache-2.0"
+repository.workspace = true
+readme = "README.md"
+documentation = "https://docs.rs/rmlx-plugin-template"
+keywords = ["rmlx", "plugin", "testing", "mock", "wasm"]
+categories = ["development-tools::testing", "wasm"]
+exclude = ["tests"]
+
+[dependencies]
+rmlx-plugin-api = { workspace = true, features = ["host", "manifest"] }
+wasmtime.workspace = true
+wasmtime-wasi.workspace = true
+
+[dev-dependencies]
+tokio = { version = "1.54.1", features = ["rt", "macros"] }
+
+[package.metadata.docs.rs]
+all-features = true
+
+[lints]
+workspace = true

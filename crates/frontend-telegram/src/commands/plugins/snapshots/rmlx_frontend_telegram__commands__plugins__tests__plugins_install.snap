@@ -1,0 +1,19 @@
+---
+source: crates/frontend-telegram/src/commands/plugins/tests.rs
+expression: "shows(&h, SUDO, at, \"plugins:install\").await"
+---
+⧉ Add your own plugin
+Send its file, name its GitHub repository or give a link.
+Must contain  plugin.toml
+File types    .zip, .tar.gz
+Biggest size  16 MB
+A plugin can only do what the owner approves. Add only what you trust.
+~ Heading 0+21 "⧉ Add your own plugin"
+~ Blockquote { expandable: true } 80+73 "Must\u{a0}contain\u{a0} plugin.toml\nFile\u{a0}types\u{a0}\u{a0}\u{a0} .zip, .tar.gz\nBiggest\u{a0}size\u{a0} 16 MB"
+~ Code 80+13 "Must\u{a0}contain\u{a0}"
+~ Code 94+11 "plugin.toml"
+~ Code 106+13 "File\u{a0}types\u{a0}\u{a0}\u{a0}"
+~ Code 134+13 "Biggest\u{a0}size\u{a0}"
+[Send a file => plugins:upload] [From GitHub => plugins:github]
+[From a link => plugins:url]
+[← Back => plugins:main]:Primary [✕ Close => plugins:close]:Danger

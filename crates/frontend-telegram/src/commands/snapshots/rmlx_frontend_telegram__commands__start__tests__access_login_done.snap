@@ -1,0 +1,7 @@
+---
+source: crates/frontend-telegram/src/commands/start.rs
+expression: "call(&h, super::login, STRANGER, \"hunter2 extra\").await.1"
+---
+⧉ You are signed in
+You can use the bot now.
+~ Heading 0+19 "⧉ You are signed in"

@@ -1,0 +1,5 @@
+---
+source: crates/frontend-telegram/src/admin.rs
+expression: "render::error(&tr, &e)"
+---
+You can't do this to the owner or another sudo user.

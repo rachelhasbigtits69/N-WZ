@@ -1,0 +1,7 @@
+# Strings for Telegram uploads.
+
+[ul_tg]
+no_chat = "There is no chat to send the files to."
+no_files = "There is nothing to upload. Your Skip File Types setting may leave out all the files."
+corrupted = "The files are damaged or could not be sent. {error}"
+refused = "Telegram did not take the files. {error}"

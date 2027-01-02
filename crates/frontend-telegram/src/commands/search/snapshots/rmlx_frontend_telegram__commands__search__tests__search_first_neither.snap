@@ -1,0 +1,7 @@
+---
+source: crates/frontend-telegram/src/commands/search/tests.rs
+expression: sent(first).1
+---
+⧉ Torrent search is not set up
+The bot's owner can turn it on with SEARCH_API_LINK or SEARCH_PLUGINS in /bsetting.
+~ Heading 0+30 "⧉ Torrent search is not set up"

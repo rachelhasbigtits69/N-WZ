@@ -1,0 +1,6 @@
+[gd]
+type = drive
+token = {}
+[c]
+type = crypt
+remote = gd:secret

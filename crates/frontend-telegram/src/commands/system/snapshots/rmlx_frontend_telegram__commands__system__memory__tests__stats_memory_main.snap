@@ -1,0 +1,20 @@
+---
+source: crates/frontend-telegram/src/commands/system/memory.rs
+expression: main
+---
+⧉ Memory ⟩ the bot uses 24 MB
+❯ ━━━━━━────────── 37.5%
+Free RAM    5 GB
+Server RAM  8 GB
+Bot Peak    32 MB
+Swap        0 B of 2 GB
+~ Heading 0+29 "⧉ Memory ⟩ the bot uses 24 MB"
+~ Code 30+18 "❯ ━━━━━━──────────"
+~ Bold 49+5 "37.5%"
+~ Blockquote { expandable: true } 55+75 "Free\u{a0}RAM\u{a0}\u{a0}\u{a0} 5 GB\nServer\u{a0}RAM\u{a0} 8 GB\nBot\u{a0}Peak\u{a0}\u{a0}\u{a0} 32 MB\nSwap\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} 0 B of 2 GB"
+~ Code 55+11 "Free\u{a0}RAM\u{a0}\u{a0}\u{a0}"
+~ Code 72+11 "Server\u{a0}RAM\u{a0}"
+~ Code 89+11 "Bot\u{a0}Peak\u{a0}\u{a0}\u{a0}"
+~ Code 107+11 "Swap\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+[Details => memory:detail] [Top programs => memory:top]
+[⟳ Refresh => memory:main]:Primary [✕ Close => memory:close]:Danger

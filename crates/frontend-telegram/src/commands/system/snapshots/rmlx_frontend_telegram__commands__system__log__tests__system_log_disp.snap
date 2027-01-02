@@ -1,0 +1,57 @@
+---
+source: crates/frontend-telegram/src/commands/system/log.rs
+expression: rendered
+---
+⧉ Last lines: 48 ⟩ rmlx.log
+2026-12-06T10:00:00Z  INFO rmlx: line 053 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+2026-12-06T10:00:00Z  INFO rmlx: line 054 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+2026-12-06T10:00:00Z  INFO rmlx: line 055 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+2026-12-06T10:00:00Z  INFO rmlx: line 056 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+2026-12-06T10:00:00Z  INFO rmlx: line 057 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+2026-12-06T10:00:00Z  INFO rmlx: line 058 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+2026-12-06T10:00:00Z  INFO rmlx: line 059 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+2026-12-06T10:00:00Z  INFO rmlx: line 060 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+2026-12-06T10:00:00Z  INFO rmlx: line 061 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+2026-12-06T10:00:00Z  INFO rmlx: line 062 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+2026-12-06T10:00:00Z  INFO rmlx: line 063 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+2026-12-06T10:00:00Z  INFO rmlx: line 064 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+2026-12-06T10:00:00Z  INFO rmlx: line 065 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+2026-12-06T10:00:00Z  INFO rmlx: line 066 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+2026-12-06T10:00:00Z  INFO rmlx: line 067 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+2026-12-06T10:00:00Z  INFO rmlx: line 068 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+2026-12-06T10:00:00Z  INFO rmlx: line 069 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+2026-12-06T10:00:00Z  INFO rmlx: line 070 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+2026-12-06T10:00:00Z  INFO rmlx: line 071 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+2026-12-06T10:00:00Z  INFO rmlx: line 072 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+2026-12-06T10:00:00Z  INFO rmlx: line 073 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+2026-12-06T10:00:00Z  INFO rmlx: line 074 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+2026-12-06T10:00:00Z  INFO rmlx: line 075 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+2026-12-06T10:00:00Z  INFO rmlx: line 076 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+2026-12-06T10:00:00Z  INFO rmlx: line 077 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+2026-12-06T10:00:00Z  INFO rmlx: line 078 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+2026-12-06T10:00:00Z  INFO rmlx: line 079 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+2026-12-06T10:00:00Z  INFO rmlx: line 080 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+2026-12-06T10:00:00Z  INFO rmlx: line 081 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+2026-12-06T10:00:00Z  INFO rmlx: line 082 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+2026-12-06T10:00:00Z  INFO rmlx: line 083 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+2026-12-06T10:00:00Z  INFO rmlx: line 084 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+2026-12-06T10:00:00Z  INFO rmlx: line 085 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+2026-12-06T10:00:00Z  INFO rmlx: line 086 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+2026-12-06T10:00:00Z  INFO rmlx: line 087 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+2026-12-06T10:00:00Z  INFO rmlx: line 088 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+2026-12-06T10:00:00Z  INFO rmlx: line 089 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+2026-12-06T10:00:00Z  INFO rmlx: line 090 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+2026-12-06T10:00:00Z  INFO rmlx: line 091 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+2026-12-06T10:00:00Z  INFO rmlx: line 092 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+2026-12-06T10:00:00Z  INFO rmlx: line 093 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+2026-12-06T10:00:00Z  INFO rmlx: line 094 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+2026-12-06T10:00:00Z  INFO rmlx: line 095 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+2026-12-06T10:00:00Z  INFO rmlx: line 096 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+2026-12-06T10:00:00Z  INFO rmlx: line 097 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+2026-12-06T10:00:00Z  INFO rmlx: line 098 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+2026-12-06T10:00:00Z  INFO rmlx: line 099 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+2026-12-06T10:00:00Z  INFO rmlx: line 100 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+~ Heading 0+27 "⧉ Last lines: 48 ⟩ rmlx.log"
+~ Code 19+8 "rmlx.log"
+~ Blockquote { expandable: true } 28+3503 "2026-12-06T10:00:00Z  INFO rmlx: line 053 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n2026-12-06T10:00:00Z  INFO rmlx: line 054 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n2026-12-06T10:00:00Z  INFO rmlx: line 055 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n2026-12-06T10:00:00Z  INFO rmlx: line 056 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n2026-12-06T10:00:00Z  INFO rmlx: line 057 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n2026-12-06T10:00:00Z  INFO rmlx: line 058 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n2026-12-06T10:00:00Z  INFO rmlx: line 059 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n2026-12-06T10:00:00Z  INFO rmlx: line 060 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n2026-12-06T10:00:00Z  INFO rmlx: line 061 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n2026-12-06T10:00:00Z  INFO rmlx: line 062 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n2026-12-06T10:00:00Z  INFO rmlx: line 063 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n2026-12-06T10:00:00Z  INFO rmlx: line 064 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n2026-12-06T10:00:00Z  INFO rmlx: line 065 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n2026-12-06T10:00:00Z  INFO rmlx: line 066 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n2026-12-06T10:00:00Z  INFO rmlx: line 067 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n2026-12-06T10:00:00Z  INFO rmlx: line 068 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n2026-12-06T10:00:00Z  INFO rmlx: line 069 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n2026-12-06T10:00:00Z  INFO rmlx: line 070 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n2026-12-06T10:00:00Z  INFO rmlx: line 071 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n2026-12-06T10:00:00Z  INFO rmlx: line 072 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n2026-12-06T10:00:00Z  INFO rmlx: line 073 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n2026-12-06T10:00:00Z  INFO rmlx: line 074 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n2026-12-06T10:00:00Z  INFO rmlx: line 075 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n2026-12-06T10:00:00Z  INFO rmlx: line 076 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n2026-12-06T10:00:00Z  INFO rmlx: line 077 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n2026-12-06T10:00:00Z  INFO rmlx: line 078 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n2026-12-06T10:00:00Z  INFO rmlx: line 079 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n2026-12-06T10:00:00Z  INFO rmlx: line 080 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n2026-12-06T10:00:00Z  INFO rmlx: line 081 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n2026-12-06T10:00:00Z  INFO rmlx: line 082 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n2026-12-06T10:00:00Z  INFO rmlx: line 083 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n2026-12-06T10:00:00Z  INFO rmlx: line 084 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n2026-12-06T10:00:00Z  INFO rmlx: line 085 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n2026-12-06T10:00:00Z  INFO rmlx: line 086 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n2026-12-06T10:00:00Z  INFO rmlx: line 087 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n2026-12-06T10:00:00Z  INFO rmlx: line 088 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n2026-12-06T10:00:00Z  INFO rmlx: line 089 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n2026-12-06T10:00:00Z  INFO rmlx: line 090 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n2026-12-06T10:00:00Z  INFO rmlx: line 091 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n2026-12-06T10:00:00Z  INFO rmlx: line 092 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n2026-12-06T10:00:00Z  INFO rmlx: line 093 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n2026-12-06T10:00:00Z  INFO rmlx: line 094 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n2026-12-06T10:00:00Z  INFO rmlx: line 095 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n2026-12-06T10:00:00Z  INFO rmlx: line 096 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n2026-12-06T10:00:00Z  INFO rmlx: line 097 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n2026-12-06T10:00:00Z  INFO rmlx: line 098 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n2026-12-06T10:00:00Z  INFO rmlx: line 099 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n2026-12-06T10:00:00Z  INFO rmlx: line 100 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+[✕ Close => log:close]:Danger

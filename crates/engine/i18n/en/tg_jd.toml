@@ -1,0 +1,4 @@
+# Strings for JDownloader in Telegram.
+[tg_jd]
+sync_started = "Syncing. JDownloader restarts, which takes up to 10 seconds."
+sync_failed = "JDownloader was not synced"

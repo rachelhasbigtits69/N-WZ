@@ -1,0 +1,28 @@
+---
+source: crates/frontend-telegram/src/ui/status/tests.rs
+expression: "overview(&tr(), &rows, &sample())"
+---
+⧉ Tasks ⟩ Info
+Downloading     1  ·  5 MB/s
+Uploading       1  ·  5 MB/s
+Download queue  1
+Seeding         1  ·  5 MB/s
+Writing tags    1
+CPU: 12%  |  FREE: 120 GB
+RAM: 38%  |  UPTM: 1h 30m
+DL: 5 MB/s  |  UL: 10 MB/s
+~ Heading 0+14 "⧉ Tasks ⟩ Info"
+~ Blockquote { expandable: true } 15+122 "Downloading\u{a0}\u{a0}\u{a0}\u{a0} 1  ·  5 MB/s\nUploading\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} 1  ·  5 MB/s\nDownload\u{a0}queue\u{a0} 1\nSeeding\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} 1  ·  5 MB/s\nWriting\u{a0}tags\u{a0}\u{a0}\u{a0} 1"
+~ Code 15+15 "Downloading\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 44+15 "Uploading\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 73+15 "Download\u{a0}queue\u{a0}"
+~ Code 91+15 "Seeding\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 120+15 "Writing\u{a0}tags\u{a0}\u{a0}\u{a0}"
+~ Blockquote { expandable: true } 138+78 "CPU: 12%  |  FREE: 120 GB\nRAM: 38%  |  UPTM: 1h 30m\nDL: 5 MB/s  |  UL: 10 MB/s"
+~ Bold 138+4 "CPU:"
+~ Bold 151+5 "FREE:"
+~ Bold 164+4 "RAM:"
+~ Bold 177+5 "UPTM:"
+~ Bold 190+3 "DL:"
+~ Bold 205+3 "UL:"
+[← Back => status:ref]:Primary

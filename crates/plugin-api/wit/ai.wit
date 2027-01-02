@@ -1,0 +1,21 @@
+// One-shot completions from the bot's AI, for a plugin with the `ai` permission. `complete`: answers a prompt as
+// text, or as JSON fitting `schema`; no tools, sizes capped, charged to the user who ran the command. The plugin
+// never sees the key, and the answer is untrusted text.
+
+/// One question to the bot's AI, one answer. For command plugins with the `ai` permission.
+interface ai {
+    use types.{error};
+
+    /// Asks the AI and waits for its whole answer, for at most 60 seconds.
+    ///
+    /// - `prompt`: at most 32 KiB. The model has no tools and remembers no earlier prompt.
+    /// - `schema`: a JSON Schema as text, at most 8 KiB. With it the answer is JSON text that fits the schema.
+    ///
+    /// The answer is at most 16 KiB. It is charged to the user who ran the command. It is untrusted text: escape it
+    /// into a reply, never run it and never build a command line from it.
+    ///
+    /// Fails with `refused` when `ai` isn't granted, with `too-large` when a size is passed, with `timeout` after 60
+    /// seconds, and with `failed` when the bot has no AI set up, the user's budget is used up or the model can't
+    /// answer.
+    complete: func(prompt: string, schema: option<string>) -> result<string, error>;
+}

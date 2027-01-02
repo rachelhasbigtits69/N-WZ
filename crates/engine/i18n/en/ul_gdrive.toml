@@ -1,0 +1,10 @@
+# Strings for Google Drive uploads.
+
+[ul_gdrive]
+no_token = "No Google account is connected. Add your token.pickle in /usetting."
+no_destination = "You have no cloud folder set. Use /leech to get files here in Telegram, or pick your Google Drive folder in /usetting."
+failed = "{error}"
+same_token = "Copying needs the same Google account for the link and the folder you copy to."
+rate_limit = "Google's upload limit for today is reached. Try again tomorrow."
+clone_failed = "Google Drive could not copy this: {error}"
+share = "{error}"

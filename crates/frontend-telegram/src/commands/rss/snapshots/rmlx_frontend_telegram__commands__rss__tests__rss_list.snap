@@ -1,0 +1,25 @@
+---
+source: crates/frontend-telegram/src/commands/rss/tests.rs
+expression: rendered
+---
+⧉ My feeds ⟩ 1
+
+Title
+Feed link       https://feeds.test/a
+Command         mirror
+Must have       1080 or 720
+Must not have   Not set
+Match capitals  ⬟ On
+~ Heading 0+14 "⧉ My feeds ⟩ 1"
+~ Bold 16+5 "Title"
+~ Blockquote { expandable: true } 22+132 "Feed\u{a0}link\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} https://feeds.test/a\nCommand\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} mirror\nMust\u{a0}have\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} 1080 or 720\nMust\u{a0}not\u{a0}have\u{a0}\u{a0} Not set\nMatch\u{a0}capitals\u{a0} ⬟ On"
+~ Code 22+15 "Feed\u{a0}link\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 38+20 "https://feeds.test/a"
+~ Code 59+15 "Command\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 75+6 "mirror"
+~ Code 82+15 "Must\u{a0}have\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 98+11 "1080 or 720"
+~ Code 110+15 "Must\u{a0}not\u{a0}have\u{a0}\u{a0}"
+~ Code 134+15 "Match\u{a0}capitals\u{a0}"
+~ Bold 152+2 "On"
+[← Back => rss:back:7]:Primary [✕ Close => rss:close:7]:Danger

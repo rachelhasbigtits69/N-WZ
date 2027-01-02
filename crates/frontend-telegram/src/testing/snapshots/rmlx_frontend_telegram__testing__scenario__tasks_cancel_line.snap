@@ -1,0 +1,6 @@
+---
+source: crates/frontend-telegram/src/testing/scenario.rs
+expression: "line.replace(&tag, \"<tag>\")"
+---
+/mirror https://a.b/1 -i 3 -n x
+[Cancel the rest => multi:stop:<tag>]:Danger

@@ -1,0 +1,37 @@
+---
+source: crates/frontend-telegram/src/commands/settings/user/tests.rs
+expression: "page(&h, menu, data).await"
+---
+⧉ FFmpeg Commands
+Your own video commands, saved under short names. Add one to a task with -ff and its name.
+Now  {'mp3': ['-i mltb.audio mltb.mp3'], 'srt': ['-i mltb.mkv mltb.srt']}
+
+Press Change, then send each name with its list of commands.
+{"mp3": ["-i mltb.audio -c:a libmp3lame -q:a 2 mltb.mp3"]}
+Do not write the word ffmpeg; start with the options. Every command needs -i. One name can have several commands. With the example, add -ff mp3 to your task.
+Which files it runs on
+mltb.mkv only mkv files
+mltb.video all videos
+mltb.audio all sound files
+A result called mltb without an ending keeps the ending of the input.
+Add -del to a command to delete the original file afterwards.
+Setting Name ⟩ FFMPEG_CMDS
+~ Heading 0+17 "⧉ FFmpeg Commands"
+~ Blockquote { expandable: true } 109+73 "Now\u{a0} {'mp3': ['-i mltb.audio mltb.mp3'], 'srt': ['-i mltb.mkv mltb.srt']}"
+~ Code 109+4 "Now\u{a0}"
+~ Code 114+68 "{'mp3': ['-i mltb.audio mltb.mp3'], 'srt': ['-i mltb.mkv mltb.srt']}"
+~ Pre("") 245+58 "{\"mp3\": [\"-i mltb.audio -c:a libmp3lame -q:a 2 mltb.mp3\"]}"
+~ Blockquote { expandable: true } 304+412 "Do not write the word ffmpeg; start with the options. Every command needs -i. One name can have several commands. With the example, add -ff mp3 to your task.\nWhich files it runs on\nmltb.mkv only mkv files\nmltb.video all videos\nmltb.audio all sound files\nA result called mltb without an ending keeps the ending of the input.\nAdd -del to a command to delete the original file afterwards.\nSetting Name ⟩ FFMPEG_CMDS"
+~ Code 378+2 "-i"
+~ Code 440+7 "-ff mp3"
+~ Bold 462+22 "Which files it runs on"
+~ Code 485+8 "mltb.mkv"
+~ Code 509+10 "mltb.video"
+~ Code 531+10 "mltb.audio"
+~ Code 574+4 "mltb"
+~ Code 632+4 "-del"
+~ Bold 690+12 "Setting Name"
+~ Code 705+11 "FFMPEG_CMDS"
+[Change => userset:set:FFMPEG_CMDS]:Primary [Reset => userset:reset:FFMPEG_CMDS]:Danger
+[Add one => userset:addone:FFMPEG_CMDS] [Remove one => userset:rmone:FFMPEG_CMDS]
+[← Back => userset:page:ffset]:Primary [✕ Close => userset:close]:Danger

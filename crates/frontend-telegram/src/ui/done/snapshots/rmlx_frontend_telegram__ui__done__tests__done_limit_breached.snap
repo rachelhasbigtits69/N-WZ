@@ -1,0 +1,36 @@
+---
+source: crates/frontend-telegram/src/ui/done/tests.rs
+expression: rendered
+---
+⧉ Mirror ⟩ Stopped
+❯ Name    Movie.2024.mkv
+❯ Status  Stopped
+❯ Size    1.5 GB
+❯ User    User
+Time      1h 2m
+Stage     Downloading
+In Mode   Torrent
+Out Mode  Telegram
+Engine    aria2
+UserID    101
+⮚ This is over a limit the bot's owner set. Torrent limit: 2 GB.
+~ Heading 0+18 "⧉ Mirror ⟩ Stopped"
+~ Code 19+9 "❯\u{a0}Name\u{a0}\u{a0}\u{a0}"
+~ Bold 29+14 "Movie.2024.mkv"
+~ Code 44+9 "❯\u{a0}Status\u{a0}"
+~ Bold 54+7 "Stopped"
+~ Code 62+9 "❯\u{a0}Size\u{a0}\u{a0}\u{a0}"
+~ Bold 72+6 "1.5 GB"
+~ Code 79+9 "❯\u{a0}User\u{a0}\u{a0}\u{a0}"
+~ Mention(101) 89+4 "User"
+~ Bold 89+4 "User"
+~ Blockquote { expandable: true } 94+104 "Time\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} 1h 2m\nStage\u{a0}\u{a0}\u{a0}\u{a0} Downloading\nIn\u{a0}Mode\u{a0}\u{a0} Torrent\nOut\u{a0}Mode\u{a0} Telegram\nEngine\u{a0}\u{a0}\u{a0} aria2\nUserID\u{a0}\u{a0}\u{a0} 101"
+~ Code 94+9 "Time\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 110+9 "Stage\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 132+9 "In\u{a0}Mode\u{a0}\u{a0}"
+~ Code 150+9 "Out\u{a0}Mode\u{a0}"
+~ Code 169+9 "Engine\u{a0}\u{a0}\u{a0}"
+~ Italic 179+5 "aria2"
+~ Code 185+9 "UserID\u{a0}\u{a0}\u{a0}"
+~ Code 195+3 "101"
+~ Italic 201+62 "This is over a limit the bot's owner set. Torrent limit: 2 GB."

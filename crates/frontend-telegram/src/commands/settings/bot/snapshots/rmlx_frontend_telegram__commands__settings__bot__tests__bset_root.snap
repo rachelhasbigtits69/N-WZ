@@ -1,0 +1,15 @@
+---
+source: crates/frontend-telegram/src/commands/settings/bot/tests.rs
+expression: "sent(&h.fake.take()[0]).1"
+---
+⧉ Bot settings
+Features on  17 of 21
+Limits set   3 of 22
+~ Heading 0+14 "⧉ Bot settings"
+~ Blockquote { expandable: true } 15+42 "Features\u{a0}on\u{a0} 17 of 21\nLimits\u{a0}set\u{a0}\u{a0} 3 of 22"
+~ Code 15+12 "Features\u{a0}on\u{a0}"
+~ Code 37+12 "Limits\u{a0}set\u{a0}\u{a0}"
+[All settings => botset:var:0] [Features => botset:onoff]
+[Limits => botset:lim:0] [Private files => botset:priv]
+[qBittorrent => botset:qbit:0:v] [aria2 => botset:aria:0:v]
+[✕ Close => botset:close]:Danger

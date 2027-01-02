@@ -1,0 +1,5 @@
+name = "resolver"
+version = "0.1.0"
+kind = "resolver"
+api = "0.3"
+domains = ["*.example.com"]

@@ -1,0 +1,10 @@
+# Strings for Telegram downloads.
+
+[dl_tg]
+need_session = "This is a private link. The bot needs a USER_SESSION_STRING to open it."
+no_access = "The bot can't open this chat: {error}"
+not_member = "You are not in that chat, or the bot can't check it. The bot reads only chats you are in, your own chat with it, and public chats."
+not_found = "The message was not found. It may have been deleted."
+no_document = "There is no file in that message. If you use your own account to download, do it in a group."
+duplicate = "This file is already being downloaded."
+failed = "{error}"

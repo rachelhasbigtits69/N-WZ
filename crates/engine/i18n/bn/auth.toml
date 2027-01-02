@@ -1,0 +1,10 @@
+# Strings for the engine's auth module, in Bengali; a missing key falls back to en.
+
+[auth]
+no_role = "আপনার এই বট ব্যবহারের অনুমতি নেই।"
+blacklisted = "আপনি ব্ল্যাকলিস্টে আছেন।"
+sudo_only = "শুধু sudo ব্যবহারকারী ও মালিক এটি করতে পারেন।"
+owner_only = "শুধু মালিক এটি করতে পারেন।"
+protected = "মালিক বা অন্য sudo ব্যবহারকারীর উপর এটি করা যায় না।"
+unavailable = "এখন অনুমতি যাচাই করা যাচ্ছে না। পরে আবার চেষ্টা করুন।"
+from_config = "এটি বটের সেটিংসে (SUDO_USERS বা AUTHORIZED_CHATS) দেওয়া হয়েছে, তাই সেখানেই বদলাতে হবে।"

@@ -1,0 +1,61 @@
+// Files in the task folder (`fs:task`) or the plugin's data folder (`fs:plugin-data`), by path relative to it; a link
+// is never followed. `open`: a handle, where mode `write` creates or truncates; `read`: up to `max` bytes, empty at
+// the end; `write`, `close`; `list`: a folder's entries; `remove`: deletes one.
+
+/// Files in the task's folder and in the plugin's own data folder.
+///
+/// A path is relative to the folder, with `/` between its parts. An absolute path, a path with `..` and a path through
+/// a link are refused. A plugin works with handles and never learns where the folders are.
+interface fs {
+    use types.{error, file-handle};
+
+    /// Which folder a path starts in.
+    enum folder {
+        /// The folder of the task this call works for. Needs `fs:task`. Refused where there is no task: in a command or
+        /// search plugin.
+        task,
+        /// The plugin's own folder. Needs `fs:plugin-data`. It outlives a restart and an update of the plugin,
+        /// but not its removal.
+        plugin-data,
+    }
+
+    /// What a file is opened for.
+    enum mode {
+        /// Read an existing file.
+        read,
+        /// Make the file, or replace it with an empty one.
+        write,
+        /// Write at the end of the file, and make it if there is none.
+        append,
+    }
+
+    /// One file or folder in a listing.
+    record entry {
+        /// The name, without the path.
+        name: string,
+        /// The size in bytes. It means nothing for a folder.
+        size: u64,
+        /// Whether it is a folder.
+        dir: bool,
+    }
+
+    /// Opens a file and returns its handle, which works until this call into the plugin ends.
+    ///
+    /// `write` and `append` make missing parent folders. They refuse a name that isn't safe to store, such as one with
+    /// a leading dot or a control character.
+    ///
+    /// Fails with `refused` for a missing permission or a bad path, and with `not-found` when there is no such file.
+    open: func(folder: folder, path: string, mode: mode) -> result<file-handle, error>;
+    /// Reads the next bytes: at most `max`, and never more than 1 MiB a call. Only an empty list means the end of the
+    /// file; a short one doesn't. The handle must be open for reading.
+    read: func(file: file-handle, max: u32) -> result<list<u8>, error>;
+    /// Writes all of `data`. The handle must be open for writing or appending.
+    write: func(file: file-handle, data: list<u8>) -> result<_, error>;
+    /// Closes a handle. Closing it twice is harmless. The bot closes what is left when the call into the plugin ends.
+    close: func(file: file-handle);
+    /// Lists a folder, sorted by name, without the contents of its subfolders. Links are left out. An empty `path` is
+    /// the folder itself.
+    %list: func(folder: folder, path: string) -> result<list<entry>, error>;
+    /// Deletes a file, or a folder with everything in it. The task or data folder itself can't be removed.
+    remove: func(folder: folder, path: string) -> result<_, error>;
+}

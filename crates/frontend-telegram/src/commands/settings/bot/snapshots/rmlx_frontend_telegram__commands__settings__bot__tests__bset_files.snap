@@ -1,0 +1,39 @@
+---
+source: crates/frontend-telegram/src/commands/settings/bot/tests.rs
+expression: "edited(&tap(&h, OWNER, menu, \"botset:priv\").await)"
+---
+⧉ Private files
+config.toml      ⬠ Not saved
+token.pickle     ⬠ Not saved
+rclone.conf      ⬠ Not saved
+accounts.zip     ⬠ Not saved
+list_drives.txt  ⬠ Not saved
+shortener.txt    ⬠ Not saved
+categories.txt   ⬠ Not saved
+cookies.txt      ⬠ Not saved
+terabox.txt      ⬠ Not saved
+.netrc           ⬠ Not saved
+~ Heading 0+15 "⧉ Private files"
+~ Blockquote { expandable: true } 16+289 "config.toml\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} ⬠ Not saved\ntoken.pickle\u{a0}\u{a0}\u{a0}\u{a0} ⬠ Not saved\nrclone.conf\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} ⬠ Not saved\naccounts.zip\u{a0}\u{a0}\u{a0}\u{a0} ⬠ Not saved\nlist_drives.txt\u{a0} ⬠ Not saved\nshortener.txt\u{a0}\u{a0}\u{a0} ⬠ Not saved\ncategories.txt\u{a0}\u{a0} ⬠ Not saved\ncookies.txt\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} ⬠ Not saved\nterabox.txt\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} ⬠ Not saved\n.netrc\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} ⬠ Not saved"
+~ Code 16+16 "config.toml\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Italic 35+9 "Not saved"
+~ Code 45+16 "token.pickle\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Italic 64+9 "Not saved"
+~ Code 74+16 "rclone.conf\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Italic 93+9 "Not saved"
+~ Code 103+16 "accounts.zip\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Italic 122+9 "Not saved"
+~ Code 132+16 "list_drives.txt\u{a0}"
+~ Italic 151+9 "Not saved"
+~ Code 161+16 "shortener.txt\u{a0}\u{a0}\u{a0}"
+~ Italic 180+9 "Not saved"
+~ Code 190+16 "categories.txt\u{a0}\u{a0}"
+~ Italic 209+9 "Not saved"
+~ Code 219+16 "cookies.txt\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Italic 238+9 "Not saved"
+~ Code 248+16 "terabox.txt\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Italic 267+9 "Not saved"
+~ Code 277+16 ".netrc\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Italic 296+9 "Not saved"
+[Upload or delete => botset:pedit] [Write a file => botset:pnew]
+[← Back => botset:root]:Primary [✕ Close => botset:close]:Danger

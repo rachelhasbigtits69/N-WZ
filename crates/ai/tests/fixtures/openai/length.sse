@@ -1,0 +1,10 @@
+data: {"id":"chatcmpl-A1","object":"chat.completion.chunk","created":1760000000,"model":"gpt-5","choices":[{"index":0,"delta":{"role":"assistant","content":"Searching."},"finish_reason":null}]}
+
+data: {"id":"chatcmpl-A1","object":"chat.completion.chunk","created":1760000000,"model":"gpt-5","choices":[{"index":0,"delta":{"tool_calls":[{"index":0,"id":"call_03L1","type":"function","function":{"name":"search","arguments":"{\"query\": \"ubu"}}]},"finish_reason":null}]}
+
+data: {"id":"chatcmpl-A1","object":"chat.completion.chunk","created":1760000000,"model":"gpt-5","choices":[{"index":0,"delta":{},"finish_reason":"length"}]}
+
+data: {"id":"chatcmpl-A1","object":"chat.completion.chunk","created":1760000000,"model":"gpt-5","choices":[],"usage":{"prompt_tokens":70,"completion_tokens":1024,"total_tokens":1094,"prompt_tokens_details":{"cached_tokens":0}}}
+
+data: [DONE]
+

@@ -1,0 +1,18 @@
+---
+source: crates/frontend-telegram/src/commands/settings/bot/tests.rs
+expression: "edited(&tap(&h, OWNER, menu, \"botset:onoff\").await)"
+---
+⧉ Features
+~ Heading 0+10 "⧉ Features"
+[⬟ Torrents => botset:tog:DISABLE_TORRENTS:on]:Success [⬠ Leech => botset:tog:DISABLE_LEECH:off]
+[⬟ Mirror => botset:tog:DISABLE_MIRROR:on]:Success [⬟ Bulk tasks => botset:tog:DISABLE_BULK:on]:Success
+[⬟ Multi-link => botset:tog:DISABLE_MULTI:on]:Success [⬟ Seeding => botset:tog:DISABLE_SEED:on]:Success
+[⬟ FFmpeg commands => botset:tog:DISABLE_FF_MODE:on]:Success [⬟ Screenshots => botset:tog:DISABLE_SCREENSHOTS:on]:Success
+[⬟ MEGA => botset:tog:DISABLE_MEGA:on]:Success [⬟ Plugins => botset:tog:DISABLE_PLUGINS:on]:Success
+[⬠ JDownloader => botset:tog:DISABLE_JD:off] [⬠ Usenet => botset:tog:DISABLE_NZB:off]
+[⬠ Seedr => botset:tog:DISABLE_SEEDR:off] [⬟ RSS feeds => botset:tog:DISABLE_RSS:on]:Success
+[⬟ Torrent search => botset:tog:DISABLE_SEARCH:on]:Success [⬟ Stream links => botset:tog:DISABLE_STREAM:on]:Success
+[⬟ YT-DLP => botset:tog:DISABLE_YTDLP:on]:Success [⬟ qBittorrent => botset:tog:DISABLE_QBIT:on]:Success
+[⬟ aria2 => botset:tog:DISABLE_ARIA2:on]:Success [⬟ RClone => botset:tog:DISABLE_RCLONE:on]:Success
+[⬟ Google Drive => botset:tog:DISABLE_GDRIVE:on]:Success
+[← Back => botset:root]:Primary [✕ Close => botset:close]:Danger

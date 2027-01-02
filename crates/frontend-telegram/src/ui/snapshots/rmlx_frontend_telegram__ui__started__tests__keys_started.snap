@@ -1,0 +1,26 @@
+---
+source: crates/frontend-telegram/src/ui/started.rs
+expression: log.unwrap()
+---
+⧉ Leech ⟩ Started
+❯ Source   Torrent
+❯ User     User
+❯ Message  See your message
+Started   15/11/23, 03:43:20 AM
+In Mode   Torrent
+Out Mode  Telegram
+UserID    101
+~ Heading 0+17 "⧉ Leech ⟩ Started"
+~ Code 18+10 "❯\u{a0}Source\u{a0}\u{a0}"
+~ Link("https://t.me/share/url?url=magnet:fail") 29+7 "Torrent"
+~ Code 37+10 "❯\u{a0}User\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Mention(101) 48+4 "User"
+~ Bold 48+4 "User"
+~ Code 53+10 "❯\u{a0}Message\u{a0}"
+~ Link("https://t.me/c/1000000001/6") 64+16 "See your message"
+~ Blockquote { expandable: true } 81+82 "Started\u{a0}\u{a0} 15/11/23, 03:43:20 AM\nIn\u{a0}Mode\u{a0}\u{a0} Torrent\nOut\u{a0}Mode\u{a0} Telegram\nUserID\u{a0}\u{a0}\u{a0} 101"
+~ Code 81+9 "Started\u{a0}\u{a0}"
+~ Code 113+9 "In\u{a0}Mode\u{a0}\u{a0}"
+~ Code 131+9 "Out\u{a0}Mode\u{a0}"
+~ Code 150+9 "UserID\u{a0}\u{a0}\u{a0}"
+~ Code 160+3 "101"

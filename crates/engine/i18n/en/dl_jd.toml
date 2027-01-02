@@ -1,0 +1,16 @@
+# Strings for JDownloader downloads.
+[dl_jd]
+failed = "{error}"
+package = "{name}"
+not_added = "JDownloader could not add this link. The site may be down or not supported."
+bad_link = "This link doesn't work. Check it and send it again."
+refused = "This link can't be downloaded: {reason}."
+dlc_too_big = "This DLC file is too large."
+too_many = "This file lists too many links."
+select_removed = "The download was removed in JDownloader before its files were chosen."
+queue_removed = "The download was removed in JDownloader while it was waiting."
+linkgrabber_removed = "The download was removed from JDownloader's link list."
+list_removed = "The download was removed from JDownloader's download list."
+removed = "The download was removed in JDownloader."
+lost = "JDownloader stopped and lost this download. Please send it again."
+none_selected = "No file was chosen, so nothing was downloaded."

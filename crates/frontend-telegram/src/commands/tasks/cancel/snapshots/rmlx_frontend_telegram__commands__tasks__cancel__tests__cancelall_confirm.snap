@@ -1,0 +1,9 @@
+---
+source: crates/frontend-telegram/src/commands/tasks/cancel/tests.rs
+expression: "text(&press(&h, OWNER, *at, \"cancelall:ms:QD:m\").await)"
+---
+⧉ Cancel tasks ⟩ your own
+This stops these tasks: Download queue.
+~ Heading 0+25 "⧉ Cancel tasks ⟩ your own"
+[Yes, Cancel => cancelall:yes:QD:m]:Danger
+[← Back => cancelall:back:m]:Primary [✕ Close => cancelall:close]:Danger

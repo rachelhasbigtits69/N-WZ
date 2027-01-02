@@ -1,0 +1,7 @@
+# Strings for /audit.
+
+[tg_audit]
+title = "Audit log"
+about = "newest last, times in UTC"
+empty = "Nothing is recorded yet."
+stranger = "someone not signed in"

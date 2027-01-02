@@ -1,0 +1,12 @@
+# Strings for settings export and import.
+
+[portal]
+nothing = "Nothing is set yet, so there is nothing to export."
+too_big = "This file is too big to be a settings export."
+not_export = "This file is not a settings export."
+newer = "This export comes from a newer version of the bot. Update the bot first."
+unreadable = "This export can't be read. It may be damaged."
+nothing_restored = "This export has nothing that can be restored."
+empty_passphrase = "The passphrase is empty."
+bad_passphrase = "The passphrase is wrong, or the file is damaged."
+failed = "The export could not be locked with your passphrase."

@@ -1,0 +1,10 @@
+---
+source: crates/frontend-telegram/src/commands/system/stats.rs
+expression: sent(edit).1
+---
+⧉ Version ⟩ 1.2.3
+System  linux x86_64
+~ Heading 0+17 "⧉ Version ⟩ 1.2.3"
+~ Blockquote { expandable: true } 18+20 "System\u{a0} linux x86_64"
+~ Code 18+7 "System\u{a0}"
+[← Back => stats:home]:Primary [✕ Close => stats:close]:Danger

@@ -1,0 +1,9 @@
+# Strings for the session vault.
+
+[vault]
+unlock = "⧉ Passphrase needed\nSend the passphrase you locked your session with. The bot deletes your message at once and never stores it.\n\nThe bot waits 120 seconds."
+timed_out = "No passphrase came in time. Start the task again."
+cancelled = "The passphrase was not given, so the task was cancelled."
+modified = "Wrong passphrase, or the stored session was modified"
+unreachable = "Open a private chat with the bot, press Start and try again."
+seal_failed = "The session could not be locked with your passphrase."

@@ -1,0 +1,8 @@
+---
+source: crates/frontend-telegram/src/ui/done/tests.rs
+expression: "stopped::started(&tr(), \"https://t.me/c/1000000001/7/5\")"
+---
+⧉ Task started
+See your message
+~ Heading 0+14 "⧉ Task started"
+~ Link("https://t.me/c/1000000001/7/5") 15+16 "See your message"

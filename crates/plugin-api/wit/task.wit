@@ -1,0 +1,25 @@
+// The task a resolver, uploader, extractor, compressor or downloader works for. `progress`: reports bytes done;
+// `ask`: the user picks one of `options` under an i18n `key`, and it fails on cancel or timeout; `cancelled`: whether
+// to stop.
+
+/// The task a plugin works for. For every kind of plugin but `command` and `search`.
+interface task {
+    use types.{error};
+
+    /// Shows how far the task is, in bytes. The number shown never goes down. Without `total` the last total stays.
+    progress: func(done: u64, total: option<u64>);
+    /// Shows the user a question with one button for each of `options`, waits, and returns the index of the one they
+    /// pressed.
+    ///
+    /// `key` names one of the bot's own texts. A plugin can't add texts, but the bot shows a key it doesn't know as it
+    /// is, so a plain question works.
+    ///
+    /// Fails with `timeout` when nobody answers in time, two minutes in the bot today, and with `cancelled` when the
+    /// task is cancelled.
+    ask: func(key: string, options: list<string>) -> result<u32, error>;
+    /// Whether the user cancelled the task.
+    ///
+    /// A resolver then has 15 seconds to undo what it began on a site. Every other plugin is ended at once, so it
+    /// seldom sees true here in the bot. The test kit does look for a clean end in both.
+    cancelled: func() -> bool;
+}

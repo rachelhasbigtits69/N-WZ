@@ -1,0 +1,6 @@
+# Strings for the command router: the rate limit and plugin replies.
+
+[tg_router]
+slow_down = "You are sending commands too fast. Wait {seconds} s."
+plugin_refused = "The {plugin} plugin gave an answer that the bot can't show."
+plugin_failed = "The {plugin} plugin couldn't answer. Try again later."

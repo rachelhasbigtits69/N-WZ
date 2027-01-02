@@ -1,0 +1,27 @@
+---
+source: crates/frontend-telegram/src/commands/tasks/status.rs
+expression: rendered
+---
+⧉ Tasks ⟩ 0
+No tasks are running.
+/leech      files to Telegram
+/mirror     files to cloud
+/status me  only your tasks
+/status id  one person's tasks
+CPU: 12%  |  FREE: 120 GB
+RAM: 38%  |  UPTM: 1h 30m
+DL: 0 B/s  |  UL: 0 B/s
+~ Heading 0+11 "⧉ Tasks ⟩ 0"
+~ Blockquote { expandable: true } 34+115 "/leech\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} files to Telegram\n/mirror\u{a0}\u{a0}\u{a0}\u{a0} files to cloud\n/status\u{a0}me\u{a0} only your tasks\n/status\u{a0}id\u{a0} one person's tasks"
+~ Code 34+11 "/leech\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 64+11 "/mirror\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 91+11 "/status\u{a0}me\u{a0}"
+~ Code 119+11 "/status\u{a0}id\u{a0}"
+~ Blockquote { expandable: true } 150+75 "CPU: 12%  |  FREE: 120 GB\nRAM: 38%  |  UPTM: 1h 30m\nDL: 0 B/s  |  UL: 0 B/s"
+~ Bold 150+4 "CPU:"
+~ Bold 163+5 "FREE:"
+~ Bold 176+4 "RAM:"
+~ Bold 189+5 "UPTM:"
+~ Bold 202+3 "DL:"
+~ Bold 216+3 "UL:"
+[Help => run:cmd:help]

@@ -1,0 +1,428 @@
+---
+source: crates/frontend-telegram/src/commands/system/help.rs
+expression: snapshot
+---
+⧉ Help ⟩ /ytdl
+/ytdl https://youtu.be/aqz-KE-bpKQ
+❯ Short  /y
+❯ Or     reply to a video link
+Options
+-s        Choose the quality with buttons
+-n        Save it under another name
+-up  -ud  Send it somewhere else this time
+Examples
+Choose the quality
+/ytdl link -s
+New name
+/ytdl link -n My video
+A playlist as one zip
+/ytdl link -z
+A list of links, one per line (reply to it)
+/ytdl -b
+~ Heading 0+14 "⧉ Help ⟩ /ytdl"
+~ Pre("") 15+34 "/ytdl https://youtu.be/aqz-KE-bpKQ"
+~ Code 50+8 "❯\u{a0}Short\u{a0}"
+~ Code 59+2 "/y"
+~ Code 62+8 "❯\u{a0}Or\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Bold 93+7 "Options"
+~ Blockquote { expandable: true } 101+121 "-s\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Choose the quality with buttons\n-n\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Save it under another name\n-up\u{a0}\u{a0}-ud\u{a0} Send it somewhere else this time"
+~ Code 101+9 "-s\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 143+9 "-n\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 180+9 "-up\u{a0}\u{a0}-ud\u{a0}"
+~ Bold 223+8 "Examples"
+~ Blockquote { expandable: true } 232+153 "Choose the quality\n/ytdl link -s\nNew name\n/ytdl link -n My video\nA playlist as one zip\n/ytdl link -z\nA list of links, one per line (reply to it)\n/ytdl -b"
+~ Bold 232+18 "Choose the quality"
+~ Code 251+13 "/ytdl link -s"
+~ Bold 265+8 "New name"
+~ Code 274+22 "/ytdl link -n My video"
+~ Bold 297+21 "A playlist as one zip"
+~ Code 319+13 "/ytdl link -z"
+~ Bold 333+43 "A list of links, one per line (reply to it)"
+~ Code 377+8 "/ytdl -b"
+[More Options => help:opts:ytdl]:Primary
+[← All commands => help:guide:home]:Primary [✕ Close => help:close]:Danger
+
+=== opts:ytdl
+⧉ Help ⟩ /ytdl ⟩ Options
+-s        Choose the quality with buttons
+-n        Save it under another name
+-up  -ud  Send it somewhere else this time
+~ Heading 0+24 "⧉ Help ⟩ /ytdl ⟩ Options"
+~ Blockquote { expandable: true } 25+121 "-s\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Choose the quality with buttons\n-n\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Save it under another name\n-up\u{a0}\u{a0}-ud\u{a0} Send it somewhere else this time"
+~ Code 25+9 "-s\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 67+9 "-n\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 104+9 "-up\u{a0}\u{a0}-ud\u{a0}"
+[Quality => help:grp:ytdl:0] [Names and zip => help:grp:ytdl:1]
+[Many links => help:grp:ytdl:2] [Where and when => help:grp:ytdl:3]
+[Video and audio => help:grp:ytdl:4] [Telegram files => help:grp:ytdl:5]
+[← Back => help:use:ytdl]:Primary [✕ Close => help:close]:Danger
+
+=== grp:ytdl:0
+⧉ Help ⟩ /ytdl ⟩ Quality
+-s    Choose the quality with buttons
+-opt  Any yt-dlp option for this task
+~ Heading 0+24 "⧉ Help ⟩ /ytdl ⟩ Quality"
+~ Blockquote { expandable: true } 25+75 "-s\u{a0}\u{a0}\u{a0} Choose the quality with buttons\n-opt\u{a0} Any yt-dlp option for this task"
+~ Code 25+5 "-s\u{a0}\u{a0}\u{a0}"
+~ Code 63+5 "-opt\u{a0}"
+[Quality => help:flag:ytdl:0] [YT-DLP options => help:flag:ytdl:1]
+[← Back => help:opts:ytdl]:Primary [✕ Close => help:close]:Danger
+
+=== grp:ytdl:1
+⧉ Help ⟩ /ytdl ⟩ Names and zip
+-n   Save it under another name
+-z   Put the files in one zip
+-ns  Replace or remove words in file names
+~ Heading 0+30 "⧉ Help ⟩ /ytdl ⟩ Names and zip"
+~ Blockquote { expandable: true } 31+104 "-n\u{a0}\u{a0} Save it under another name\n-z\u{a0}\u{a0} Put the files in one zip\n-ns\u{a0} Replace or remove words in file names"
+~ Code 31+4 "-n\u{a0}\u{a0}"
+~ Code 63+4 "-z\u{a0}\u{a0}"
+~ Code 93+4 "-ns\u{a0}"
+[New name => help:flag:ytdl:2] [Zip => help:flag:ytdl:3]
+[Replace words => help:flag:ytdl:4]
+[← Back => help:opts:ytdl]:Primary [✕ Close => help:close]:Danger
+
+=== grp:ytdl:2
+⧉ Help ⟩ /ytdl ⟩ Many links
+-i  Do the same for the next messages too
+-b  Do every link in a message or text file
+-m  Put several links in one folder, sent as one task
+~ Heading 0+27 "⧉ Help ⟩ /ytdl ⟩ Many links"
+~ Blockquote { expandable: true } 28+139 "-i\u{a0} Do the same for the next messages too\n-b\u{a0} Do every link in a message or text file\n-m\u{a0} Put several links in one folder, sent as one task"
+~ Code 28+3 "-i\u{a0}"
+~ Code 70+3 "-b\u{a0}"
+~ Code 114+3 "-m\u{a0}"
+[Next messages => help:flag:ytdl:5] [List of links => help:flag:ytdl:6]
+[One folder => help:flag:ytdl:7]
+[← Back => help:opts:ytdl]:Primary [✕ Close => help:close]:Danger
+
+=== grp:ytdl:3
+⧉ Help ⟩ /ytdl ⟩ Where and when
+-up  -ud      Send it somewhere else this time
+-f  -fd  -fu  Start now, without waiting for other tasks
+-rcf          Extra rclone settings for this task
+~ Heading 0+31 "⧉ Help ⟩ /ytdl ⟩ Where and when"
+~ Blockquote { expandable: true } 32+153 "-up\u{a0}\u{a0}-ud\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Send it somewhere else this time\n-f\u{a0}\u{a0}-fd\u{a0}\u{a0}-fu\u{a0} Start now, without waiting for other tasks\n-rcf\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Extra rclone settings for this task"
+~ Code 32+13 "-up\u{a0}\u{a0}-ud\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 79+13 "-f\u{a0}\u{a0}-fd\u{a0}\u{a0}-fu\u{a0}"
+~ Code 136+13 "-rcf\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+[Upload place => help:flag:ytdl:8] [Skip the line => help:flag:ytdl:9]
+[RClone flags => help:flag:ytdl:10]
+[← Back => help:opts:ytdl]:Primary [✕ Close => help:close]:Danger
+
+=== grp:ytdl:4
+⧉ Help ⟩ /ytdl ⟩ Video and audio
+-cv  -ca  Change the video or audio format
+-ss       Take pictures from the video
+-sv       Make a short sample of the video
+-meta     Write title, artist and more into the file
+-ff       Run your own FFmpeg commands on the files
+~ Heading 0+32 "⧉ Help ⟩ /ytdl ⟩ Video and audio"
+~ Blockquote { expandable: true } 33+229 "-cv\u{a0}\u{a0}-ca\u{a0} Change the video or audio format\n-ss\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Take pictures from the video\n-sv\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Make a short sample of the video\n-meta\u{a0}\u{a0}\u{a0}\u{a0} Write title, artist and more into the file\n-ff\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Run your own FFmpeg commands on the files"
+~ Code 33+9 "-cv\u{a0}\u{a0}-ca\u{a0}"
+~ Code 76+9 "-ss\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 115+9 "-sv\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 158+9 "-meta\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 211+9 "-ff\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+[Convert => help:flag:ytdl:11] [Screenshots => help:flag:ytdl:12]
+[Short sample => help:flag:ytdl:13] [Metadata => help:flag:ytdl:14]
+[FFmpeg => help:flag:ytdl:15]
+[← Back => help:opts:ytdl]:Primary [✕ Close => help:close]:Danger
+
+=== grp:ytdl:5
+⧉ Help ⟩ /ytdl ⟩ Telegram files
+-doc  -med     Send as plain files, or as playable media
+-t             Use this picture as the cover
+-sp            Split big files into parts of this size
+-tl            Make the cover from several video pictures
+-bt  -ut  -hl  Send as the bot, the user account, or both
+~ Heading 0+31 "⧉ Help ⟩ /ytdl ⟩ Telegram files"
+~ Blockquote { expandable: true } 32+272 "-doc\u{a0}\u{a0}-med\u{a0}\u{a0}\u{a0}\u{a0} Send as plain files, or as playable media\n-t\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Use this picture as the cover\n-sp\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Split big files into parts of this size\n-tl\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Make the cover from several video pictures\n-bt\u{a0}\u{a0}-ut\u{a0}\u{a0}-hl\u{a0} Send as the bot, the user account, or both"
+~ Code 32+14 "-doc\u{a0}\u{a0}-med\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 89+14 "-t\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 134+14 "-sp\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 189+14 "-tl\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 247+14 "-bt\u{a0}\u{a0}-ut\u{a0}\u{a0}-hl\u{a0}"
+[File or media => help:flag:ytdl:16] [Thumbnail => help:flag:ytdl:17]
+[Part size => help:flag:ytdl:18] [Picture grid => help:flag:ytdl:19]
+[Who sends it => help:flag:ytdl:20]
+[← Back => help:opts:ytdl]:Primary [✕ Close => help:close]:Danger
+
+=== flag:ytdl:0
+⧉ Quality ⟩ -s
+Choose the quality with buttons
+/ytdl link -s
+For when a default quality is saved, or for many links at once.
+~ Heading 0+14 "⧉ Quality ⟩ -s"
+~ Code 12+2 "-s"
+~ Pre("") 47+13 "/ytdl link -s"
+~ Blockquote { expandable: true } 61+63 "For when a default quality is saved, or for many links at once."
+[← Back => help:grp:ytdl:0]:Primary [✕ Close => help:close]:Danger
+
+=== flag:ytdl:1
+⧉ YT-DLP options ⟩ -opt
+Any yt-dlp option for this task
+/ytdl link -opt {"format": "bv*+ba/b", "writesubtitles": True}
+{"playliststart": 10} starts a playlist at number 10
+{"matchtitle": "S13"} takes only titles with S13
+{"live_from_start": True} records a live video from its start
+{"download_ranges": [{"start_time": 0, "end_time": 10}]} takes only the first 10 seconds
+All options: github.com/yt-dlp/yt-dlp, file yt_dlp/YoutubeDL.py
+~ Heading 0+23 "⧉ YT-DLP options ⟩ -opt"
+~ Code 19+4 "-opt"
+~ Pre("") 56+62 "/ytdl link -opt {\"format\": \"bv*+ba/b\", \"writesubtitles\": True}"
+~ Blockquote { expandable: true } 119+316 "{\"playliststart\": 10} starts a playlist at number 10\n{\"matchtitle\": \"S13\"} takes only titles with S13\n{\"live_from_start\": True} records a live video from its start\n{\"download_ranges\": [{\"start_time\": 0, \"end_time\": 10}]} takes only the first 10 seconds\nAll options: github.com/yt-dlp/yt-dlp, file yt_dlp/YoutubeDL.py"
+[← Back => help:grp:ytdl:0]:Primary [✕ Close => help:close]:Danger
+
+=== flag:ytdl:2
+⧉ New name ⟩ -n
+Save it under another name
+/ytdl link -n My video
+Leave the file extension out, the bot adds it.
+~ Heading 0+15 "⧉ New name ⟩ -n"
+~ Code 13+2 "-n"
+~ Pre("") 43+22 "/ytdl link -n My video"
+~ Blockquote { expandable: true } 66+46 "Leave the file extension out, the bot adds it."
+[← Back => help:grp:ytdl:1]:Primary [✕ Close => help:close]:Danger
+
+=== flag:ytdl:3
+⧉ Zip ⟩ -z
+Put the files in one zip
+/ytdl link -z
+With a password: -z password.
+~ Heading 0+10 "⧉ Zip ⟩ -z"
+~ Code 8+2 "-z"
+~ Pre("") 36+13 "/ytdl link -z"
+~ Blockquote { expandable: true } 50+29 "With a password: -z password."
+[← Back => help:grp:ytdl:1]:Primary [✕ Close => help:close]:Danger
+
+=== flag:ytdl:4
+⧉ Replace words ⟩ -ns
+Replace or remove words in file names
+/ytdl link -ns old/new | sample/
+Form: word/new word/s. Put | between rules.
+Leave the new word empty to remove the word. The s at the end means big and small letters matter.
+script/code/s turns script into code. tea/ /s turns tea into a space. clone removes clone.
+Rules are patterns (regex), so put \ before these characters: \^$.|?*+()[]{}-
+Example: \[site\]/mine turns [site] into mine.
+~ Heading 0+21 "⧉ Replace words ⟩ -ns"
+~ Code 18+3 "-ns"
+~ Pre("") 60+32 "/ytdl link -ns old/new | sample/"
+~ Blockquote { expandable: true } 93+357 "Form: word/new word/s. Put | between rules.\nLeave the new word empty to remove the word. The s at the end means big and small letters matter.\nscript/code/s turns script into code. tea/ /s turns tea into a space. clone removes clone.\nRules are patterns (regex), so put \\ before these characters: \\^$.|?*+()[]{}-\nExample: \\[site\\]/mine turns [site] into mine."
+[← Back => help:grp:ytdl:1]:Primary [✕ Close => help:close]:Danger
+
+=== flag:ytdl:5
+⧉ Next messages ⟩ -i
+Do the same for the next messages too
+/ytdl -i 10
+Reply to the first link or file. The number says how many messages to take.
+~ Heading 0+20 "⧉ Next messages ⟩ -i"
+~ Code 18+2 "-i"
+~ Pre("") 59+11 "/ytdl -i 10"
+~ Blockquote { expandable: true } 71+75 "Reply to the first link or file. The number says how many messages to take."
+[← Back => help:grp:ytdl:2]:Primary [✕ Close => help:close]:Danger
+
+=== flag:ytdl:6
+⧉ List of links ⟩ -b
+Do every link in a message or text file
+/ytdl -b
+Reply to a text or .txt file with one link per line. A line can have its own options:
+link1 -n First film.mkv
+link2 -z -up remote:films
+Options after the command are used for all links.
+-b 5:20 takes lines 5 to 20, -b :20 the first 20, -b 5 from line 5 on.
+With -m all links share one upload place.
+~ Heading 0+20 "⧉ List of links ⟩ -b"
+~ Code 18+2 "-b"
+~ Pre("") 61+8 "/ytdl -b"
+~ Blockquote { expandable: true } 70+298 "Reply to a text or .txt file with one link per line. A line can have its own options:\nlink1 -n First film.mkv\nlink2 -z -up remote:films\nOptions after the command are used for all links.\n-b 5:20 takes lines 5 to 20, -b :20 the first 20, -b 5 from line 5 on.\nWith -m all links share one upload place."
+[← Back => help:grp:ytdl:2]:Primary [✕ Close => help:close]:Danger
+
+=== flag:ytdl:7
+⧉ One folder ⟩ -m
+Put several links in one folder, sent as one task
+/ytdl -i 10 -m Holiday
+One link in a new folder: /ytdl link -m Holiday
+A list of links: /ytdl -b -m Holiday
+In a list each line can name its own folder. Lines with the same name go together:
+link1 -m films
+link2 -m films
+link3 -m music
+~ Heading 0+17 "⧉ One folder ⟩ -m"
+~ Code 15+2 "-m"
+~ Pre("") 68+22 "/ytdl -i 10 -m Holiday"
+~ Blockquote { expandable: true } 91+212 "One link in a new folder: /ytdl link -m Holiday\nA list of links: /ytdl -b -m Holiday\nIn a list each line can name its own folder. Lines with the same name go together:\nlink1 -m films\nlink2 -m films\nlink3 -m music"
+[← Back => help:grp:ytdl:2]:Primary [✕ Close => help:close]:Danger
+
+=== flag:ytdl:8
+⧉ Upload place ⟩ -up  -ud
+Send it somewhere else this time
+/ytdl link -up remote:films
+/ytdl link -ud A
+Cloud
+-up gdl or -up rcl: choose with buttons
+-up remote:folder: a cloud folder, or a Google Drive folder id
+-up gd or -up rc: the bot's own Drive or cloud folder
+mtp: or mrcc: before it: your own token or cloud file from /usetting
+tp: or sa: before a Drive id: the owner's token or service accounts
+
+Telegram
+-up @name, an id, or pm for your private chat
+-up id|topic: a topic of a group
+b: before it sends as the bot, u: as the user account, h: as both by file size
+
+Named chats
+-ud A: a chat you named in /usetting, Leech, Dump Chats. Without a match you choose with buttons.
+~ Heading 0+25 "⧉ Upload place ⟩ -up  -ud"
+~ Code 17+8 "-up  -ud"
+~ Pre("") 59+44 "/ytdl link -up remote:films\n/ytdl link -ud A"
+~ Blockquote { expandable: true } 104+578 "Cloud\n-up gdl or -up rcl: choose with buttons\n-up remote:folder: a cloud folder, or a Google Drive folder id\n-up gd or -up rc: the bot's own Drive or cloud folder\nmtp: or mrcc: before it: your own token or cloud file from /usetting\ntp: or sa: before a Drive id: the owner's token or service accounts\n\nTelegram\n-up @name, an id, or pm for your private chat\n-up id|topic: a topic of a group\nb: before it sends as the bot, u: as the user account, h: as both by file size\n\nNamed chats\n-ud A: a chat you named in /usetting, Leech, Dump Chats. Without a match you choose with buttons."
+[← Back => help:grp:ytdl:3]:Primary [✕ Close => help:close]:Danger
+
+=== flag:ytdl:9
+⧉ Skip the line ⟩ -f  -fd  -fu
+Start now, without waiting for other tasks
+/ytdl link -f
+-fd skips only the download line, -fu only the upload line.
+~ Heading 0+30 "⧉ Skip the line ⟩ -f  -fd  -fu"
+~ Code 18+12 "-f  -fd  -fu"
+~ Pre("") 74+13 "/ytdl link -f"
+~ Blockquote { expandable: true } 88+59 "-fd skips only the download line, -fu only the upload line."
+[← Back => help:grp:ytdl:3]:Primary [✕ Close => help:close]:Danger
+
+=== flag:ytdl:10
+⧉ RClone flags ⟩ -rcf
+Extra rclone settings for this task
+/ytdl link -up remote:films -rcf --buffer-size:8M|--drive-starred-only
+Put | between flags and : between a flag and its value.
+They replace your saved flags, except --exclude.
+All flags: rclone.org/flags
+~ Heading 0+21 "⧉ RClone flags ⟩ -rcf"
+~ Code 17+4 "-rcf"
+~ Pre("") 58+70 "/ytdl link -up remote:films -rcf --buffer-size:8M|--drive-starred-only"
+~ Blockquote { expandable: true } 129+132 "Put | between flags and : between a flag and its value.\nThey replace your saved flags, except --exclude.\nAll flags: rclone.org/flags"
+[← Back => help:grp:ytdl:3]:Primary [✕ Close => help:close]:Danger
+
+=== flag:ytdl:11
+⧉ Convert ⟩ -cv  -ca
+Change the video or audio format
+/ytdl link -cv mp4
+/ytdl link -ca mp3
+Both together: -ca mp3 -cv mp4.
+Only some formats: -ca mp3 + flac ogg
+All but some formats: -cv mkv - webm flv
+~ Heading 0+20 "⧉ Convert ⟩ -cv  -ca"
+~ Code 12+8 "-cv  -ca"
+~ Pre("") 54+37 "/ytdl link -cv mp4\n/ytdl link -ca mp3"
+~ Blockquote { expandable: true } 92+110 "Both together: -ca mp3 -cv mp4.\nOnly some formats: -ca mp3 + flac ogg\nAll but some formats: -cv mkv - webm flv"
+[← Back => help:grp:ytdl:4]:Primary [✕ Close => help:close]:Danger
+
+=== flag:ytdl:12
+⧉ Screenshots ⟩ -ss
+Take pictures from the video
+/ytdl link -ss 6
+Without a number it takes 10. A folder of videos works too.
+~ Heading 0+19 "⧉ Screenshots ⟩ -ss"
+~ Code 16+3 "-ss"
+~ Pre("") 49+16 "/ytdl link -ss 6"
+~ Blockquote { expandable: true } 66+59 "Without a number it takes 10. A folder of videos works too."
+[← Back => help:grp:ytdl:4]:Primary [✕ Close => help:close]:Danger
+
+=== flag:ytdl:13
+⧉ Short sample ⟩ -sv
+Make a short sample of the video
+/ytdl link -sv 70:5
+Form: length:part, in seconds. Here 70 seconds made of 5 second parts.
+Without numbers it makes 60 seconds of 4 second parts. -sv 70 or -sv :5 sets only one.
+~ Heading 0+20 "⧉ Short sample ⟩ -sv"
+~ Code 17+3 "-sv"
+~ Pre("") 54+19 "/ytdl link -sv 70:5"
+~ Blockquote { expandable: true } 74+157 "Form: length:part, in seconds. Here 70 seconds made of 5 second parts.\nWithout numbers it makes 60 seconds of 4 second parts. -sv 70 or -sv :5 sets only one."
+[← Back => help:grp:ytdl:4]:Primary [✕ Close => help:close]:Danger
+
+=== flag:ytdl:14
+⧉ Metadata ⟩ -meta
+Write title, artist and more into the file
+/ytdl link -meta title={basename}|year={year}
+Form: key=value|key=value. For a | inside a value write \|.
+The bot fills these in:
+{filename} full name, {basename} name without extension, {extension}
+{year} year found in the name
+{audiolang} and {sublang} language of the audio or subtitles
+Different values for video, audio and subtitles: /usetting, FF Media.
+~ Heading 0+18 "⧉ Metadata ⟩ -meta"
+~ Code 13+5 "-meta"
+~ Pre("") 62+45 "/ytdl link -meta title={basename}|year={year}"
+~ Blockquote { expandable: true } 108+313 "Form: key=value|key=value. For a | inside a value write \\|.\nThe bot fills these in:\n{filename} full name, {basename} name without extension, {extension}\n{year} year found in the name\n{audiolang} and {sublang} language of the audio or subtitles\nDifferent values for video, audio and subtitles: /usetting, FF Media."
+[← Back => help:grp:ytdl:4]:Primary [✕ Close => help:close]:Danger
+
+=== flag:ytdl:15
+⧉ FFmpeg ⟩ -ff
+Run your own FFmpeg commands on the files
+/ytdl link -ff ["-i mltb.mkv -c copy -c:s srt mltb.mkv"]
+A list of commands, without the word ffmpeg. Or the name of a list you saved: -ff subtitle
+mltb stands for the file:
+mltb.mkv only mkv files, mltb.video every video, mltb.audio every audio
+mltb as output keeps the extension, mltb.mp3 makes an mp3
+Add -del to a command to delete the original file afterwards.
+["-i mltb.audio -c:a libmp3lame -q:a 2 mltb.mp3"] turns every audio file into mp3.
+~ Heading 0+14 "⧉ FFmpeg ⟩ -ff"
+~ Code 11+3 "-ff"
+~ Pre("") 57+56 "/ytdl link -ff [\"-i mltb.mkv -c copy -c:s srt mltb.mkv\"]"
+~ Blockquote { expandable: true } 114+391 "A list of commands, without the word ffmpeg. Or the name of a list you saved: -ff subtitle\nmltb stands for the file:\nmltb.mkv only mkv files, mltb.video every video, mltb.audio every audio\nmltb as output keeps the extension, mltb.mp3 makes an mp3\nAdd -del to a command to delete the original file afterwards.\n[\"-i mltb.audio -c:a libmp3lame -q:a 2 mltb.mp3\"] turns every audio file into mp3."
+[← Back => help:grp:ytdl:4]:Primary [✕ Close => help:close]:Danger
+
+=== flag:ytdl:16
+⧉ File or media ⟩ -doc  -med
+Send as plain files, or as playable media
+/ytdl link -doc
+~ Heading 0+28 "⧉ File or media ⟩ -doc  -med"
+~ Code 18+10 "-doc  -med"
+~ Pre("") 71+15 "/ytdl link -doc"
+[← Back => help:grp:ytdl:5]:Primary [✕ Close => help:close]:Danger
+
+=== flag:ytdl:17
+⧉ Thumbnail ⟩ -t
+Use this picture as the cover
+/ytdl link -t https://example.com/cover.jpg
+A picture link, or a link to a Telegram message with a picture. -t none sends it without a cover.
+~ Heading 0+16 "⧉ Thumbnail ⟩ -t"
+~ Code 14+2 "-t"
+~ Pre("") 47+43 "/ytdl link -t https://example.com/cover.jpg"
+~ Blockquote { expandable: true } 91+97 "A picture link, or a link to a Telegram message with a picture. -t none sends it without a cover."
+[← Back => help:grp:ytdl:5]:Primary [✕ Close => help:close]:Danger
+
+=== flag:ytdl:18
+⧉ Part size ⟩ -sp
+Split big files into parts of this size
+/ytdl link -sp 500mb
+Use mb or gb, or a number of bytes.
+~ Heading 0+17 "⧉ Part size ⟩ -sp"
+~ Code 14+3 "-sp"
+~ Pre("") 58+20 "/ytdl link -sp 500mb"
+~ Blockquote { expandable: true } 79+35 "Use mb or gb, or a number of bytes."
+[← Back => help:grp:ytdl:5]:Primary [✕ Close => help:close]:Danger
+
+=== flag:ytdl:19
+⧉ Picture grid ⟩ -tl
+Make the cover from several video pictures
+/ytdl link -tl 3x3
+Width x height: 3x3 is 3 pictures in a row and 3 rows.
+~ Heading 0+20 "⧉ Picture grid ⟩ -tl"
+~ Code 17+3 "-tl"
+~ Pre("") 64+18 "/ytdl link -tl 3x3"
+~ Blockquote { expandable: true } 83+54 "Width x height: 3x3 is 3 pictures in a row and 3 rows."
+[← Back => help:grp:ytdl:5]:Primary [✕ Close => help:close]:Danger
+
+=== flag:ytdl:20
+⧉ Who sends it ⟩ -bt  -ut  -hl
+Send as the bot, the user account, or both
+/ytdl link -hl
+-bt the bot only
+-ut the user account only
+-hl both: the user account for files over 2 GB, the bot for the rest
+~ Heading 0+30 "⧉ Who sends it ⟩ -bt  -ut  -hl"
+~ Code 17+13 "-bt  -ut  -hl"
+~ Pre("") 74+14 "/ytdl link -hl"
+~ Blockquote { expandable: true } 89+111 "-bt the bot only\n-ut the user account only\n-hl both: the user account for files over 2 GB, the bot for the rest"
+[← Back => help:grp:ytdl:5]:Primary [✕ Close => help:close]:Danger

@@ -1,0 +1,14 @@
+---
+source: crates/frontend-telegram/src/commands/tasks/destination/picker/tests.rs
+expression: rendered
+---
+⧉ Choose the folder to upload to
+Folder     Default
+Closes in  60s
+~ Heading 0+32 "⧉ Choose the folder to upload to"
+~ Blockquote { expandable: true } 33+33 "Folder\u{a0}\u{a0}\u{a0}\u{a0} Default\nCloses\u{a0}in\u{a0} 60s"
+~ Code 33+10 "Folder\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 44+7 "Default"
+~ Code 52+10 "Closes\u{a0}in\u{a0}"
+[⬟ Default => dest:pick:0]:Success [⬠ Root => dest:pick:1]
+[Done (60) => dest:done]:Primary [Cancel => dest:cancel]:Danger

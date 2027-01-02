@@ -1,0 +1,46 @@
+---
+source: crates/frontend-telegram/src/commands/system/export/tests.rs
+expression: screens
+---
+⧉ Export a session
+Account  u101
+
+Using the API id and hash from the bot's settings.
+~ Heading 0+18 "⧉ Export a session"
+~ Blockquote { expandable: true } 19+13 "Account\u{a0} u101"
+~ Code 19+8 "Account\u{a0}"
+[Cancel => export:stop]:Danger
+
+⧉ Export a session
+Account   u101
+API id    123456
+API hash  0123****************************
+
+Send the phone number of your Telegram account, with the country code.
++14154566376
+You have 1 s to answer.
+~ Heading 0+18 "⧉ Export a session"
+~ Blockquote { expandable: true } 19+74 "Account\u{a0}\u{a0} u101\nAPI\u{a0}id\u{a0}\u{a0}\u{a0} 123456\nAPI\u{a0}hash\u{a0} 0123****************************"
+~ Code 19+9 "Account\u{a0}\u{a0}"
+~ Code 34+9 "API\u{a0}id\u{a0}\u{a0}\u{a0}"
+~ Code 44+6 "123456"
+~ Code 51+9 "API\u{a0}hash\u{a0}"
+~ Code 61+32 "0123****************************"
+~ Code 166+12 "+14154566376"
+[Cancel => export:stop]:Danger
+
+⧉ Export a session
+Account   u101
+API id    123456
+API hash  0123****************************
+
+⧉ Stopped
+No answer in time. Send /exportsession to start again.
+~ Heading 0+18 "⧉ Export a session"
+~ Blockquote { expandable: true } 19+74 "Account\u{a0}\u{a0} u101\nAPI\u{a0}id\u{a0}\u{a0}\u{a0} 123456\nAPI\u{a0}hash\u{a0} 0123****************************"
+~ Code 19+9 "Account\u{a0}\u{a0}"
+~ Code 34+9 "API\u{a0}id\u{a0}\u{a0}\u{a0}"
+~ Code 44+6 "123456"
+~ Code 51+9 "API\u{a0}hash\u{a0}"
+~ Code 61+32 "0123****************************"
+~ Heading 95+9 "⧉ Stopped"

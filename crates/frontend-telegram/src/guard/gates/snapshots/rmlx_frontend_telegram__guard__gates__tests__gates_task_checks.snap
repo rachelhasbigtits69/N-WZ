@@ -1,0 +1,11 @@
+---
+source: crates/frontend-telegram/src/guard/gates/tests.rs
+expression: s.show(refusal)
+---
+Before you start:
+
+1. Join our channel to use the bot.
+2. Open a private chat with the bot and press Start.
+[Start the bot -> https://t.me/rmlx_bot?start=start]
+[Join RMLX -> https://t.me/rmlx]
+[Join Talk -> https://t.me/+abc]

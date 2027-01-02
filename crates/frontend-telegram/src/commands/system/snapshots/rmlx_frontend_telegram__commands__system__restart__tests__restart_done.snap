@@ -1,0 +1,13 @@
+---
+source: crates/frontend-telegram/src/commands/system/restart.rs
+expression: rendered
+---
+⧉ Restarted ⟩ 03:43:20 AM
+Date       15/11/23
+Time zone  Asia/Kolkata
+Version    1.2.3
+~ Heading 0+25 "⧉ Restarted ⟩ 03:43:20 AM"
+~ Blockquote { expandable: true } 26+60 "Date\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} 15/11/23\nTime\u{a0}zone\u{a0} Asia/Kolkata\nVersion\u{a0}\u{a0}\u{a0} 1.2.3"
+~ Code 26+10 "Date\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 46+10 "Time\u{a0}zone\u{a0}"
+~ Code 70+10 "Version\u{a0}\u{a0}\u{a0}"

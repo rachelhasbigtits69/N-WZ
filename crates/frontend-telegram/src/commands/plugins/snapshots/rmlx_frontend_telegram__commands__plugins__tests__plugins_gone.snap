@@ -1,0 +1,8 @@
+---
+source: crates/frontend-telegram/src/commands/plugins/tests.rs
+expression: "shows(&h, OWNER, *at, \"plugins:view:gone\").await"
+---
+⧉ That didn't work
+This plugin isn't there any more.
+~ Heading 0+18 "⧉ That didn't work"
+[← Back => plugins:list]:Primary [✕ Close => plugins:close]:Danger

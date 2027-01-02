@@ -1,0 +1,7 @@
+---
+source: crates/frontend-telegram/src/commands/system/log.rs
+expression: rendered
+---
+
+[Show last lines => log:disp] [✕ Close => log:close]:Danger
+document rmlx.log (7300 bytes)

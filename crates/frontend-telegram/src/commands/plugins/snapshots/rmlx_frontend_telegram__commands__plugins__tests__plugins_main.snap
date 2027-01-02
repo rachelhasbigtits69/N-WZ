@@ -1,0 +1,17 @@
+---
+source: crates/frontend-telegram/src/commands/plugins/tests.rs
+expression: main
+---
+⧉ Plugins
+Installed  4
+State      1 on  ·  2 off  ·  1 not working
+Folder     data/plugins/
+~ Heading 0+9 "⧉ Plugins"
+~ Blockquote { expandable: true } 10+81 "Installed\u{a0} 4\nState\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} 1 on  ·  2 off  ·  1 not working\nFolder\u{a0}\u{a0}\u{a0}\u{a0} data/plugins/"
+~ Code 10+10 "Installed\u{a0}"
+~ Code 23+10 "State\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 67+10 "Folder\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 78+13 "data/plugins/"
+[Marketplace => plugins:mkt:0]:Primary
+[Installed (4) => plugins:list] [Add your own => plugins:install]
+[✕ Close => plugins:close]:Danger

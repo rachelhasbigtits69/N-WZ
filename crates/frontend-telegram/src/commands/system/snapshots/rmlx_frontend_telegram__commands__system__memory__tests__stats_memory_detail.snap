@@ -1,0 +1,12 @@
+---
+source: crates/frontend-telegram/src/commands/system/memory.rs
+expression: "sent(&h.fake.take()[1]).1"
+---
+⧉ What the bot holds
+Tasks           0
+Waiting events  0
+~ Heading 0+20 "⧉ What the bot holds"
+~ Blockquote { expandable: true } 21+35 "Tasks\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} 0\nWaiting\u{a0}events\u{a0} 0"
+~ Code 21+15 "Tasks\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 39+15 "Waiting\u{a0}events\u{a0}"
+[← Back => memory:main]:Primary [✕ Close => memory:close]:Danger

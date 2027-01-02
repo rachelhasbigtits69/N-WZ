@@ -1,0 +1,20 @@
+# Strings for yt-dlp downloads and the quality menu; `{timeout}` is the time the menu has left.
+
+[dl_ytdlp]
+failed = "{error}"
+bad_link = "This link doesn't work. Check it and send it again."
+refused = "This link can't be downloaded: {reason}."
+playlist_limit = "This playlist has more videos than allowed. The limit is {limit}."
+empty_playlist = "No video of this playlist can be downloaded."
+
+[dl_ytdlp.quality]
+video = "⧉ Choose the quality ⟩ {timeout} left\nBigger numbers look better and take more space."
+every = "⧉ All formats ⟩ {timeout} left\nFor special needs. Most people pick a size on the page before."
+playlist = "⧉ Choose the quality ⟩ {timeout} left\nIt is used for every video of the playlist."
+bitrate = "⧉ {name} ⟩ {timeout} left\nA higher number means better quality."
+mp3 = "⧉ MP3 quality ⟩ {timeout} left\nA higher number sounds better."
+mp3s = "⧉ MP3 quality for all songs ⟩ {timeout} left\nA higher number sounds better."
+format = "⧉ Audio format ⟩ {timeout} left"
+formats = "⧉ Audio format for all songs ⟩ {timeout} left"
+level = "⧉ Audio quality ⟩ {timeout} left\n0 is the best, 10 the worst."
+levels = "⧉ Audio quality for all songs ⟩ {timeout} left\n0 is the best, 10 the worst."

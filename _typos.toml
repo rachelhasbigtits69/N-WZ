@@ -1,0 +1,20 @@
+# Words the spell checker must accept: language codes, tool flags and format names, and an API's own misspelling
+# (`Downlaod`).
+
+[files]
+extend-exclude = ["target/", "docs/readme/", "Cargo.lock", "crates/frontend-web/assets/vendor/", "crates/frontend-web/assets/app/", "crates/frontend-web/templates/app.html"]
+
+[default.extend-words]
+fre = "fre"
+tha = "tha"
+seeked = "seeked"
+flate = "flate"
+ba = "ba"
+bse = "bse"
+anull = "anull"
+WRONLY = "WRONLY"
+Downlaod = "Downlaod"
+fo = "fo"
+ser = "ser"
+Ein = "Ein"
+explodie = "explodie"

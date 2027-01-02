@@ -1,0 +1,22 @@
+---
+source: crates/frontend-telegram/src/commands/settings/user/tests.rs
+expression: "page(&h, menu, data).await"
+---
+⧉ Split Size
+Cuts files bigger than this into parts before they go to Telegram.
+Now  1.95 GB  ·  the bot's default
+
+Press Set, then send a size.
+2.5gb
+You can use kb, mb, gb and tb, or a plain number of bytes. A size above what the uploading Telegram account allows is lowered to that limit.
+Setting Name ⟩ LEECH_SPLIT_SIZE
+~ Heading 0+12 "⧉ Split Size"
+~ Blockquote { expandable: true } 80+34 "Now\u{a0} 1.95 GB  ·  the bot's default"
+~ Code 80+4 "Now\u{a0}"
+~ Bold 85+7 "1.95 GB"
+~ Pre("") 145+5 "2.5gb"
+~ Blockquote { expandable: true } 151+172 "You can use kb, mb, gb and tb, or a plain number of bytes. A size above what the uploading Telegram account allows is lowered to that limit.\nSetting Name ⟩ LEECH_SPLIT_SIZE"
+~ Bold 292+12 "Setting Name"
+~ Code 307+16 "LEECH_SPLIT_SIZE"
+[Set => userset:set:LEECH_SPLIT_SIZE]:Primary
+[← Back => userset:page:leech]:Primary [✕ Close => userset:close]:Danger

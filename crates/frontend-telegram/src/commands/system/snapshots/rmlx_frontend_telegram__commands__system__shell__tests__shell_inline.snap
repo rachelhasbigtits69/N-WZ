@@ -1,0 +1,11 @@
+---
+source: crates/frontend-telegram/src/commands/system/shell.rs
+expression: rendered
+---
+⧉ Done
+
+Output
+hi
+~ Heading 0+6 "⧉ Done"
+~ Bold 8+6 "Output"
+~ Pre("") 15+2 "hi"

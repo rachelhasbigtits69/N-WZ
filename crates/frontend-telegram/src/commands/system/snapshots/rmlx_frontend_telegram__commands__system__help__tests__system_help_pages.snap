@@ -1,0 +1,292 @@
+---
+source: crates/frontend-telegram/src/commands/system/help.rs
+expression: pages
+---
+
+=== telegram
+⧉ Help ⟩ Leech
+/leech1      Any link or torrent to Telegram
+/qbleech1    Torrent to Telegram with qBittorrent
+/ytdlleech1  Video or music to Telegram
+Short forms
+/l1   /leech1
+/ql1  /qbleech1
+/yl1  /ytdlleech1
+~ Heading 0+14 "⧉ Help ⟩ Leech"
+~ Blockquote { expandable: true } 15+134 "/leech1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Any link or torrent to Telegram\n/qbleech1\u{a0}\u{a0}\u{a0} Torrent to Telegram with qBittorrent\n/ytdlleech1\u{a0} Video or music to Telegram"
+~ Code 15+12 "/leech1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 60+12 "/qbleech1\u{a0}\u{a0}\u{a0}"
+~ Code 110+12 "/ytdlleech1\u{a0}"
+~ Bold 150+11 "Short forms"
+~ Blockquote { expandable: true } 162+47 "/l1\u{a0}\u{a0} /leech1\n/ql1\u{a0} /qbleech1\n/yl1\u{a0} /ytdlleech1"
+~ Code 162+5 "/l1\u{a0}\u{a0}"
+~ Code 176+5 "/ql1\u{a0}"
+~ Code 192+5 "/yl1\u{a0}"
+[How to use /leech1 => help:use:leech]:Primary
+[← Back => help:guide:home]:Primary [✕ Close => help:close]:Danger
+
+=== cloud
+⧉ Help ⟩ Mirror
+/mirror1    Any link or file to your cloud
+/qbmirror1  Torrent to your cloud with qBittorrent
+/ytdl1      Video or music to your cloud
+/uphoster1  Upload to file hosts such as GoFile
+/category1  Choose the cloud folder of a running task
+Short forms
+/m1      /mirror1
+/qm1     /qbmirror1
+/y1      /ytdl1
+/up1     /uphoster1
+/ctsel1  /category1
+~ Heading 0+15 "⧉ Help ⟩ Mirror"
+~ Blockquote { expandable: true } 16+236 "/mirror1\u{a0}\u{a0}\u{a0} Any link or file to your cloud\n/qbmirror1\u{a0} Torrent to your cloud with qBittorrent\n/ytdl1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Video or music to your cloud\n/uphoster1\u{a0} Upload to file hosts such as GoFile\n/category1\u{a0} Choose the cloud folder of a running task"
+~ Code 16+11 "/mirror1\u{a0}\u{a0}\u{a0}"
+~ Code 59+11 "/qbmirror1\u{a0}"
+~ Code 110+11 "/ytdl1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 151+11 "/uphoster1\u{a0}"
+~ Code 199+11 "/category1\u{a0}"
+~ Bold 253+11 "Short forms"
+~ Blockquote { expandable: true } 265+93 "/m1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} /mirror1\n/qm1\u{a0}\u{a0}\u{a0}\u{a0} /qbmirror1\n/y1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} /ytdl1\n/up1\u{a0}\u{a0}\u{a0}\u{a0} /uphoster1\n/ctsel1\u{a0} /category1"
+~ Code 265+8 "/m1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 283+8 "/qm1\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 303+8 "/y1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 319+8 "/up1\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 339+8 "/ctsel1\u{a0}"
+[How to use /mirror1 => help:use:mirror]:Primary
+[← Back => help:guide:home]:Primary [✕ Close => help:close]:Danger
+
+=== videos
+⧉ Help ⟩ YT-DLP
+/ytdl1       Video or music to your cloud
+/ytdlleech1  Video or music to Telegram
+Short forms
+/y1   /ytdl1
+/yl1  /ytdlleech1
+~ Heading 0+15 "⧉ Help ⟩ YT-DLP"
+~ Blockquote { expandable: true } 16+81 "/ytdl1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Video or music to your cloud\n/ytdlleech1\u{a0} Video or music to Telegram"
+~ Code 16+12 "/ytdl1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 58+12 "/ytdlleech1\u{a0}"
+~ Bold 98+11 "Short forms"
+~ Blockquote { expandable: true } 110+30 "/y1\u{a0}\u{a0} /ytdl1\n/yl1\u{a0} /ytdlleech1"
+~ Code 110+5 "/y1\u{a0}\u{a0}"
+~ Code 123+5 "/yl1\u{a0}"
+[How to use /ytdl1 => help:use:ytdl]:Primary
+[← Back => help:guide:home]:Primary [✕ Close => help:close]:Danger
+
+=== torrents
+⧉ Help ⟩ Torrents
+/qbleech1   Torrent to Telegram with qBittorrent
+/qbmirror1  Torrent to your cloud with qBittorrent
+/select1    Choose the files of a running torrent
+/search1    Search torrent sites
+Short forms
+/ql1   /qbleech1
+/qm1   /qbmirror1
+/sel1  /select1
+~ Heading 0+17 "⧉ Help ⟩ Torrents"
+~ Blockquote { expandable: true } 18+182 "/qbleech1\u{a0}\u{a0} Torrent to Telegram with qBittorrent\n/qbmirror1\u{a0} Torrent to your cloud with qBittorrent\n/select1\u{a0}\u{a0}\u{a0} Choose the files of a running torrent\n/search1\u{a0}\u{a0}\u{a0} Search torrent sites"
+~ Code 18+11 "/qbleech1\u{a0}\u{a0}"
+~ Code 67+11 "/qbmirror1\u{a0}"
+~ Code 118+11 "/select1\u{a0}\u{a0}\u{a0}"
+~ Code 168+11 "/search1\u{a0}\u{a0}\u{a0}"
+~ Bold 201+11 "Short forms"
+~ Blockquote { expandable: true } 213+50 "/ql1\u{a0}\u{a0} /qbleech1\n/qm1\u{a0}\u{a0} /qbmirror1\n/sel1\u{a0} /select1"
+~ Code 213+6 "/ql1\u{a0}\u{a0}"
+~ Code 230+6 "/qm1\u{a0}\u{a0}"
+~ Code 248+6 "/sel1\u{a0}"
+[← Back => help:guide:home]:Primary [✕ Close => help:close]:Danger
+
+=== copy
+⧉ Help ⟩ Clone
+/clone1  Copy between clouds or chats, no download
+/count1  Count the files and size of a Drive folder
+/list1   Search the bot's Google Drives
+Short forms
+/cl1  /clone1
+~ Heading 0+14 "⧉ Help ⟩ Clone"
+~ Blockquote { expandable: true } 15+142 "/clone1\u{a0} Copy between clouds or chats, no download\n/count1\u{a0} Count the files and size of a Drive folder\n/list1\u{a0}\u{a0} Search the bot's Google Drives"
+~ Code 15+8 "/clone1\u{a0}"
+~ Code 66+8 "/count1\u{a0}"
+~ Code 118+8 "/list1\u{a0}\u{a0}"
+~ Bold 158+11 "Short forms"
+~ Blockquote { expandable: true } 170+13 "/cl1\u{a0} /clone1"
+~ Code 170+5 "/cl1\u{a0}"
+[How to use /clone1 => help:use:clone]:Primary
+[← Back => help:guide:home]:Primary [✕ Close => help:close]:Danger
+
+=== find
+⧉ Help ⟩ Search
+/search1  Search torrent sites
+/list1    Search the bot's Google Drives
+~ Heading 0+15 "⧉ Help ⟩ Search"
+~ Blockquote { expandable: true } 16+71 "/search1\u{a0} Search torrent sites\n/list1\u{a0}\u{a0}\u{a0} Search the bot's Google Drives"
+~ Code 16+9 "/search1\u{a0}"
+~ Code 47+9 "/list1\u{a0}\u{a0}\u{a0}"
+[← Back => help:guide:home]:Primary [✕ Close => help:close]:Danger
+
+=== watch
+⧉ Help ⟩ Stream
+/stream1  Watch a file or link in the browser
+Short forms
+/sl1  /stream1
+~ Heading 0+15 "⧉ Help ⟩ Stream"
+~ Blockquote { expandable: true } 16+45 "/stream1\u{a0} Watch a file or link in the browser"
+~ Code 16+9 "/stream1\u{a0}"
+~ Bold 62+11 "Short forms"
+~ Blockquote { expandable: true } 74+14 "/sl1\u{a0} /stream1"
+~ Code 74+5 "/sl1\u{a0}"
+[← Back => help:guide:home]:Primary [✕ Close => help:close]:Danger
+
+=== feeds
+⧉ Help ⟩ RSS
+/rss1  Follow feeds and get new items
+~ Heading 0+12 "⧉ Help ⟩ RSS"
+~ Blockquote { expandable: true } 13+37 "/rss1\u{a0} Follow feeds and get new items"
+~ Code 13+6 "/rss1\u{a0}"
+[My Feeds => run:cmd:rss]:Primary
+[← Back => help:guide:home]:Primary [✕ Close => help:close]:Danger
+
+=== tasks
+⧉ Help ⟩ Tasks
+/status1      See all running tasks
+/cancel1      Stop a task: reply to it or add its number
+/forcestart1  Start a waiting task now
+Short forms
+/s1         /status1
+/statusall  /status1
+/c1         /cancel1
+/fs1        /forcestart1
+~ Heading 0+14 "⧉ Help ⟩ Tasks"
+~ Blockquote { expandable: true } 15+131 "/status1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} See all running tasks\n/cancel1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Stop a task: reply to it or add its number\n/forcestart1\u{a0} Start a waiting task now"
+~ Code 15+13 "/status1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 51+13 "/cancel1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 108+13 "/forcestart1\u{a0}"
+~ Bold 147+11 "Short forms"
+~ Blockquote { expandable: true } 159+87 "/s1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} /status1\n/statusall\u{a0} /status1\n/c1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} /cancel1\n/fs1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} /forcestart1"
+~ Code 159+11 "/s1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 180+11 "/statusall\u{a0}"
+~ Code 201+11 "/c1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 222+11 "/fs1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+[Status => run:cmd:status]:Primary
+[← Back => help:guide:home]:Primary [✕ Close => help:close]:Danger
+
+=== account
+⧉ Help ⟩ My Account
+/usetting1  Your settings: uploads, names, accounts
+/weblogin1  Get a link to sign in to the website
+/login      Unlock the bot with its password
+/stats1     Server and bot numbers
+/ping1      Check how fast the bot answers
+/help1      See what the bot can do
+Short forms
+/us1  /usetting1
+/st1  /stats1
+/h1   /help1
+~ Heading 0+19 "⧉ Help ⟩ My Account"
+~ Blockquote { expandable: true } 20+259 "/usetting1\u{a0} Your settings: uploads, names, accounts\n/weblogin1\u{a0} Get a link to sign in to the website\n/login\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Unlock the bot with its password\n/stats1\u{a0}\u{a0}\u{a0}\u{a0} Server and bot numbers\n/ping1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Check how fast the bot answers\n/help1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} See what the bot can do"
+~ Code 20+11 "/usetting1\u{a0}"
+~ Code 72+11 "/weblogin1\u{a0}"
+~ Code 121+11 "/login\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 166+11 "/stats1\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 201+11 "/ping1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 244+11 "/help1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Bold 280+11 "Short forms"
+~ Blockquote { expandable: true } 292+43 "/us1\u{a0} /usetting1\n/st1\u{a0} /stats1\n/h1\u{a0}\u{a0} /help1"
+~ Code 292+5 "/us1\u{a0}"
+~ Code 309+5 "/st1\u{a0}"
+~ Code 323+5 "/h1\u{a0}\u{a0}"
+[My Settings => run:cmd:usetting]:Primary
+[← Back => help:guide:home]:Primary [✕ Close => help:close]:Danger
+
+=== admin
+⧉ Help ⟩ Owner & Sudo
+People
+/users1        See who uses the bot
+/authorize1    Let a person or chat use the bot, -web adds the website
+/unauthorize1  Take that away again, -web only the website
+/addsudo1      Make a person sudo user (owner only)
+/rmsudo1       Remove a sudo user (owner only)
+/blacklist1    Block a person from the bot
+/rmblacklist1  Unblock a person
+/broadcast1    Send a message to everyone who started the bot
+Bot
+/bsetting1       The bot's settings
+/plugins1        Add and manage plugins
+/restart1        Restart the bot
+/restartses1     Restart the users' Telegram sessions
+/log1            Get the bot's log
+/memory1         See what uses the bot's memory
+/audit1          See who changed what (owner only)
+/shell1          Run a command on the server (owner only)
+/exportsession1  Make a Telegram session string
+Files and tasks
+/cancelall1  Stop many tasks at once
+/del1        Delete a file or folder from Google Drive
+/gdclean1    Delete everything in a Drive folder
+/addimage1   Add a picture to the bot's gallery
+/images1     See the picture gallery
+Short forms
+/a1          /authorize1
+/ua1         /unauthorize1
+/as1         /addsudo1
+/rs1         /rmsudo1
+/bl1         /blacklist1
+/rbl1        /rmblacklist1
+/bc1         /broadcast1
+/bs1         /bsetting1
+/r1          /restart1
+/restartall  /restart1
+/rses1       /restartses1
+/mem1        /memory1
+/call1       /cancelall1
+/gdc1        /gdclean1
+/ai1         /addimage1
+/img1        /images1
+~ Heading 0+21 "⧉ Help ⟩ Owner & Sudo"
+~ Bold 22+6 "People"
+~ Blockquote { expandable: true } 29+401 "/users1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} See who uses the bot\n/authorize1\u{a0}\u{a0}\u{a0} Let a person or chat use the bot, -web adds the website\n/unauthorize1\u{a0} Take that away again, -web only the website\n/addsudo1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Make a person sudo user (owner only)\n/rmsudo1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Remove a sudo user (owner only)\n/blacklist1\u{a0}\u{a0}\u{a0} Block a person from the bot\n/rmblacklist1\u{a0} Unblock a person\n/broadcast1\u{a0}\u{a0}\u{a0} Send a message to everyone who started the bot"
+~ Code 29+14 "/users1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 65+14 "/authorize1\u{a0}\u{a0}\u{a0}"
+~ Code 136+14 "/unauthorize1\u{a0}"
+~ Code 195+14 "/addsudo1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 247+14 "/rmsudo1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 294+14 "/blacklist1\u{a0}\u{a0}\u{a0}"
+~ Code 337+14 "/rmblacklist1\u{a0}"
+~ Code 369+14 "/broadcast1\u{a0}\u{a0}\u{a0}"
+~ Bold 431+3 "Bot"
+~ Blockquote { expandable: true } 435+402 "/bsetting1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} The bot's settings\n/plugins1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Add and manage plugins\n/restart1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Restart the bot\n/restartses1\u{a0}\u{a0}\u{a0}\u{a0} Restart the users' Telegram sessions\n/log1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Get the bot's log\n/memory1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} See what uses the bot's memory\n/audit1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} See who changed what (owner only)\n/shell1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Run a command on the server (owner only)\n/exportsession1\u{a0} Make a Telegram session string"
+~ Code 435+16 "/bsetting1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 471+16 "/plugins1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 511+16 "/restart1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 544+16 "/restartses1\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 598+16 "/log1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 633+16 "/memory1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 681+16 "/audit1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 732+16 "/shell1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 790+16 "/exportsession1\u{a0}"
+~ Bold 838+15 "Files and tasks"
+~ Blockquote { expandable: true } 854+225 "/cancelall1\u{a0} Stop many tasks at once\n/del1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Delete a file or folder from Google Drive\n/gdclean1\u{a0}\u{a0}\u{a0} Delete everything in a Drive folder\n/addimage1\u{a0}\u{a0} Add a picture to the bot's gallery\n/images1\u{a0}\u{a0}\u{a0}\u{a0} See the picture gallery"
+~ Code 854+12 "/cancelall1\u{a0}"
+~ Code 891+12 "/del1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 946+12 "/gdclean1\u{a0}\u{a0}\u{a0}"
+~ Code 995+12 "/addimage1\u{a0}\u{a0}"
+~ Code 1043+12 "/images1\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Bold 1080+11 "Short forms"
+~ Blockquote { expandable: true } 1092+385 "/a1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} /authorize1\n/ua1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} /unauthorize1\n/as1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} /addsudo1\n/rs1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} /rmsudo1\n/bl1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} /blacklist1\n/rbl1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} /rmblacklist1\n/bc1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} /broadcast1\n/bs1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} /bsetting1\n/r1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} /restart1\n/restartall\u{a0} /restart1\n/rses1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} /restartses1\n/mem1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} /memory1\n/call1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} /cancelall1\n/gdc1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} /gdclean1\n/ai1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} /addimage1\n/img1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} /images1"
+~ Code 1092+12 "/a1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 1117+12 "/ua1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 1144+12 "/as1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 1167+12 "/rs1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 1189+12 "/bl1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 1214+12 "/rbl1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 1241+12 "/bc1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 1266+12 "/bs1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 1290+12 "/r1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 1313+12 "/restartall\u{a0}"
+~ Code 1336+12 "/rses1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 1362+12 "/mem1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 1384+12 "/call1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 1409+12 "/gdc1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 1432+12 "/ai1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 1456+12 "/img1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+[← Back => help:guide:home]:Primary [✕ Close => help:close]:Danger

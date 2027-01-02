@@ -1,0 +1,5 @@
+---
+source: crates/frontend-telegram/src/commands/start.rs
+expression: "call(&h, super::login, STRANGER, \"x\").await.1"
+---
+This bot has no password login.

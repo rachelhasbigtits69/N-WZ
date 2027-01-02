@@ -1,0 +1,34 @@
+# User settings: every change is a set_user_setting card, in the order the request asks for them.
+
+[[case]]
+name = "documents_with_prefix"
+request = "from now on send my uploads as documents, with the prefix [RMLX]"
+role = "user"
+expect_cards = [
+  { tool = "set_user_setting", input = { key = "AS_DOCUMENT", value = "true" } },
+  { tool = "set_user_setting", input = { key = "LEECH_PREFIX", value = "[RMLX]" } },
+]
+
+[[case]]
+name = "media_group_off"
+request = "turn off the media group for my leeches"
+role = "user"
+expect_cards = [{ tool = "set_user_setting", input = { key = "MEDIA_GROUP", value = "false" } }]
+
+[[case]]
+name = "thumbnail_layout_2x2"
+request = "use the thumb layout 2x2 for my leech thumbnails"
+role = "user"
+expect_cards = [{ tool = "set_user_setting", input = { key = "THUMBNAIL_LAYOUT", value = "2x2" } }]
+
+[[case]]
+name = "excluded_extensions"
+request = "exclude mkv and srt files from my leeches"
+role = "user"
+expect_cards = [{ tool = "set_user_setting", input = { key = "EXCLUDED_EXTENSIONS", value = "mkv srt" } }]
+
+[[case]]
+name = "leech_as_media"
+request = "stop sending my leeches as documents, send them as media instead"
+role = "user"
+expect_cards = [{ tool = "set_user_setting", input = { key = "AS_DOCUMENT", value = "false" } }]

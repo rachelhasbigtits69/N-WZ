@@ -1,0 +1,19 @@
+---
+source: crates/frontend-telegram/src/commands/system/stats.rs
+expression: "packages(&tr, &versions, &missing)"
+---
+⧉ Programs
+aria2  1.37.0
+
+Turned off
+MEGA    not in this build
+aria2   needs aria2c
+yt-dlp  needs yt-dlp, ffmpeg
+~ Heading 0+10 "⧉ Programs"
+~ Blockquote { expandable: true } 11+13 "aria2\u{a0} 1.37.0"
+~ Code 11+6 "aria2\u{a0}"
+~ Bold 26+10 "Turned off"
+~ Blockquote { expandable: true } 37+75 "MEGA\u{a0}\u{a0}\u{a0} not in this build\naria2\u{a0}\u{a0} needs aria2c\nyt-dlp\u{a0} needs yt-dlp, ffmpeg"
+~ Code 37+7 "MEGA\u{a0}\u{a0}\u{a0}"
+~ Code 63+7 "aria2\u{a0}\u{a0}"
+~ Code 84+7 "yt-dlp\u{a0}"

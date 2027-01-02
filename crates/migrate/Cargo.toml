@@ -1,0 +1,29 @@
+[package]
+name = "rmlx-migrate"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish = false
+
+[dependencies]
+bson.workspace = true
+mongodb = { version = "3.10.2", optional = true }
+percent-encoding.workspace = true
+rmlx-engine.workspace = true
+rmlx-store.workspace = true
+rmlx-types.workspace = true
+serde_json = "1.0.154"
+sha2.workspace = true
+thiserror = "2.0.21"
+toml = { version = "1.2.3", default-features = false, features = ["std", "display"] }
+
+[features]
+mongo = ["dep:mongodb", "rmlx-store/mongo"]
+
+[lints]
+workspace = true
+
+[dev-dependencies]
+async-trait = "0.1.92"
+tempfile = "3.27.0"
+tokio = { version = "1.54.1", features = ["rt", "macros"] }

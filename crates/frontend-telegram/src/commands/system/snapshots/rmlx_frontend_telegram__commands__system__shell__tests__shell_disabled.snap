@@ -1,0 +1,7 @@
+---
+source: crates/frontend-telegram/src/commands/system/shell.rs
+expression: rendered
+---
+⧉ Shell is turned off
+To use it, set ENABLE_SHELL = true in config.toml.
+~ Heading 0+21 "⧉ Shell is turned off"

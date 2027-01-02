@@ -1,0 +1,55 @@
+---
+source: crates/frontend-telegram/src/ui/status/tests.rs
+expression: "show(&[task], &mut View::default()).unwrap()"
+---
+⧉ Tasks ⟩ 1
+1. file-8.mkv
+❯ ━━━━──────────── 30%
+❯ Status  Uploading
+❯ Done    300 of 1000 MB
+❯ User    User
+Speed    5 MB/s
+ETA      2m 20s
+Past     1m 30s
+Engine   Aria2 v1.37.0
+Mode     File hosts
+Upload   File hosts
+UserID   9001
+Task ID  8
+Cancel
+CPU: 12%  |  FREE: 120 GB
+RAM: 38%  |  UPTM: 1h 30m
+DL: 0 B/s  |  UL: 5 MB/s
+~ Heading 0+11 "⧉ Tasks ⟩ 1"
+~ Bold 12+13 "1. file-8.mkv"
+~ Code 26+18 "❯\u{a0}━━━━────────────"
+~ Bold 45+3 "30%"
+~ Code 49+9 "❯\u{a0}Status\u{a0}"
+~ Link("https://t.me/c/1234567890/55") 59+9 "Uploading"
+~ Bold 59+9 "Uploading"
+~ Code 69+9 "❯\u{a0}Done\u{a0}\u{a0}\u{a0}"
+~ Code 94+9 "❯\u{a0}User\u{a0}\u{a0}\u{a0}"
+~ Mention(9001) 104+4 "User"
+~ Bold 104+4 "User"
+~ Blockquote { expandable: true } 109+135 "Speed\u{a0}\u{a0}\u{a0} 5 MB/s\nETA\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} 2m 20s\nPast\u{a0}\u{a0}\u{a0}\u{a0} 1m 30s\nEngine\u{a0}\u{a0} Aria2 v1.37.0\nMode\u{a0}\u{a0}\u{a0}\u{a0} File hosts\nUpload\u{a0}\u{a0} File hosts\nUserID\u{a0}\u{a0} 9001\nTask\u{a0}ID\u{a0} 8"
+~ Code 109+8 "Speed\u{a0}\u{a0}\u{a0}"
+~ Bold 118+6 "5 MB/s"
+~ Code 125+8 "ETA\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 141+8 "Past\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 157+8 "Engine\u{a0}\u{a0}"
+~ Code 180+8 "Mode\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 200+8 "Upload\u{a0}\u{a0}"
+~ Code 220+8 "UserID\u{a0}\u{a0}"
+~ Code 229+4 "9001"
+~ Code 234+8 "Task\u{a0}ID\u{a0}"
+~ Code 243+1 "8"
+~ Tap(Callback(Data { area: "status", action: "x", args: "8" }), Danger) 245+6 "Cancel"
+~ Blockquote { expandable: true } 252+76 "CPU: 12%  |  FREE: 120 GB\nRAM: 38%  |  UPTM: 1h 30m\nDL: 0 B/s  |  UL: 5 MB/s"
+~ Bold 252+4 "CPU:"
+~ Bold 265+5 "FREE:"
+~ Bold 278+4 "RAM:"
+~ Bold 291+5 "UPTM:"
+~ Bold 304+3 "DL:"
+~ Bold 318+3 "UL:"
+[← => status:pre] [1/1 => status:ref] [→ => status:nex]
+[⟳ Refresh => status:ref]:Primary [Tasks Info => status:ov]

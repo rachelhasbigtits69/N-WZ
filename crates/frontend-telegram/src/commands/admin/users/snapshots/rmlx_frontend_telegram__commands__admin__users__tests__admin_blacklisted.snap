@@ -1,0 +1,7 @@
+---
+source: crates/frontend-telegram/src/commands/admin/users/tests.rs
+expression: "run(&h, super::blacklist, bl(\"/bl -t1d 202\")).await.unwrap()"
+---
+⧉ Blocked ⟩ 202 ⟩ for 1d
+~ Heading 0+24 "⧉ Blocked ⟩ 202 ⟩ for 1d"
+~ Code 12+3 "202"

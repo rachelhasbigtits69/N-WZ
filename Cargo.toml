@@ -1,0 +1,142 @@
+# The workspace: members, shared dependencies, lints, profiles. `wasmtime` is pinned exactly, since a `.cwasm` only
+# loads in the version that wrote it; `mega-rs` builds without the SDK unless MEGA_SDK_DIR is set;
+# `quick` is for test builds and never ships.
+
+[workspace]
+resolver = "3"
+members = [
+    "crates/types",
+    "crates/engine",
+    "crates/store",
+    "crates/tools",
+    "crates/ai",
+    "crates/plugin-api",
+    "crates/plugin-host",
+    "crates/plugin-template",
+    "crates/net",
+    "crates/testkit",
+    "crates/telegram",
+    "crates/frontend-telegram",
+    "crates/frontend-web",
+    "crates/providers/*",
+    "crates/rmlx",
+    "crates/migrate",
+]
+exclude = ["fuzz", "crates/plugin-host/tests/fixtures"]
+
+[workspace.package]
+version = "1.0.0"
+edition = "2024"
+rust-version = "1.100"
+license = "AGPL-3.0-only"
+repository = "https://github.com/SilentDemonSD/RMLX"
+
+[workspace.dependencies]
+argon2 = "0.6.0"
+aws-lc-rs = { version = "1.19.0", default-features = false, features = ["aws-lc-sys", "prebuilt-nasm"] }
+axum = { version = "0.8.9", features = ["ws"] }
+base64 = "0.22.1"
+blake2 = "0.11.0"
+bson = "2.15.0"
+fancy-regex = "0.21.0"
+bzip2 = "0.6.1"
+flate2 = "1.1.11"
+infer = { version = "0.22.0", default-features = false, features = ["std"] }
+jiff = { version = "1.1.0", default-features = false, features = ["std", "tzdb-bundle-always"] }
+isolang = { version = "2.4.0", default-features = false, features = ["english_names"] }
+landlock = "0.4.8"
+mega-rs = "0.1.2"
+librqbit = { version = "=9.1.0", default-features = false, features = ["rust-tls"] }
+lzma-rust2 = { version = "0.26.0", default-features = false, features = ["std", "xz"] }
+minijinja = { version = "3.1.0", features = ["serde"] }
+minisign-verify = "0.3.2"
+percent-encoding = "2.3.2"
+quick-xml = "0.41.0"
+regex = { version = "1.13.2", default-features = false, features = ["std", "perf", "unicode"] }
+rmlx-ai = { path = "crates/ai" }
+rmlx-engine = { path = "crates/engine", version = "=1.0.0" }
+rmlx-frontend-telegram = { path = "crates/frontend-telegram" }
+rmlx-frontend-web = { path = "crates/frontend-web" }
+rmlx-migrate = { path = "crates/migrate" }
+rmlx-net = { path = "crates/net", version = "=1.0.0" }
+rmlx-plugin-api = { path = "crates/plugin-api", version = "0.3.2" }
+rmlx-plugin-host = { path = "crates/plugin-host" }
+rmlx-plugin-template = { path = "crates/plugin-template" }
+rmlx-provider-archive = { path = "crates/providers/archive" }
+rmlx-provider-aria2 = { path = "crates/providers/aria2" }
+rmlx-provider-gdrive = { path = "crates/providers/gdrive" }
+rmlx-provider-http = { path = "crates/providers/http" }
+rmlx-provider-jdownloader = { path = "crates/providers/jdownloader" }
+rmlx-provider-media = { path = "crates/providers/media" }
+rmlx-provider-mega = { path = "crates/providers/mega" }
+rmlx-provider-qbittorrent = { path = "crates/providers/qbittorrent" }
+rmlx-provider-rclone = { path = "crates/providers/rclone" }
+rmlx-provider-sabnzbd = { path = "crates/providers/sabnzbd" }
+rmlx-provider-seedr = { path = "crates/providers/seedr" }
+rmlx-provider-tg-clone = { path = "crates/providers/tg-clone" }
+rmlx-provider-tg-transfer = { path = "crates/providers/tg-transfer" }
+rmlx-provider-torrent = { path = "crates/providers/torrent" }
+rmlx-provider-ytdlp = { path = "crates/providers/ytdlp" }
+rmlx-provider-youtube = { path = "crates/providers/youtube" }
+rmlx-store = { path = "crates/store", version = "=1.0.0" }
+rmlx-telegram = { path = "crates/telegram" }
+rmlx-testkit = { path = "crates/testkit" }
+rmlx-tools = { path = "crates/tools", version = "=1.0.0" }
+rmlx-types = { path = "crates/types", version = "=1.0.0" }
+rust-embed = { version = "8.14.0", features = ["mime-guess"] }
+tokio-tungstenite = { version = "0.30.0", default-features = false, features = ["connect"] }
+scrypt = { version = "0.12.0", default-features = false }
+rustix = { version = "1.1.6", features = ["fs", "process", "thread"] }
+serde-pickle = "1.2.0"
+sevenz-rust2 = { version = "0.27.0", default-features = false, features = ["aes256", "bzip2", "deflate", "ppmd"] }
+semver = "1.0.28"
+sha2 = "0.10.9"
+shlex = "2.0.1"
+tar = { version = "0.4.46", default-features = false }
+tower-http = { version = "0.6.11", features = ["cors", "timeout"] }
+win32job = "2.1.0"
+wasmtime = { version = "=51.0.2", default-features = false, features = ["runtime", "cranelift", "component-model", "async", "std"] }
+wasmtime-wasi = { version = "=51.0.2", default-features = false, features = ["p2"] }
+wit-bindgen = "0.64.0"
+wit-parser = "0.264.0"
+zeroize = "1.9.2"
+zip = { version = "9.9.0", default-features = false, features = ["aes-crypto", "bzip2", "deflate-flate2-zlib-rs", "deflate64", "ppmd", "zstd"] }
+zstd = { version = "0.14.5", default-features = false }
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+missing_debug_implementations = "warn"
+
+[workspace.lints.clippy]
+all = { level = "deny", priority = -1 }
+unwrap_used = "deny"
+expect_used = "deny"
+panic = "deny"
+dbg_macro = "deny"
+print_stdout = "deny"
+await_holding_lock = "deny"
+large_futures = "warn"
+
+[profile.dev]
+debug = "line-tables-only"
+split-debuginfo = "unpacked"
+
+[profile.dev.package."*"]
+opt-level = 1
+debug = false
+
+[profile.release]
+lto = "fat"
+codegen-units = 1
+strip = true
+panic = "unwind"
+
+[profile.quick]
+inherits = "release"
+lto = "off"
+codegen-units = 16
+
+[profile.small]
+inherits = "release"
+opt-level = "s"
+panic = "abort"

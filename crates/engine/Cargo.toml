@@ -1,0 +1,48 @@
+[package]
+name = "rmlx-engine"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+description = "The core of the RMLX Telegram bot: queue, task pipeline, providers, access, settings and i18n"
+license.workspace = true
+repository.workspace = true
+readme = "README.md"
+exclude = ["tests/", "src/core/portal/wzmlx-settings.json"]
+
+[dependencies]
+rmlx-types.workspace = true
+rmlx-store.workspace = true
+rmlx-tools.workspace = true
+rmlx-net.workspace = true
+toml = { version = "1.2.3", default-features = false, features = ["std", "serde", "parse"] }
+thiserror = "2.0.21"
+tokio = { version = "1.54.1", default-features = false, features = ["fs", "rt", "sync", "time"] }
+async-trait = "0.1.92"
+futures-util = { version = "0.3.34", default-features = false, features = ["std"] }
+tokio-util = { version = "0.7.20", default-features = false }
+arc-swap = "1.9.5"
+fancy-regex.workspace = true
+shlex.workspace = true
+sysinfo = { version = "0.40.5", default-features = false, features = ["disk", "network", "system"] }
+tracing = { version = "0.1.44", default-features = false, features = ["std"] }
+jiff.workspace = true
+quick-xml.workspace = true
+serde-pickle.workspace = true
+zip.workspace = true
+argon2.workspace = true
+aws-lc-rs.workspace = true
+base64.workspace = true
+scrypt.workspace = true
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.154"
+zeroize.workspace = true
+
+[lints]
+workspace = true
+
+[dev-dependencies]
+proptest = "1.12.0"
+rmlx-testkit.workspace = true
+tempfile = "3.27.0"
+tokio = { version = "1.54.1", features = ["rt", "macros", "test-util"] }
+tracing-subscriber = { version = "0.3.23", default-features = false, features = ["fmt"] }

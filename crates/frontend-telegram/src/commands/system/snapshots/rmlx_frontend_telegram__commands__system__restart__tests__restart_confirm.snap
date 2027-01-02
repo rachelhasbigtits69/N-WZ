@@ -1,0 +1,8 @@
+---
+source: crates/frontend-telegram/src/commands/system/restart.rs
+expression: menu
+---
+⧉ Restart the bot?
+Running tasks stop. The bot saves the unfinished ones.
+~ Heading 0+18 "⧉ Restart the bot?"
+[Restart => restart:confirm]:Danger [Back out => restart:cancel]

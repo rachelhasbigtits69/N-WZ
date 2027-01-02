@@ -1,0 +1,42 @@
+# Strings for SABnzbd: its options page, the Usenet servers and the status line; `{lb}` and `{rb}` are `{` and `}`.
+
+[tg_nzb]
+failed = "{error}"
+no_servers = "No Usenet server is set. Add one in /bsetting, SABnzbd, Servers."
+bad_server = "One of the Usenet servers in USENET_SERVERS can't be used: {error}"
+not_added = "SABnzbd didn't take this NZB. Check the link or the file."
+disabled = "The bot's owner turned Usenet downloads off."
+none_selected = "No file of the NZB was selected."
+duplicate = "SABnzbd already has this download."
+gone = "The download was removed from SABnzbd."
+
+servers = "Servers"
+default = "Reset"
+list_hint = "For a list, put a space or a comma between the values."
+list_example = ".exe .info"
+sync_paused = "Add a Usenet server first."
+
+servers_title = "Usenet servers"
+servers_hint = "Tap a server to see or change it."
+no_servers_yet = "There are no servers yet. Add one from your Usenet provider."
+add_new = "Add a server"
+remove_server = "Remove server"
+add_title = "Add a server"
+add_prompt = "Send your server in this form. name, host, username, password, port and connections are needed."
+add_example = "{lb}'name': 'main', 'host': 'news.example.com', 'port': 563, 'username': 'me', 'password': 'secret', 'connections': 8, 'ssl': 1{rb}"
+invalid_server = "This server can't be used. Check its name and values."
+invalid_server_or_key = "This server or option isn't there any more."
+invalid_dict = "That isn't a server in the form shown. Start with {lb} and end with {rb}."
+missing_fields = "Something is missing: {fields}."
+positive_int = "{key} must be a number above 0."
+must_be_int = "{key} must be a number."
+invalid_value = "This value can't be used."
+
+[tg_nzb.stage]
+queuedl = "Waiting"
+quickcheck = "Checking"
+verifying = "Verifying"
+repairing = "Repairing"
+fetching = "Fetching"
+moving = "Moving"
+extracting = "Extracting"

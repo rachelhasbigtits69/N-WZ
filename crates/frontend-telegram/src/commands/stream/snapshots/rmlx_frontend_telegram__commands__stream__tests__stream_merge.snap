@@ -1,0 +1,17 @@
+---
+source: crates/frontend-telegram/src/commands/stream/tests.rs
+expression: "run(&h, \"-m https://t.me/c/1234/101-103\", None).await"
+---
+⧉ Your link is ready
+a.mkv
+153 KB  ·  24m 54s  ·  Plays as one video
+Files     3 of 3
+Asked by  u101
+~ Heading 0+20 "⧉ Your link is ready"
+~ Code 21+5 "a.mkv"
+~ Blockquote { expandable: true } 69+31 "Files\u{a0}\u{a0}\u{a0}\u{a0} 3 of 3\nAsked\u{a0}by\u{a0} u101"
+~ Code 69+9 "Files\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 86+9 "Asked\u{a0}by\u{a0}"
+~ Mention(101) 96+4 "u101"
+[Watch -> https://x.example/xstrm/<token>]:Primary [See the parts -> https://x.example/playlist/<token>]
+[Share -> https://t.me/share/url?url=https://x.example/xstrm/<token>]

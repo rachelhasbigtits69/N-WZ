@@ -1,0 +1,20 @@
+---
+source: crates/frontend-telegram/src/commands/plugins/tests.rs
+expression: card
+---
+⧉ echo ⟩ 1.0.0
+Says it back.
+Can     reach api.example.com  ·  net:api.example.com
+Can     keep files in its own data folder  ·  fs:plugin-data
+Author  rmlx
+Approve it to let it do this. It works after /restart.
+~ Heading 0+14 "⧉ echo ⟩ 1.0.0"
+~ Code 9+5 "1.0.0"
+~ Blockquote { expandable: true } 29+127 "Can\u{a0}\u{a0}\u{a0}\u{a0} reach api.example.com  ·  net:api.example.com\nCan\u{a0}\u{a0}\u{a0}\u{a0} keep files in its own data folder  ·  fs:plugin-data\nAuthor\u{a0} rmlx"
+~ Code 29+7 "Can\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 63+19 "net:api.example.com"
+~ Code 83+7 "Can\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 129+14 "fs:plugin-data"
+~ Code 144+7 "Author\u{a0}"
+[Approve => plugins:approve:echo]:Success
+[← Back => plugins:view:echo]:Primary [✕ Close => plugins:close]:Danger

@@ -1,0 +1,2 @@
+custom-media-element 1.4.6 (MIT, by @muxinc, github.com/muxinc/media-elements), as bundled by jsDelivr.
+@videojs/html 10.0.0-beta.31 (Apache-2.0) is in videojs/, unmodified, with its LICENSE.

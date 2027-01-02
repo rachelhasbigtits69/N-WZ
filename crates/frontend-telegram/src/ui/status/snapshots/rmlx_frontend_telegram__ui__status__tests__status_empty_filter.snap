@@ -1,0 +1,20 @@
+---
+source: crates/frontend-telegram/src/ui/status/tests.rs
+expression: "show(&[row(1, State::Downloading)], &mut view).unwrap()"
+---
+⧉ Tasks ⟩ 0 ⟩ Uploading
+No tasks in this list right now.
+CPU: 12%  |  FREE: 120 GB
+RAM: 38%  |  UPTM: 1h 30m
+DL: 5 MB/s  |  UL: 0 B/s
+~ Heading 0+23 "⧉ Tasks ⟩ 0 ⟩ Uploading"
+~ Blockquote { expandable: true } 57+76 "CPU: 12%  |  FREE: 120 GB\nRAM: 38%  |  UPTM: 1h 30m\nDL: 5 MB/s  |  UL: 0 B/s"
+~ Bold 57+4 "CPU:"
+~ Bold 70+5 "FREE:"
+~ Bold 83+4 "RAM:"
+~ Bold 96+5 "UPTM:"
+~ Bold 109+3 "DL:"
+~ Bold 124+3 "UL:"
+[← => status:pre] [1/1 => status:ref] [→ => status:nex]
+[⟳ Refresh => status:ref]:Primary [Tasks Info => status:ov]
+[All tasks => status:st:ALL] [Downloading => status:st:DL]

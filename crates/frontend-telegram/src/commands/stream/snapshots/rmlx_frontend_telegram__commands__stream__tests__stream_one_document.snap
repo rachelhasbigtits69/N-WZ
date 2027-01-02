@@ -1,0 +1,15 @@
+---
+source: crates/frontend-telegram/src/commands/stream/tests.rs
+expression: "run(&h, \"\", Some(pdf)).await"
+---
+⧉ Your link is ready
+Notes <draft>.pdf
+2 KB  ·  application/pdf
+Browsers can't play this type of file, so download it.
+Asked by  u101
+~ Heading 0+20 "⧉ Your link is ready"
+~ Code 21+17 "Notes <draft>.pdf"
+~ Blockquote { expandable: true } 119+14 "Asked\u{a0}by\u{a0} u101"
+~ Code 119+9 "Asked\u{a0}by\u{a0}"
+~ Mention(101) 129+4 "u101"
+[Download -> https://x.example/dl/<token>]:Primary [Share -> https://t.me/share/url?url=https://x.example/dl/<token>]

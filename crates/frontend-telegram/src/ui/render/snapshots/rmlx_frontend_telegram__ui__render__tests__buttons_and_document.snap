@@ -1,0 +1,8 @@
+---
+source: crates/frontend-telegram/src/render.rs
+expression: r
+---
+Join
+~ Bold 0+4 "Join"
+[Channel -> https://t.me/x] [Close => x:close]
+document a.txt (1 bytes)

@@ -1,0 +1,10 @@
+---
+source: crates/frontend-telegram/src/commands/drive/clean/tests.rs
+expression: "super::view::confirm(&tr, &entry)"
+---
+⧉ Delete this file?
+File B
+1.5 KB  ·  this can't be undone
+~ Heading 0+19 "⧉ Delete this file?"
+~ Code 20+6 "File B"
+[Delete => gdclean:confirm]:Danger [Keep it => gdclean:cancel_del]

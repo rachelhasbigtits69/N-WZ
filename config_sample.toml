@@ -1,0 +1,761 @@
+# RMLX config.toml, with every setting and its default. Generated from the settings the code declares, so the keys
+# and descriptions match docs/config.md. Copy this file to config.toml in the folder rmlx runs from and uncomment
+# what you need; nothing here is active as shipped.
+#
+# An environment variable of the same name wins over this file. A list is an array here and separated by spaces in
+# the environment. An empty string counts as unset.
+#
+# The first group is `locked`: read only from this file or the environment, never changed at runtime or from the
+# database. A value set there by a database entry or a chat command is ignored. Leave ALLOW_PRIVATE_URLS and
+# ENABLE_SHELL off unless you know why you need them.
+#
+# Secrets are shown as <PLACEHOLDERS>. Keep config.toml out of version control and out of backups you share. The
+# bot reads it at start; secrets set later from the chat are stored in the database instead.
+#
+# MASTER_KEY is 64 hex characters (32 bytes), for example from `openssl rand -hex 32`. When set, the secrets and
+# files RMLX stores in MongoDB are encrypted with it (AES-256-GCM). It does not encrypt the local data/cache.db:
+# that file holds every setting and stored file in clear and is protected only by its owner-only folder, so
+# anyone who can read data/ can read your secrets. Without DATABASE_URL, cache.db is all there is. Keep the key
+# out of the database and out of this folder's backups; losing it loses the sealed data.
+
+# ---- Locked keys: this file or the environment only ----
+
+# Telegram id of the bot's owner.
+# OWNER_ID = 123456789
+
+# Bot token from @BotFather.
+# BOT_TOKEN = "<BOT_TOKEN>"
+
+# MongoDB connection string. Without it everything stays in data/cache.db.
+# DATABASE_URL = "<DATABASE_URL>"
+
+# Key that encrypts the secrets stored in the database.
+# MASTER_KEY = "<MASTER_KEY>"
+
+# Allow links to private and local network addresses.
+# ALLOW_PRIVATE_URLS = false
+
+# Allow the owner's /shell command.
+# ENABLE_SHELL = false
+
+# Lets the owner open the qBittorrent and SABnzbd web UIs through the bot. Set in config.toml or the
+# environment only.
+# DAEMON_WEB_UI = false
+
+# File the cloudflared tunnel writes its URL to; when it holds one, it replaces BASE_URL.
+# TUNNEL_URL_FILE = "data/tunnel_url.txt"
+
+# The AI provider's address. Unset is https://api.anthropic.com for claude; openai-compat needs one.
+# AI_BASE_URL = ""
+
+# Where /restart update fetches signed releases (SHA256SUMS, its .minisig and the archives). Empty turns it
+# off.
+# UPDATE_URL = "https://github.com/SilentDemonSD/RMLX/releases/latest/download/"
+
+# ---- Settings ----
+
+# Telegram ids of sudo users.
+# SUDO_USERS = []
+
+# Telegram ids that may not use the bot. The owner is never blacklisted.
+# BLACKLIST_USERS = []
+
+# Chats whose members may use the bot: a chat id, or chat|thread for one topic.
+# AUTHORIZED_CHATS = []
+
+# Most tasks downloading and uploading at once. 0 is no limit.
+# QUEUE_ALL = 0
+
+# Most tasks downloading at once. 0 is no limit.
+# QUEUE_DOWNLOAD = 0
+
+# Most tasks uploading at once. 0 is no limit.
+# QUEUE_UPLOAD = 0
+
+# Most tasks the bot accepts at once. 0 is no limit. Sudo and the owner are exempt.
+# BOT_MAX_TASKS = 0
+
+# Most tasks one user may have at once. 0 is no limit. Sudo and the owner are exempt.
+# USER_MAX_TASKS = 0
+
+# Seconds a user waits between tasks. 0 is off. Sudo and the owner are exempt.
+# USER_TIME_INTERVAL = 0
+
+# Most tasks a user can add in one day. 0 is off. Sudo and the owner are exempt.
+# DAILY_TASK_LIMIT = 0
+
+# Seconds after which refusals and other short notices are deleted, with their command. 0 deletes only the /del
+# and empty /status messages, after 90 seconds.
+# AUTO_DELETE_MESSAGE_DURATION = 0
+
+# Minutes with no task before a download daemon is stopped. 0 keeps daemons running.
+# DAEMON_IDLE_STOP = 10
+
+# Tasks shown in one status message.
+# STATUS_LIMIT = 10
+
+# Most items allowed in one yt-dlp playlist. 0 is off. Sudo and the owner are exempt.
+# PLAYLIST_LIMIT = 0
+
+# Seconds between status message updates.
+# STATUS_UPDATE_INTERVAL = 15
+
+# Engine for torrents and magnets when the task doesn't choose one.
+# DEFAULT_TORRENT_ENGINE = "builtin"
+
+# Engine for direct links when the task doesn't choose one.
+# DEFAULT_DIRECT_ENGINE = "builtin"
+
+# Lowest level written to the log.
+# LOG_LEVEL = "info"
+
+# Language of the bot's messages.
+# DEFAULT_LANG = "en"
+
+# API id from my.telegram.org. A change applies at the next start.
+# TELEGRAM_API = 0
+
+# API hash from my.telegram.org. A change applies at the next start.
+# TELEGRAM_HASH = "<TELEGRAM_HASH>"
+
+# Pyrogram v2 session string of a user account, for restricted chats and, with Premium, files up to 4000 MiB.
+# USER_SESSION_STRING = "<USER_SESSION_STRING>"
+
+# More bot tokens, separated by spaces, that share the transfers.
+# HELPER_TOKENS = "<HELPER_TOKENS>"
+
+# More user session strings, separated by spaces, that share the transfers.
+# HELPER_STRINGS = "<HELPER_STRINGS>"
+
+# One proxy per line for each helper bot, in HELPER_TOKENS order. An empty line or `none` uses TG_PROXY.
+# HELPER_BOT_PROXIES = "<HELPER_BOT_PROXIES>"
+
+# One proxy per line for each helper session, in HELPER_STRINGS order. An empty line or `none` uses TG_PROXY.
+# HELPER_USER_PROXIES = "<HELPER_USER_PROXIES>"
+
+# Bot tokens, separated by spaces, kept for streaming. Without them streaming uses HELPER_TOKENS.
+# STREAM_TOKENS = "<STREAM_TOKENS>"
+
+# Proxy for every Telegram client, such as socks5://user:pass@host:port.
+# TG_PROXY = "<TG_PROXY>"
+
+# Text added to every command name, so more than one bot can share a chat.
+# CMD_SUFFIX = ""
+
+# Channels or groups, separated by spaces, a user must join before starting a task.
+# FORCE_SUB_IDS = []
+
+# Also send finished files and links to the user's PM.
+# BOT_PM = false
+
+# Seconds a verify token keeps a user verified. 0 is off.
+# VERIFY_TIMEOUT = 0
+
+# Shortener API URL for verify links, called with the long link as url, when shortener.txt has none.
+# PROTECTED_API = "<PROTECTED_API>"
+
+# Password for /login, which skips the verify token. Empty turns /login off.
+# LOGIN_PASS = "<LOGIN_PASS>"
+
+# Allow /exportsession, which makes a session string for the user's own account.
+# EXPORT_SESSION = true
+
+# Size limit for direct links, and for any source whose own limit is off, in GB. 0 is off. Sudo and the owner
+# are exempt.
+# DIRECT_LIMIT = 0.0
+
+# Size limit for Mega, in GB. 0 is off. Sudo and the owner are exempt.
+# MEGA_LIMIT = 0.0
+
+# Size limit for torrents, in GB. 0 is off. Sudo and the owner are exempt.
+# TORRENT_LIMIT = 0.0
+
+# Size limit for Google Drive downloads, in GB. 0 is off. Sudo and the owner are exempt.
+# GD_DL_LIMIT = 0.0
+
+# Size limit for rclone downloads, in GB. 0 is off. Sudo and the owner are exempt.
+# RC_DL_LIMIT = 0.0
+
+# Size limit for Google Drive clones, in GB. 0 is off. Sudo and the owner are exempt.
+# CLONE_LIMIT = 0.0
+
+# Size limit for JDownloader, in GB. 0 is off. Sudo and the owner are exempt.
+# JD_LIMIT = 0.0
+
+# Size limit for Usenet downloads, in GB. 0 is off. Sudo and the owner are exempt.
+# NZB_LIMIT = 0.0
+
+# Size limit for Seedr, in GB. 0 is off. Sudo and the owner are exempt.
+# SEEDR_LIMIT = 0.0
+
+# Size limit for yt-dlp, in GB. 0 is off. Sudo and the owner are exempt.
+# YTDLP_LIMIT = 0.0
+
+# Size limit for leech (upload to Telegram), in GB. 0 is off. Sudo and the owner are exempt.
+# LEECH_LIMIT = 0.0
+
+# Size limit for extraction, in GB. 0 is off. Sudo and the owner are exempt.
+# EXTRACT_LIMIT = 0.0
+
+# Size limit for archiving, in GB. 0 is off. Sudo and the owner are exempt.
+# ARCHIVE_LIMIT = 0.0
+
+# Free space to keep on disk, in GB. 0 is off. Sudo and the owner are exempt.
+# STORAGE_LIMIT = 0.0
+
+# Most a user can mirror in one day, in GB. 0 is off. Sudo and the owner are exempt.
+# DAILY_MIRROR_LIMIT = 0.0
+
+# Most a user can leech in one day, in GB. 0 is off. Sudo and the owner are exempt.
+# DAILY_LEECH_LIMIT = 0.0
+
+# Seconds a torrent may go without download progress before it is cancelled as dead. 0 is off.
+# TORRENT_TIMEOUT = 0
+
+# Extra yt-dlp options, as a Python dict of option names. A user's own are checked against the allowlist when
+# set.
+# YT_DLP_OPTIONS = "{}"
+
+# Always use the bot's cookies.txt for yt-dlp, even when the user has their own. Off: the user's own first,
+# then the bot's.
+# USE_DEFAULT_COOKIE = false
+
+# Upload to Google Drive with the service accounts in accounts.zip, rotating on quota errors.
+# USE_SERVICE_ACCOUNTS = false
+
+# Extra rclone flags: key:value pairs separated by |.
+# RCLONE_FLAGS = ""
+
+# aria2 daemon options, key=value each, applied at start and to each download. An option you remove or reset
+# stays on until aria2 starts again.
+# ARIA2C_OPTIONS = []
+
+# qBittorrent preferences, key=value each, applied at start and when changed. One you remove or reset stays on
+# until qBittorrent starts again.
+# QBIT_OPTIONS = []
+
+# Chats the bot's user session may read for any user, by id or username.
+# USER_SESSION_CHATS = []
+
+# Most user-session clients kept connected at once.
+# USER_SESSION_MAX_CLIENTS = 8
+
+# Seconds before an idle user-session client disconnects.
+# USER_SESSION_IDLE = 600
+
+# The user's own Telegram session string, for private chats and Premium uploads.
+# USER_SESSION = "<USER_SESSION>"
+
+# Use the helper bots for parallel Telegram downloads and uploads.
+# USE_HYPER = true
+
+# Helper clients that share one Telegram download. 0 picks from the number of helpers and CPUs.
+# HYPER_THREADS = 0
+
+# Requests in flight per part of a Telegram transfer.
+# HYPER_PIPELINE = 4
+
+# Bytes per Telegram transfer request.
+# HYPER_CHUNK = 524288
+
+# Which Telegram account moves files: bot, user (the user session) or both (user when it can, else bot).
+# TRANSMISSION_MODE = "both"
+
+# The chat leeched files go to, as chat or chat|thread. Empty sends them to the task's chat.
+# LEECH_LOG_CHAT = ""
+
+# Extensions left out of downloads and extractions, separated by spaces, without the dot. aria2 and !qB files
+# always are.
+# EXCLUDED_EXTENSIONS = ""
+
+# Rename rules, pattern:replacement:count:FLAG, joined by |. Each applies to the name without its extension.
+# NAME_SWAP = ""
+
+# Split a leeched file into parts of equal size rather than of the split size.
+# EQUAL_SPLITS = false
+
+# The size of each part a leech splits a file into, in bytes. Capped at what the uploading account may send.
+# LEECH_SPLIT_SIZE = 2097152000
+
+# Leech files as documents rather than as media.
+# AS_DOCUMENT = false
+
+# The grid of a generated thumbnail, columns x rows, such as 2x2.
+# THUMBNAIL_LAYOUT = ""
+
+# Look up a poster for a leeched video and use it as its thumbnail. Needs TMDB_ACCESS_TOKEN.
+# AUTO_THUMBNAIL = false
+
+# ffmpeg presets for -ff: a Python dict of name to list of commands.
+# FFMPEG_CMDS = "{}"
+
+# Metadata written to every leeched or mirrored video and audio file, key=value joined by |.
+# METADATA = ""
+
+# Metadata written to audio streams, key=value joined by |.
+# AUDIO_METADATA = ""
+
+# Metadata written to video streams, key=value joined by |.
+# VIDEO_METADATA = ""
+
+# Metadata written to subtitle streams, key=value joined by |.
+# SUBTITLE_METADATA = ""
+
+# TMDB read access token, for posters when AUTO_THUMBNAIL is on.
+# TMDB_ACCESS_TOKEN = "<TMDB_ACCESS_TOKEN>"
+
+# CPUs ffmpeg and 7z may use: auto (60%), all, N%, N, or a list such as 0-3,5.
+# FFMPEG_CORES = "auto"
+
+# Let users write their own ffmpeg commands with -ff. Without it they pick from the bot's presets or their own,
+# which only take safe options.
+# ALLOW_USER_FFMPEG = false
+
+# Send a leech's split parts as one media group.
+# MEDIA_GROUP = false
+
+# Text put before each leeched file's caption.
+# LEECH_PREFIX = ""
+
+# Text put after each leeched file's caption.
+# LEECH_SUFFIX = ""
+
+# A caption template for leeched files.
+# LEECH_CAPTION = ""
+
+# The style of a leeched file's caption: b, i, u, s, code, pre, blockquote or spoiler.
+# LEECH_FONT = "b"
+
+# Named chats for -ud: a Python dict of name to chat or chat|thread.
+# LEECH_DUMP_CHATS = "{}"
+
+# Add a MediaInfo button under leeched files. It runs the mediainfo plugin, so install that first.
+# SHOW_MEDIAINFO = false
+
+# Save Message copies to your first dump chat instead of your PM.
+# SAVE_MODE = false
+
+# Text put before each mirrored file's name.
+# MIRROR_PREFIX = ""
+
+# Text put after each mirrored file's name, before its extension.
+# MIRROR_SUFFIX = ""
+
+# Rename rules for mirrors, like NAME_SWAP. Empty uses NAME_SWAP.
+# MIRROR_NAME_SWAP = ""
+
+# The Google Drive folder or drive id mirrors go to.
+# GDRIVE_ID = ""
+
+# The index link of the GDRIVE_ID drive, shown with uploaded files.
+# INDEX_URL = ""
+
+# Refuse a mirror whose name is already in the Drive folder. Uploads with the user's own account (My Account,
+# or mtp:) aren't checked.
+# STOP_DUPLICATE = false
+
+# GDRIVE_ID is a shared drive.
+# IS_TEAM_DRIVE = false
+
+# The description given to files uploaded to Google Drive.
+# GD_DESP = "Uploaded with RMLX"
+
+# Let users choose a Drive category for each mirror.
+# DRIVE_CATEGORY_MODE = false
+
+# The service account used for the Drive categories.
+# DRIVE_CATEGORY_SA = ""
+
+# The user's own Drive categories, name|drive id|index url a line.
+# DRIVE_CAT = ""
+
+# Use your own Drive categories, when DRIVE_CATEGORY_MODE is on.
+# DRIVE_CAT_MODE = false
+
+# The rclone remote and path mirrors go to, as remote:path.
+# RCLONE_PATH = ""
+
+# Named destinations for -up: a Python dict of name to remote:path or Drive id.
+# UPLOAD_PATHS = "{}"
+
+# Upload with the user's own token.pickle and rclone.conf rather than the bot's.
+# USER_TOKENS = false
+
+# Show the cloud link on a finished mirror.
+# SHOW_CLOUD_LINK = true
+
+# Chats a finished mirror's message is copied to, by id.
+# MIRROR_LOG_ID = ""
+
+# The author name on Telegraph pages.
+# AUTHOR_NAME = "RMLX"
+
+# The author link on Telegraph pages.
+# AUTHOR_URL = "https://t.me/WZMLX_Updates"
+
+# Days an audit log entry is kept.
+# AUDIT_KEEP_DAYS = 90
+
+# Load no plugins and refuse every change in /plugins.
+# DISABLE_PLUGINS = false
+
+# Extra marketplace index.json URLs, separated by spaces, after the official index.
+# PLUGIN_INDEXES = []
+
+# GitHub token for installing plugins from private repositories; sent only to api.github.com.
+# PLUGIN_GITHUB_TOKEN = "<PLUGIN_GITHUB_TOKEN>"
+
+# Refuse torrents and magnets, and turn off qBittorrent search and its web UI.
+# DISABLE_TORRENTS = false
+
+# Refuse leech tasks.
+# DISABLE_LEECH = false
+
+# Refuse mirror tasks to Google Drive, rclone, MEGA and YouTube. Uploads to file hosts still work.
+# DISABLE_MIRROR = false
+
+# Refuse bulk tasks (-b).
+# DISABLE_BULK = false
+
+# Refuse multi-link tasks (-i).
+# DISABLE_MULTI = false
+
+# Refuse seeding after a torrent download (-d).
+# DISABLE_SEED = false
+
+# Refuse custom ffmpeg commands (-ff).
+# DISABLE_FF_MODE = false
+
+# Refuse screenshots (-ss).
+# DISABLE_SCREENSHOTS = false
+
+# Refuse MEGA links and uploads to MEGA.
+# DISABLE_MEGA = false
+
+# Refuse JDownloader downloads.
+# DISABLE_JD = true
+
+# Refuse SABnzbd (Usenet) downloads.
+# DISABLE_NZB = true
+
+# Refuse Seedr downloads.
+# DISABLE_SEEDR = true
+
+# Turn RSS feeds off.
+# DISABLE_RSS = false
+
+# Turn torrent search off.
+# DISABLE_SEARCH = false
+
+# Turn stream links off.
+# DISABLE_STREAM = false
+
+# Refuse yt-dlp tasks.
+# DISABLE_YTDLP = false
+
+# Turn qBittorrent off. Torrents and magnets still work with the other engines.
+# DISABLE_QBIT = false
+
+# Turn aria2 off. Its links go to the built-in engines.
+# DISABLE_ARIA2 = false
+
+# Refuse rclone links, uploads and remotes.
+# DISABLE_RCLONE = false
+
+# Refuse Google Drive links, uploads and Drive commands.
+# DISABLE_GDRIVE = false
+
+# Banner images: https links or Telegram photo ids, sent with start, stats and status.
+# IMAGES = []
+
+# Send messages with a random banner image from IMAGES.
+# USE_IMAGES = false
+
+# Comma-separated keywords whose wallpapers are added to IMAGES at start, such as anime, nature, space.
+# IMG_SEARCH = ""
+
+# Result pages fetched for each IMG_SEARCH keyword.
+# IMG_PAGE = 1
+
+# Where IMG_SEARCH looks: wallpaperflare, wallhaven, peapix.
+# IMG_SOURCES = ["wallpaperflare"]
+
+# Where a mirror without -up goes: gd (Google Drive) or rc (rclone).
+# DEFAULT_UPLOAD = "rc"
+
+# Add Save Link and Share buttons under leeched files sent to a dump or log chat.
+# MEDIA_STORE = true
+
+# Delete the command and the message it replies to when the task ends.
+# DELETE_LINKS = false
+
+# In groups, hide task names, source links and result links: they go to the user's PM only. Leeched files still
+# land in the group unless LEECH_LOG_CHAT is set.
+# SAFE_MODE = false
+
+# Add a button with the source link to a finished task. A link that may carry a password or token never gets
+# one.
+# SOURCE_LINK = false
+
+# Add a Save Message button under leeched files the bot sends to a group or channel.
+# SAVE_MSG = false
+
+# Add commands that zip or unzip without -z or -e, like /zipmirror and /unzipleech.
+# SHOW_EXTRA_CMDS = false
+
+# Delete the Task started messages in the log chat and in PM once the task ends.
+# CLEAN_LOG_MSG = false
+
+# Chat ids whose tasks don't go to LINKS_LOG_ID, MIRROR_LOG_ID or LEECH_LOG_CHAT.
+# EXCEP_CHATS = []
+
+# Buttons added to every finished task, as a Python dict of button names and links.
+# EXTRA_BUTTONS = "{}"
+
+# After a restart, tell each chat which tasks didn't finish.
+# INC_TASK_NOTIFY = false
+
+# After a restart, start each unfinished task again.
+# INC_TASK_RESUME = false
+
+# Register the bot's command list with Telegram.
+# SET_COMMANDS = true
+
+# Time zone for the restart message, logs and reports, such as Asia/Kolkata.
+# TIMEZONE = "Asia/Kolkata"
+
+# Chat id that gets a message for every task started.
+# LINKS_LOG_ID = 0
+
+# Pause SABnzbd and JDownloader while ffmpeg runs: auto (on small hosts), always or never.
+# THROTTLE_SERVICES = "auto"
+
+# Seconds an unlocked user session stays unlocked.
+# USER_SESSION_KEY_TTL = 43200
+
+# Send crash reports to the owner's private chat.
+# ENABLE_TELEMETRY = false
+
+# The port the web server listens on. The server starts only when PORT or BASE_URL is set; with only BASE_URL
+# it listens on 8080.
+# PORT = 8080
+
+# Public URL of the web pages, such as https://example.com or http://ip:port. File selection, stream links and
+# the player use it. A tunnel URL in TUNNEL_URL_FILE takes its place. Without PORT, the first BASE_URL starts
+# the web server only after /restart.
+# BASE_URL = ""
+
+# Another address for /stream and /dl only, so files from strangers are served away from the pages. Default:
+# BASE_URL.
+# STREAM_BASE_URL = ""
+
+# Addresses or ranges, separated by spaces, of the reverse proxies whose X-Forwarded-For header is believed.
+# TRUSTED_PROXIES = []
+
+# Origins, separated by spaces, allowed to call the API from a browser. Empty: none.
+# CORS_ORIGINS = []
+
+# Signs the owner in to the web pages. Kept only as its argon2id hash. Changing it here signs the owner out
+# everywhere and ends their API tokens.
+# WEB_ACCESS_PASSWORD = "<WEB_ACCESS_PASSWORD>"
+
+# How far a /dl download reads ahead, from 2 to 8. A value outside counts as the nearest of these. Default: 8.
+# STREAM_PIPELINE = 8
+
+# Largest chunk of a /dl download in bytes: 1048576, or 524288 for any smaller value. Default: 1048576.
+# STREAM_CHUNK = 1048576
+
+# Concurrent playback streams allowed per bot. Raise for more simultaneous viewers, lower if Telegram floods.
+# Default: 6.
+# STREAM_PER_CLIENT = 6
+
+# Most requests to Telegram at once for all streams together, at least 8. Default: 96. Read at start.
+# STREAM_GATE = 96
+
+# Mega.nz account email for premium downloads; a user's own overrides it.
+# MEGA_EMAIL = ""
+
+# Mega.nz account password for premium downloads; a user's own overrides it.
+# MEGA_PASSWORD = "<MEGA_PASSWORD>"
+
+# Seedr account email for magnet mirroring; a user's own overrides it.
+# SEEDR_EMAIL = ""
+
+# Seedr account password for magnet mirroring; a user's own overrides it.
+# SEEDR_PASSWORD = "<SEEDR_PASSWORD>"
+
+# Delete the folder from Seedr once its download finishes, so the account does not fill up.
+# SEEDR_DELETE_FOLDER = false
+
+# File hosts for /uphoster, comma separated: gofile, pixeldrain, buzzheavier, devuploads, vikingfile,
+# streamtape (needs the streamtape plugin), or the name of any uploader plugin.
+# UPHOSTER_SERVICE = "gofile"
+
+# Gofile API token for file uploads.
+# GOFILE_TOKEN = "<GOFILE_TOKEN>"
+
+# Gofile folder id for uploads; empty uploads to the account root.
+# GOFILE_FOLDER_ID = ""
+
+# With no GOFILE_FOLDER_ID, make a folder per upload instead of using the account root.
+# GOFILE_AUTO_CREATE_FOLDER = false
+
+# BuzzHeavier API token (account id) for uploads.
+# BUZZHEAVIER_TOKEN = "<BUZZHEAVIER_TOKEN>"
+
+# BuzzHeavier folder id for uploads.
+# BUZZHEAVIER_FOLDER_ID = ""
+
+# PixelDrain API key for uploads.
+# PIXELDRAIN_KEY = "<PIXELDRAIN_KEY>"
+
+# DevUploads API key.
+# DEVUPLOADS_KEY = "<DEVUPLOADS_KEY>"
+
+# DevUploads folder id; empty uploads to root.
+# DEVUPLOADS_FOLDER = ""
+
+# VikingFile user hash for uploads.
+# VIKINGFILE_HASH = "<VIKINGFILE_HASH>"
+
+# VikingFile folder name or path; empty uploads to root.
+# VIKINGFILE_FOLDER = ""
+
+# Streamtape API login for uploads, from Account Settings on the site; needs the streamtape plugin.
+# STREAMTAPE_LOGIN = "<STREAMTAPE_LOGIN>"
+
+# Streamtape API key, from Account Settings on the site; needs the streamtape plugin.
+# STREAMTAPE_KEY = "<STREAMTAPE_KEY>"
+
+# Restrict /clone to documents only, media only, or everything.
+# CLONE_CONTENT_TYPE = "all"
+
+# Default destinations for /clone when -ud is not given: a Python dict of name to chat or chat|thread.
+# CLONE_DUMP_CHATS = "{}"
+
+# Extensions skipped by /clone only, separated by spaces; independent of the leech list.
+# CLONE_EXCLUDED_EXTENSIONS = ""
+
+# Regex applied to every /clone task: a Python dict where mn keeps matching names, xn drops them, and mc and xc
+# do the same against the caption.
+# CLONE_FILTERS = "{}"
+
+# Description for YouTube uploads. Default: Uploaded with RMLX.
+# YT_DESP = "Uploaded with RMLX"
+
+# Tags for YouTube uploads, as a list.
+# YT_TAGS = ["telegram", "bot", "youtube"]
+
+# YouTube video category id. Default: 22 (People & Blogs).
+# YT_CATEGORY_ID = 22
+
+# YouTube upload privacy: public, private or unlisted. Default: unlisted.
+# YT_PRIVACY_STATUS = "unlisted"
+
+# Most messages one /clone range may copy. 0 is no cap. Default: 10000.
+# CLONE_TG_LIMIT = 10000
+
+# JDownloader account email for premium downloads.
+# JD_EMAIL = ""
+
+# JDownloader account password.
+# JD_PASS = "<JD_PASS>"
+
+# Usenet servers: a Python list of dicts, each with name, host, port, username, password, connections and, if
+# you want, other SABnzbd server options such as ssl.
+# USENET_SERVERS = "[]"
+
+# SABnzbd [misc] options, key=value each, checked against an allowlist when applied. An option you remove or
+# reset may stay on until SABnzbd starts again.
+# SABNZBD_OPTIONS = []
+
+# Hydra API IP address for NZB search.
+# HYDRA_IP = ""
+
+# Hydra API key for NZB search.
+# HYDRA_API_KEY = "<HYDRA_API_KEY>"
+
+# CPU limit percentage for background services (SABnzbd, JDownloader); 0 is no cap. Default: 20.
+# CPU_LIMIT = 20
+
+# Public URL for rclone serve, such as http://ip; uploads under it get its link.
+# RCLONE_SERVE_URL = ""
+
+# Port for rclone serve. Default: 8081.
+# RCLONE_SERVE_PORT = 8081
+
+# Username for rclone serve authentication.
+# RCLONE_SERVE_USER = ""
+
+# Password for rclone serve authentication.
+# RCLONE_SERVE_PASS = "<RCLONE_SERVE_PASS>"
+
+# Chat id for RSS feed notifications.
+# RSS_CHAT = ""
+
+# RSS feed check interval in seconds. Default: 600.
+# RSS_DELAY = 600
+
+# RSS download size limit in GB. 0 is unlimited.
+# RSS_SIZE_LIMIT = 0.0
+
+# Search API app URL for multi-search.
+# SEARCH_API_LINK = ""
+
+# Most search results per site. 0 is the API's own limit.
+# SEARCH_LIMIT = 0
+
+# qBittorrent search plugin URLs, installed at the first search after a start or a change.
+# SEARCH_PLUGINS = []
+
+# The AI provider: claude or openai-compat. Empty turns AI off.
+# AI_PROVIDER = ""
+
+# The model for conversations and multi-step requests.
+# AI_MODEL = "claude-opus-5-5"
+
+# The model for one-shot jobs: file names, explanations.
+# AI_FAST_MODEL = "claude-haiku-5-5"
+
+# The AI provider's API key. A user's own key is used for their requests and isn't counted in the budgets.
+# AI_API_KEY = "<AI_API_KEY>"
+
+# Turns the AI assistant on.
+# AI_ENABLED = false
+
+# Plain text in the bot's PM goes to the AI.
+# AI_CHAT = false
+
+# The AI starts a task without asking, on the first step of a request only.
+# AI_AUTO_RUN = false
+
+# The AI tidies uploaded file names.
+# AI_CLEAN_NAMES = false
+
+# AI tokens each user may spend a day.
+# AI_USER_DAILY_TOKENS = 100000
+
+# AI tokens the whole bot may spend a day.
+# AI_BOT_DAILY_TOKENS = 1000000
+
+# Serves the MCP endpoint /mcp for API tokens.
+# ENABLE_MCP = false
+
+# MiB that HyperDL's chunk buffers may hold at once; one request over it still runs alone. 0 is 15 % of the
+# container's memory limit, between 48 and 512 MiB. Read at start.
+# MEM_BUDGET = 0
+
+# /memory also counts tasks, pooled clients, open sessions, loaded plugins and cached files.
+# MEM_DEEP_STATS = false
+
+# Where rmlx finds the tools it runs, for Windows and macOS (in Docker they are in the image). Each is a binary or a
+# folder holding a tool.toml. A tool not listed here is looked for in a tools folder beside rmlx, then on PATH, then
+# where winget and 7-Zip install on Windows; name one only to choose it over those.
+# [tools]
+# ffmpeg = "C:/tools/ffmpeg/bin/ffmpeg.exe"
+# ffprobe = "C:/tools/ffmpeg/bin/ffprobe.exe"
+# aria2c = "C:/tools/aria2/aria2c.exe"
+# yt-dlp = "C:/tools/yt-dlp.exe"
+# rclone = "C:/tools/rclone.exe"
+# 7z = "C:/Program Files/7-Zip/7z.exe"
+# hatchzip = "C:/tools/hatchzip.exe"

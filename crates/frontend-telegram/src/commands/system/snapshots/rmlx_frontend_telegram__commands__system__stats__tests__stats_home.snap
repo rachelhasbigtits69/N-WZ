@@ -1,0 +1,23 @@
+---
+source: crates/frontend-telegram/src/commands/system/stats.rs
+expression: home
+---
+⧉ Bot stats ⟩ running for 1h 30m
+Tasks      0
+Speed      ↓ 0 B/s  ·  ↑ 0 B/s
+Disk free  120 GB of 256 GB
+CPU        ━━────────────── 12.5%
+RAM        ━━━━━━────────── 37.5%
+Disk       ━━━━━━━━──────── 53.1%
+~ Heading 0+32 "⧉ Bot stats ⟩ running for 1h 30m"
+~ Blockquote { expandable: true } 33+173 "Tasks\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} 0\nSpeed\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} ↓ 0 B/s  ·  ↑ 0 B/s\nDisk\u{a0}free\u{a0} 120 GB of 256 GB\nCPU\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} ━━────────────── 12.5%\nRAM\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} ━━━━━━────────── 37.5%\nDisk\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} ━━━━━━━━──────── 53.1%"
+~ Code 33+10 "Tasks\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 46+10 "Speed\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 77+10 "Disk\u{a0}free\u{a0}"
+~ Code 105+10 "CPU\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 139+10 "RAM\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 173+10 "Disk\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+[Memory and disk => stats:stbot] [System => stats:stsys]
+[Limits => stats:tlimits] [Processes => stats:systasks]
+[Programs => stats:stpkgs] [Version => stats:strepo]
+[✕ Close => stats:close]:Danger

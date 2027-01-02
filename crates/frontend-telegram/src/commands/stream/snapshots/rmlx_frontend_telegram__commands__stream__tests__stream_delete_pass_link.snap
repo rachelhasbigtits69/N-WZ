@@ -1,0 +1,10 @@
+---
+source: crates/frontend-telegram/src/commands/stream/tests.rs
+expression: "run(&h, \"-d\").await"
+---
+⧉ Delete a link
+Send the watch, download or playlist link you want to stop working.
+/stream https://example.com/playlist/abc123 -d
+~ Heading 0+15 "⧉ Delete a link"
+~ Pre("") 84+46 "/stream https://example.com/playlist/abc123 -d"
+[← All commands => run:cmd:help]:Primary

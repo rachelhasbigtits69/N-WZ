@@ -1,0 +1,15 @@
+---
+source: crates/frontend-telegram/src/commands/tasks/destination/picker/remote/tests.rs
+expression: "roots_page(&tr, &state, now)"
+---
+⧉ Choose a drive ⟩ to upload
+Closes in 4m
+Account  My account
+~ Heading 0+28 "⧉ Choose a drive ⟩ to upload"
+~ Blockquote { expandable: true } 42+19 "Account\u{a0} My account"
+~ Code 42+8 "Account\u{a0}"
+[f0 => gdq:dr:0] [f1 => gdq:dr:1]
+[f2 => gdq:dr:2] [f3 => gdq:dr:3]
+[f4 => gdq:dr:4] [f5 => gdq:dr:5]
+[f6 => gdq:dr:6] [f7 => gdq:dr:7]
+[Cancel => gdq:cancel]:Danger

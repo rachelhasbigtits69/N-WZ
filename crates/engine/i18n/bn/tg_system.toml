@@ -1,0 +1,8 @@
+# Strings for /ping, /log, /stats, /memory, /restart, /shell and /exportsession, in Bengali; a missing key falls back
+# to en.
+
+[restart]
+update_checking = "আপডেট খোঁজা হচ্ছে..."
+update_confirm = "RMLX {from} থেকে {to}-এ আপডেট করবেন? এরপর বটটি রিস্টার্ট হবে।"
+update_latest = "RMLX {version} হলো সর্বশেষ রিলিজ।"
+update_installing = "{version} ইনস্টল করা হচ্ছে..."

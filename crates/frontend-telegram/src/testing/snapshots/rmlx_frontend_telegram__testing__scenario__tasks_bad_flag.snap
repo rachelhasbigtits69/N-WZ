@@ -1,0 +1,5 @@
+---
+source: crates/frontend-telegram/src/testing/scenario.rs
+expression: "said(&h, \"/leech https://a.b/f -sp 2xg\", None).await[0]"
+---
+The value of -sp can't be used. Check it and send the command again.

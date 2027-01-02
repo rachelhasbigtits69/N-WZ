@@ -1,0 +1,16 @@
+---
+source: crates/frontend-telegram/src/commands/tasks/destination/picker/tests.rs
+expression: rendered
+---
+⧉ Choose where to send the files
+No chat named nope
+Chat       films
+Closes in  60s
+~ Heading 0+32 "⧉ Choose where to send the files"
+~ Code 47+4 "nope"
+~ Blockquote { expandable: true } 52+31 "Chat\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} films\nCloses\u{a0}in\u{a0} 60s"
+~ Code 52+10 "Chat\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 63+5 "films"
+~ Code 69+10 "Closes\u{a0}in\u{a0}"
+[⬟ films => dest:pick:0]:Success [⬠ docs => dest:pick:1]
+[Done (60) => dest:done]:Primary [Cancel => dest:cancel]:Danger

@@ -1,0 +1,10 @@
+---
+source: crates/frontend-telegram/src/commands/settings/bot/nzb/servers/tests.rs
+expression: page
+---
+⧉ Usenet servers
+Tap a server to see or change it.
+~ Heading 0+16 "⧉ Usenet servers"
+[main => botset:nzb:ser:0:0:v] [backup => botset:nzb:ser:1:0:v]
+[Add a server => botset:nzb:add]:Primary
+[← Back => botset:nzb:p:0:v]:Primary [✕ Close => botset:close]:Danger

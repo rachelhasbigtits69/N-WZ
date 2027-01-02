@@ -1,0 +1,319 @@
+// Records the imports and worlds share. `error`: `key` is an i18n key filled with `args`, `detail` goes to the log
+// only; `file-handle`: a file the host opened, never a path; `button`: `data` must start with the plugin's name;
+// `reply`, `response`, `action`: messages; `resolution`: a link's source, with `release` handed back on failure;
+// `upload-job`, `extract-job`, `compress-job`: work with paths relative to the task folder; `progress-spec`: how the
+// host reads a tool's progress.
+
+/// What the calls into a plugin and the calls out of it share: errors, files, messages, links and jobs.
+interface types {
+    /// What sort of failure an `error` is. Only `cancelled` changes what the bot does: the task ends as cancelled, not
+    /// as failed.
+    enum error-kind {
+        /// Not allowed: a permission is missing, or a path or address is off limits.
+        refused,
+        /// The file or program doesn't exist.
+        not-found,
+        /// It took too long.
+        timeout,
+        /// Something passed a size limit.
+        too-large,
+        /// The user cancelled the task.
+        cancelled,
+        /// Anything else.
+        failed,
+    }
+
+    /// Why a call failed. What the user sees of it depends on the kind of plugin; the guide has a page about it.
+    ///
+    /// In Rust, `Error::failed` makes the usual one.
+    record error {
+        /// The sort of failure.
+        kind: error-kind,
+        /// The name of one of the bot's texts. A plugin can't add texts. `plugin_failed` is the usual one.
+        key: string,
+        /// Values for the places in that text, by name.
+        args: list<tuple<string, string>>,
+        /// What went wrong, in English. It goes to the bot's log, and for some kinds of plugin to the user as well, so
+        /// keep secrets out of it.
+        detail: string,
+    }
+
+    /// A file the bot opened for the plugin, never a path. It works only during the call into the plugin that got it.
+    type file-handle = u32;
+
+    /// A button under a message.
+    record button {
+        /// The text on it.
+        text: string,
+        /// What `press` gets when a user presses it, as `<plugin>:<action>` or `<plugin>:<action>:<args>`.
+        ///
+        /// The first part is the plugin's name and `<action>` is made of `a-z`, `0-9` and `_`. The whole may take 64
+        /// bytes, counted with the command's name in the place of the plugin's. The bot refuses a reply with any other
+        /// data. Not used when `url` is set.
+        data: string,
+        /// A link to open instead: `http`, `https` or `tg`. The bot leaves out a button with any other link.
+        url: option<string>,
+    }
+
+    /// A message to the user.
+    record reply {
+        /// The text, with the tags `b`, `i`, `u`, `s`, `code`, `pre`, `a`, `blockquote` and `tg-spoiler`. Any other tag
+        /// shows as text. Escape what users and sites wrote; in Rust, `markup::Text` does it.
+        text: string,
+        /// Rows of buttons. Only the user who ran the command can press them, for one hour.
+        buttons: list<list<button>>,
+        /// A file to send with the text: a handle to a file in the plugin's data folder, at most 50 MiB.
+        file: option<file-handle>,
+        /// The address of a picture to show, which Telegram fetches. If Telegram refuses it, the text goes alone. Not
+        /// used when `file` is set.
+        photo: option<string>,
+    }
+
+    /// The file in the message that the user replied to.
+    record attachment {
+        /// The file, open for reading. Reading it needs no permission.
+        file: file-handle,
+        /// Its name, made safe to store.
+        name: string,
+        /// The size of the whole file in bytes, also when the plugin gets only its start.
+        size: u64,
+    }
+
+    /// A command that a user sent.
+    record invocation {
+        /// The command's `name` in `plugin.toml`, also when the user typed one of its aliases.
+        command: string,
+        /// The rest of the message. It may be empty.
+        args: string,
+        /// The user's Telegram number.
+        user: s64,
+        /// The file in the message the user replied to, if the command asks for it with `attachment` in `plugin.toml`.
+        attachment: option<attachment>,
+    }
+
+    /// A press on one of the plugin's buttons.
+    record button-press {
+        /// The button's data.
+        data: string,
+        /// The Telegram number of the user who pressed.
+        user: s64,
+    }
+
+    /// What to do after a press.
+    variant action {
+        /// Changes the message that has the button.
+        edit(reply),
+        /// Sends another message.
+        send(reply),
+        /// Deletes the message that has the button. As the only action, it deletes the user's command as well.
+        delete,
+    }
+
+    /// The answer to a press.
+    record response {
+        /// A short notice for the user who pressed.
+        toast: option<string>,
+        /// Whether the notice is a window that the user closes.
+        alert: bool,
+        /// What to do with the messages, in this order.
+        actions: list<action>,
+    }
+
+    /// What a user asked the bot to download.
+    variant source {
+        /// A link, as the user sent it.
+        url(string),
+        /// A magnet link.
+        magnet(string),
+        /// The contents of a `.torrent` file.
+        torrent(list<u8>),
+        /// The contents of an `.nzb` file.
+        nzb(list<u8>),
+    }
+
+    /// A file that the bot's own downloader can fetch.
+    record direct-file {
+        /// Its address. The bot fetches it, not the plugin, so its host needs no permission.
+        url: string,
+        /// Headers to send with the request, such as a cookie the site asks for.
+        headers: list<tuple<string, string>>,
+        /// Its name, without a path. Without one the bot takes it from the download.
+        name: option<string>,
+        /// Its size in bytes, for the progress of several files.
+        size: option<u64>,
+        /// The folder inside the task to put it in, such as `Season 1/Extras`. A `..` part fails the task.
+        path: option<string>,
+    }
+
+    /// What a link turned into.
+    variant resolved {
+        /// One or more files to download. An empty list fails the task.
+        direct(list<direct-file>),
+        /// A magnet link to download.
+        magnet(string),
+        /// A `.torrent` file to download.
+        torrent(list<u8>),
+        /// An `.nzb` file to download.
+        nzb(list<u8>),
+        /// More links. The bot resolves each one again, up to three folders deep, and downloads a link that no resolver
+        /// takes as it is.
+        folder(list<string>),
+    }
+
+    /// A resolver's answer.
+    record resolution {
+        /// What to download.
+        resolved: resolved,
+        /// Any text that names what the plugin left on the site, such as a torrent it added. If the task then fails or
+        /// is cancelled before its download ends, the bot gives the text to `release`.
+        release: option<string>,
+    }
+
+    /// A file in the task folder.
+    record task-file {
+        /// The file, open for reading. In a file that the plugin returns, the bot doesn't look at it.
+        file: file-handle,
+        /// Its path from the task folder, with `/` between the parts.
+        path: string,
+        /// Its size in bytes. In a file that the plugin returns, the bot measures it itself.
+        size: u64,
+    }
+
+    /// What a link to an upload is, which picks its button.
+    enum link-kind {
+        /// The file or folder on a cloud or file host. The usual one.
+        cloud,
+        /// The same, on MEGA.
+        mega,
+        /// A direct link through an index site.
+        index,
+        /// A page that shows the file.
+        view,
+        /// A message on Telegram.
+        telegram,
+    }
+
+    /// A link to something uploaded.
+    record link {
+        /// What it leads to.
+        name: string,
+        /// The address.
+        url: string,
+        /// What sort of link it is.
+        kind: link-kind,
+        /// The size in bytes.
+        size: option<u64>,
+    }
+
+    /// What to upload.
+    record upload-job {
+        /// All files of the task, open for reading.
+        files: list<task-file>,
+        /// The task's name.
+        name: string,
+        /// Where to: the bot's settings for this host as a JSON object, such as `{"GOFILE_TOKEN":"..."}`, or a plain
+        /// path. None when the bot has no settings for this host.
+        destination: option<string>,
+    }
+
+    /// What an upload made.
+    record uploaded {
+        /// The links. `/uphoster` shows the first one.
+        links: list<link>,
+        /// The path on the host, if it has one.
+        path: option<string>,
+    }
+
+    /// What a search looks for.
+    enum search-kind {
+        /// Torrents. The only kind `/search` asks for today.
+        torrent,
+        /// NZB files.
+        nzb,
+        /// Files on a drive.
+        drive,
+    }
+
+    /// A search by a user.
+    record query {
+        /// What the user typed.
+        text: string,
+        /// What to look for.
+        kind: search-kind,
+        /// The site the user picked, or none for all.
+        site: option<string>,
+        /// The most hits to return. The largest number means no limit, so don't reserve memory for this many or send it
+        /// to the site.
+        limit: u32,
+    }
+
+    /// One search result.
+    record hit {
+        /// Its name.
+        name: string,
+        /// The address of a `.torrent` file or a page, or a magnet link. The results page of `/search` links only
+        /// `http` and `https` addresses today, so prefer those.
+        link: string,
+        /// Its size in bytes.
+        size: option<u64>,
+        /// How many have the whole torrent.
+        seeders: option<u32>,
+    }
+
+    /// An archive format.
+    enum archive-format {
+        /// `.zip`. The only one the bot asks for today.
+        zip,
+        /// `.7z`.
+        seven-z,
+        /// `.tar`.
+        tar,
+        /// `.tar.gz`.
+        tar-gz,
+        /// `.tar.xz`.
+        tar-xz,
+        /// `.tar.zst`.
+        tar-zst,
+    }
+
+    /// An archive to unpack.
+    record extract-job {
+        /// The archive.
+        archive: task-file,
+        /// The folder to unpack into, from the task folder. It may not exist yet.
+        into: string,
+        /// The password the user gave.
+        password: option<string>,
+        /// The most bytes to write. Stop with an error beyond it: a small archive can hold a lot. None means no limit.
+        limit: option<u64>,
+    }
+
+    /// What to pack.
+    record compress-job {
+        /// The files to pack, open for reading: every file in `source`.
+        files: list<task-file>,
+        /// The file or folder to pack, from the task folder.
+        source: string,
+        /// The archive to make, from the task folder.
+        output: string,
+        /// The format to make, one from `formats`.
+        format: archive-format,
+        /// The password to set. Fail if you can't: never make an open archive instead.
+        password: option<string>,
+        /// The most bytes in one part. If set, make `<output>.001`, `<output>.002` and so on.
+        volume-size: option<u64>,
+    }
+
+    /// How the bot reads a program's progress.
+    variant progress-spec {
+        /// Not at all.
+        none,
+        /// From the number before the last `%` in each line it prints.
+        percent,
+        /// From the first group of this regular expression, a percentage.
+        pattern(string),
+        /// From the size of the files it writes, out of this many bytes. Counts the files passed as handles open for
+        /// writing.
+        bytes(u64),
+    }
+}

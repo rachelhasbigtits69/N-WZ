@@ -1,0 +1,5 @@
+---
+source: crates/frontend-telegram/src/access.rs
+expression: "call(&h, super::login, STRANGER, \"hunter2\").await.1"
+---
+Too many wrong passwords. Try again in 15m.

@@ -1,0 +1,20 @@
+---
+source: crates/frontend-telegram/src/commands/admin/broadcast.rs
+expression: rendered
+---
+⧉ Broadcast ⟩ a message to everyone who uses the bot
+Reply to the message you want to send.
+/bc
+Forward       -f shows who wrote the message
+No sound      -q sends it without a notification sound
+Edit          reply to the new text with the broadcast id and -e
+Delete        send the broadcast id and -d
+Good to know  editing and deleting work only until the bot restarts
+~ Heading 0+52 "⧉ Broadcast ⟩ a message to everyone who uses the bot"
+~ Pre("") 92+3 "/bc"
+~ Blockquote { expandable: true } 96+275 "Forward\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} -f shows who wrote the message\nNo\u{a0}sound\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} -q sends it without a notification sound\nEdit\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} reply to the new text with the broadcast id and -e\nDelete\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} send the broadcast id and -d\nGood\u{a0}to\u{a0}know\u{a0} editing and deleting work only until the bot restarts"
+~ Code 96+13 "Forward\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 141+13 "No\u{a0}sound\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 196+13 "Edit\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 261+13 "Delete\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 304+13 "Good\u{a0}to\u{a0}know\u{a0}"

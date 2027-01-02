@@ -1,0 +1,22 @@
+---
+source: crates/frontend-telegram/src/commands/settings/user/tests.rs
+expression: "page(&h, menu, data).await"
+---
+⧉ User Session
+Lets the bot open chats that only you can open, and use your Telegram Premium for big files.
+Now  None
+
+Press Set, then send a passphrase and your session, step by step in a private chat with the bot.
+Make a session string with /exportsession (Pyrogram V2). You protect it with a passphrase that you choose.
+The bot saves only the locked session, never your passphrase, so a copy of its database is useless to others. After you unlock it, it stays open in memory for a time that the owner sets, or until the bot restarts.
+An owner who changes the running bot could read your session during that time. If you do not trust the owner, do not use this.
+Setting Name ⟩ USER_SESSION
+~ Heading 0+14 "⧉ User Session"
+~ Blockquote { expandable: true } 108+9 "Now\u{a0} None"
+~ Code 108+4 "Now\u{a0}"
+~ Italic 113+4 "None"
+~ Blockquote { expandable: true } 216+475 "Make a session string with /exportsession (Pyrogram V2). You protect it with a passphrase that you choose.\nThe bot saves only the locked session, never your passphrase, so a copy of its database is useless to others. After you unlock it, it stays open in memory for a time that the owner sets, or until the bot restarts.\nAn owner who changes the running bot could read your session during that time. If you do not trust the owner, do not use this.\nSetting Name ⟩ USER_SESSION"
+~ Bold 664+12 "Setting Name"
+~ Code 679+12 "USER_SESSION"
+[Set => userset:sesset:USER_SESSION]:Primary
+[← Back => userset:page:clone]:Primary [✕ Close => userset:close]:Danger

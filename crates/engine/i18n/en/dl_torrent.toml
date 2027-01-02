@@ -1,0 +1,11 @@
+# Strings for torrent downloads.
+
+[torrent]
+failed = "{error}"
+dead = "Nobody is sharing this torrent now, so it can't be downloaded. Try another one."
+hand_over = "There isn't enough free space for this torrent."
+changed = "The files of this torrent have changed. Send it again."
+no_room = "Not enough free space: {name} needs {size}, but only {free} is free. Files uploaded before it are kept."
+waiting = "Waiting for free space"
+duplicate = "This torrent is already being downloaded, or the link is not a torrent."
+none_selected = "No file was chosen, so nothing was downloaded."

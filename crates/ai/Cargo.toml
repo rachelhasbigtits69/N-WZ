@@ -1,0 +1,28 @@
+[package]
+name = "rmlx-ai"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish = false
+
+[dependencies]
+rmlx-engine.workspace = true
+rmlx-net.workspace = true
+rmlx-types.workspace = true
+async-trait = "0.1.92"
+futures-util = { version = "0.3.34", default-features = false, features = ["std"] }
+serde_json = { version = "1.0.154", features = ["preserve_order"] }
+thiserror = "2.0.21"
+tokio = { version = "1.54.1", default-features = false, features = ["macros", "sync", "time"] }
+tokio-util = { version = "0.7.20", default-features = false }
+tracing = { version = "0.1.44", default-features = false, features = ["std"] }
+
+[lints]
+workspace = true
+
+[dev-dependencies]
+rmlx-store.workspace = true
+tempfile = "3.27.0"
+toml = { version = "1.2.3", default-features = false, features = ["std", "serde", "parse"] }
+tokio = { version = "1.54.1", default-features = false, features = ["rt", "macros", "net", "io-util", "test-util"] }
+tracing-subscriber = { version = "0.3.23", default-features = false, features = ["fmt"] }

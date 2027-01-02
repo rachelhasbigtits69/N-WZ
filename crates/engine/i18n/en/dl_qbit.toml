@@ -1,0 +1,10 @@
+# Strings for qBittorrent downloads.
+
+[dl_qbit]
+failed = "{error}"
+dead = "Nobody is sharing this torrent now, so it can't be downloaded. Try another one."
+no_space = "There isn't enough free space on the server for this torrent."
+add_failed = "qBittorrent could not add this: {error}. It may already be added, or it is not a torrent."
+bad_link = "This link doesn't work. Check it and send it again."
+refused = "This link can't be downloaded: {reason}."
+none_selected = "No file was chosen, so nothing was downloaded."

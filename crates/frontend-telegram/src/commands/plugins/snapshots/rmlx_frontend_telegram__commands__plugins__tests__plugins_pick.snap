@@ -1,0 +1,17 @@
+---
+source: crates/frontend-telegram/src/commands/plugins/tests.rs
+expression: "last_edit(&upload(&h, SUDO, at, b\"two\").await)"
+---
+⧉ Which one?
+There are several plugins in it. Tap one to install it.
+Source  plugin.zip
+a       Not installed
+b       Not installed
+~ Heading 0+12 "⧉ Which one?"
+~ Blockquote { expandable: true } 69+62 "Source\u{a0} plugin.zip\na\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Not installed\nb\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Not installed"
+~ Code 69+7 "Source\u{a0}"
+~ Code 77+10 "plugin.zip"
+~ Code 88+7 "a\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 110+7 "b\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+[a => plugins:pick:0] [b => plugins:pick:1]
+[← Back => plugins:install]:Primary [✕ Close => plugins:close]:Danger

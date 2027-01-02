@@ -1,0 +1,47 @@
+---
+source: crates/frontend-telegram/src/commands/settings/user/tests.rs
+expression: "page(&h, menu, data).await"
+---
+⧉ Caption
+The text under every file the bot sends to Telegram. It replaces the usual one.
+Now  <b>{filename}</b>
+
+Press Change, then send the text.
+<b>{filename}</b> ({size})
+The bot fills in these words:
+{filename} file name
+{size} size
+{duration} length
+{quality} quality, such as 1080p
+{languages} sound languages
+{subtitles} subtitle languages
+{md5_hash} MD5 checksum
+{mime_type} file type
+{prefilename} name of the Telegram file you leeched
+{precaption} caption of that Telegram file
+HTML tags such as <b> work. To replace words in the result add |old:new. For a real sign write \| \{ \}
+Setting Name ⟩ LEECH_CAPTION
+~ Heading 0+9 "⧉ Caption"
+~ Blockquote { expandable: true } 90+22 "Now\u{a0} <b>{filename}</b>"
+~ Code 90+4 "Now\u{a0}"
+~ Code 95+17 "<b>{filename}</b>"
+~ Pre("") 148+26 "<b>{filename}</b> ({size})"
+~ Blockquote { expandable: true } 175+446 "The bot fills in these words:\n{filename} file name\n{size} size\n{duration} length\n{quality} quality, such as 1080p\n{languages} sound languages\n{subtitles} subtitle languages\n{md5_hash} MD5 checksum\n{mime_type} file type\n{prefilename} name of the Telegram file you leeched\n{precaption} caption of that Telegram file\nHTML tags such as <b> work. To replace words in the result add |old:new. For a real sign write \\| \\{ \\}\nSetting Name ⟩ LEECH_CAPTION"
+~ Code 205+10 "{filename}"
+~ Code 226+6 "{size}"
+~ Code 238+10 "{duration}"
+~ Code 256+9 "{quality}"
+~ Code 289+11 "{languages}"
+~ Code 317+11 "{subtitles}"
+~ Code 348+10 "{md5_hash}"
+~ Code 372+11 "{mime_type}"
+~ Code 394+13 "{prefilename}"
+~ Code 446+12 "{precaption}"
+~ Code 552+8 "|old:new"
+~ Code 584+2 "\\|"
+~ Code 587+2 "\\{"
+~ Code 590+2 "\\}"
+~ Bold 593+12 "Setting Name"
+~ Code 608+13 "LEECH_CAPTION"
+[Change => userset:set:LEECH_CAPTION]:Primary [Reset => userset:reset:LEECH_CAPTION]:Danger
+[← Back => userset:page:leech]:Primary [✕ Close => userset:close]:Danger

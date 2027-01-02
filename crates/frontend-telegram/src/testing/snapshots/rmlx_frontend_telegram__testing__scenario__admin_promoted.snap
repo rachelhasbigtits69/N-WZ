@@ -1,0 +1,7 @@
+---
+source: crates/frontend-telegram/src/testing/scenario.rs
+expression: "said(&h, \"/addsudo 555\", None).await[0]"
+---
+⧉ Sudo user added ⟩ 555
+~ Heading 0+23 "⧉ Sudo user added ⟩ 555"
+~ Code 20+3 "555"

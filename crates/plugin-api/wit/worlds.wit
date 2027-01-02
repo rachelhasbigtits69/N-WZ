@@ -1,0 +1,148 @@
+// The plugin kinds, one world each. `command`: its commands and button presses; `resolver`: turns a link into what a
+// downloader fetches; `uploader`; `search`: torrents, NZBs or Drive files; `extractor`, `compressor`: archives in the
+// task folder; `downloader`. `accepts` and `handles` return the priority claimed, none to decline; a resolver isn't
+// asked about hosts outside its manifest's `domains`.
+
+package rmlx:plugin@0.3.1;
+
+/// Adds commands to the bot, with replies and buttons.
+world command {
+    import http;
+    import ai;
+    import run;
+    import fs;
+    import kv;
+    import config;
+    import log;
+    use types.{error, invocation, reply, button-press, response};
+
+    /// Answers a command from `plugin.toml` or one of its aliases.
+    ///
+    /// It has 120 seconds. An error shows the user only that the plugin couldn't answer, so say what they can act on,
+    /// such as a missing argument, in a reply.
+    export invoke: func(invocation: invocation) -> result<reply, error>;
+    /// Answers a press on one of the plugin's buttons.
+    ///
+    /// It runs in a new instance: the button's data and saved values are all it knows of the message. It has 120
+    /// seconds. Without buttons of its own a plugin never gets here.
+    export press: func(press: button-press) -> result<response, error>;
+}
+
+/// Turns a link to a site into something the bot can download.
+world resolver {
+    import http;
+    import run;
+    import fs;
+    import kv;
+    import config;
+    import log;
+    import task;
+    use types.{error, source, resolution};
+
+    /// Whether the plugin takes this source: a priority, or none to decline. The highest priority wins.
+    ///
+    /// The bot doesn't ask about a link whose host isn't in `domains` of `plugin.toml`. Look only at the source: there
+    /// are 5 seconds, and no answer in time counts as declining.
+    export accepts: func(source: source) -> option<u8>;
+    /// Turns the source into what to download.
+    ///
+    /// It has as long as the task lives. If `detail` of an error starts with `ERROR:`, the task fails and shows it.
+    /// After any other error the bot keeps the link and downloads the page itself.
+    export resolve: func(source: source) -> result<resolution, error>;
+    /// Gets the `release` text of an earlier answer back, to clean up on the site. The bot calls it when the task fails
+    /// or is cancelled before its download ends, not after a success.
+    ///
+    /// It has 30 seconds. Without anything to clean up, leave it empty.
+    export release: func(handle: string);
+}
+
+/// Sends a task's files to a host.
+world uploader {
+    import http;
+    import run;
+    import fs;
+    import kv;
+    import config;
+    import log;
+    import task;
+    use types.{error, upload-job, uploaded};
+
+    /// Uploads all files of a task and returns the links.
+    ///
+    /// It has as long as the task lives. `/uphoster` shows the user `detail` of an error.
+    export upload: func(job: upload-job) -> result<uploaded, error>;
+}
+
+/// Adds a source to `/search`.
+world search {
+    import http;
+    import run;
+    import fs;
+    import kv;
+    import config;
+    import log;
+    use types.{error, search-kind, query, hit};
+
+    /// What the plugin can search for. Asked once, when the bot starts.
+    export kinds: func() -> list<search-kind>;
+    /// Answers a search, best results first. It has 120 seconds. The bot cuts what is over the limit.
+    export search: func(query: query) -> result<list<hit>, error>;
+}
+
+/// Unpacks archives.
+world extractor {
+    import http;
+    import run;
+    import fs;
+    import kv;
+    import config;
+    import log;
+    import task;
+    use types.{error, task-file, extract-job};
+
+    /// Whether the plugin takes this archive: a priority, or none to decline. The highest goes first.
+    ///
+    /// Only `path` and `size` are real here; the handle isn't open. There are 5 seconds.
+    export handles: func(file: task-file) -> option<u8>;
+    /// Unpacks the archive and returns the files it made.
+    ///
+    /// It has as long as the task lives. After an error the bot tries the next extractor.
+    export extract: func(job: extract-job) -> result<list<task-file>, error>;
+}
+
+/// Packs files into an archive.
+world compressor {
+    import http;
+    import run;
+    import fs;
+    import kv;
+    import config;
+    import log;
+    import task;
+    use types.{error, archive-format, compress-job, task-file};
+
+    /// The formats the plugin can make. Asked once, when the bot starts.
+    export formats: func() -> list<archive-format>;
+    /// Packs the job's source and returns the files it made, all parts of a split archive.
+    ///
+    /// It has as long as the task lives. After an error the bot tries the next compressor.
+    export compress: func(job: compress-job) -> result<list<task-file>, error>;
+}
+
+/// Downloads a source into the task folder itself.
+world downloader {
+    import http;
+    import run;
+    import fs;
+    import kv;
+    import config;
+    import log;
+    import task;
+    use types.{error, source, task-file};
+
+    /// Whether the plugin takes this source: a priority, or none to decline. Look only at the source: there are 5
+    /// seconds.
+    export accepts: func(source: source) -> option<u8>;
+    /// Downloads the source into the task folder and returns the files it made. It has as long as the task lives.
+    export download: func(source: source) -> result<list<task-file>, error>;
+}

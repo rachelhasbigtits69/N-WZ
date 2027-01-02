@@ -1,0 +1,20 @@
+---
+source: crates/frontend-telegram/src/commands/settings/user/seedr/tests.rs
+expression: page
+---
+⧉ Mirror ⟩ Seedr
+Email          a@b.cd
+Password       ***
+Delete Folder  ⬠ Off
+~ Heading 0+16 "⧉ Mirror ⟩ Seedr"
+~ Blockquote { expandable: true } 17+61 "Email\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} a@b.cd\nPassword\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} ***\nDelete\u{a0}Folder\u{a0} ⬠ Off"
+~ Code 17+14 "Email\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 32+6 "a@b.cd"
+~ Code 39+14 "Password\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 54+3 "***"
+~ Code 58+14 "Delete\u{a0}Folder\u{a0}"
+~ Italic 75+3 "Off"
+[Email => userset:menu:SEEDR_EMAIL] [Password => userset:menu:SEEDR_PASSWORD]
+[⬠ Delete Folder => userset:tog:SEEDR_DELETE_FOLDER]
+[Empty Seedr => userset:seedr:clear]:Danger [Sign out => userset:seedr:remove]:Danger
+[← Back => userset:page:mirror]:Primary [✕ Close => userset:close]:Danger

@@ -1,0 +1,1 @@
+import{F as e,N as t,ot as n,u as r}from"./B3UJv6nq.js";var i=e(`<div role="progressbar" class="h-1.5 overflow-hidden rounded-full bg-track"><div class="slide h-full w-1/4 rounded-full bg-accent svelte-1xa9ikg"></div></div>`);function a(e,a){var o=i();n(()=>r(o,`aria-label`,a.label)),t(e,o)}export{a as t};

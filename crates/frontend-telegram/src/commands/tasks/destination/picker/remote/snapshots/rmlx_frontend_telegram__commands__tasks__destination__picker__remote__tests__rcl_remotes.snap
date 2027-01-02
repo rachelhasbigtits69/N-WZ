@@ -1,0 +1,12 @@
+---
+source: crates/frontend-telegram/src/commands/tasks/destination/picker/remote/tests.rs
+expression: "roots_page(&tr, &state, now)"
+---
+⧉ Choose an rclone remote ⟩ to upload
+Closes in 4m
+Config  My config
+~ Heading 0+37 "⧉ Choose an rclone remote ⟩ to upload"
+~ Blockquote { expandable: true } 51+17 "Config\u{a0} My config"
+~ Code 51+7 "Config\u{a0}"
+[gd => rcq:re:0] [media => rcq:re:1]
+[Cancel => rcq:cancel]:Danger

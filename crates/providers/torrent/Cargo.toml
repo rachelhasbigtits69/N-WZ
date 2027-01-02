@@ -1,0 +1,24 @@
+[package]
+name = "rmlx-provider-torrent"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish = false
+
+[dependencies]
+anyhow = "1.0.105"
+async-trait = "0.1.92"
+bytes = "1.12.2"
+librqbit.workspace = true
+rmlx-tools.workspace = true
+rmlx-types.workspace = true
+tokio = { version = "1.54.1", features = ["fs", "sync", "time"] }
+tracing = { version = "0.1.44", default-features = false, features = ["std"] }
+url = "2.5.9"
+
+[lints]
+workspace = true
+
+[dev-dependencies]
+rmlx-testkit.workspace = true
+tokio = { version = "1.54.1", features = ["macros", "rt-multi-thread"] }

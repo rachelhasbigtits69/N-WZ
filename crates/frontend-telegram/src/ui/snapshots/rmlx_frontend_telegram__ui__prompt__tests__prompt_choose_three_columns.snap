@@ -1,0 +1,10 @@
+---
+source: crates/frontend-telegram/src/ui/prompt.rs
+expression: "render(&tr, PromptId(4), &wide)"
+---
+⧉ <1080p> ⟩  left
+A higher number means better quality.
+~ Heading 0+17 "⧉ <1080p> ⟩  left"
+[128 => prompt:ch:4:0] [192 => prompt:ch:4:1] [256 => prompt:ch:4:2]
+[320 => prompt:ch:4:3]
+[← Back => prompt:ch:4:4]:Primary [Cancel => prompt:ch:4:5]:Danger

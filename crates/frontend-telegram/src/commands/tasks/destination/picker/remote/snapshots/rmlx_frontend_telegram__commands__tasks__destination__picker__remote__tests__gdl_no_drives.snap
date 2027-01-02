@@ -1,0 +1,6 @@
+---
+source: crates/frontend-telegram/src/commands/tasks/destination/picker/remote/tests.rs
+expression: "no_drives(&tr, &state)"
+---
+The service accounts have no drive they can open.
+[Cancel => gdq:cancel]:Danger

@@ -1,0 +1,11 @@
+---
+source: crates/frontend-telegram/src/commands/admin/users/tests.rs
+expression: "run(&h, super::authorize, here(\"/authorize nope\")).await.unwrap()"
+---
+⧉ Give access
+Reply to a person's message, or send the id of a person or chat. Add -web to let a person sign in on the website too.
+For one topic of a group, send chat_id|topic_id.
+/authorize 123456789
+/authorize 123456789 -web
+~ Heading 0+13 "⧉ Give access"
+~ Pre("") 181+46 "/authorize 123456789\n/authorize 123456789 -web"

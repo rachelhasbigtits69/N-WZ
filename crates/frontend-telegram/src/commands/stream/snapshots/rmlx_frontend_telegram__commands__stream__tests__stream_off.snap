@@ -1,0 +1,7 @@
+---
+source: crates/frontend-telegram/src/commands/stream/tests.rs
+expression: "ready(\"DISABLE_STREAM = true\", \"\").await"
+---
+⧉ Streaming is turned off
+The bot's owner can turn it on in /bsetting.
+~ Heading 0+25 "⧉ Streaming is turned off"

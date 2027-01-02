@@ -1,0 +1,20 @@
+# Strings for /rss, in Bengali; a missing key falls back to en.
+
+[tg_rss]
+chat_here = "এই চ্যাট"
+sub = "সাবস্ক্রাইব"
+list = "সাবস্ক্রিপশন"
+get = "আইটেম আনুন"
+edit = "এডিট"
+pause = "থামান"
+resume = "চালু করুন"
+unsub = "আনসাবস্ক্রাইব"
+listall = "সব সাবস্ক্রিপশন"
+allpause = "সব থামান"
+allresume = "সব চালু করুন"
+allunsub = "সব আনসাবস্ক্রাইব"
+deluser = "ইউজার মুছুন"
+setchat = "এই চ্যাট ব্যবহার করুন"
+shutdown = "RSS বন্ধ করুন"
+start = "RSS শুরু করুন"
+get_depth = "পার্স ডেপথ ছাড়িয়ে গেছে। ছোট মান দিয়ে আবার চেষ্টা করুন।"

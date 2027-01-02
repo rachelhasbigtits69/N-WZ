@@ -1,0 +1,9 @@
+---
+source: crates/frontend-telegram/src/scenario.rs
+expression: "plugin_reply(\"imdb\", &reply).unwrap()"
+---
+Dune 2021 <tag> IMDb <x>
+~ Bold 0+4 "Dune"
+~ Italic 5+4 "2021"
+~ Link("https://imdb.com/t") 16+4 "IMDb"
+[Again => imdb:again:2]

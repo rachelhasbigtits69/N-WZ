@@ -1,0 +1,128 @@
+# The processing steps of `just system`: one `rmlx test-task` run per step over the files `fixture` serves, each in
+# its own folder, in the image and with the binary of `compose.yml`; `check` compares each output's listing and hashes
+# with `steps/expected/`. `fixture.test` has a dot because a link needs a dotted host.
+name: rmlx-steps
+
+x-binary: &binary
+  type: bind
+  source: ${RMLX_BIN:-../../target/x86_64-unknown-linux-musl/release/rmlx}
+  target: /usr/local/bin/rmlx
+  read_only: true
+  bind: { create_host_path: false }
+
+x-step: &step
+  image: ${RMLX_IMAGE:-mysterysd/rmlx:latest}
+  depends_on:
+    fixture:
+      condition: service_healthy
+  environment:
+    OWNER_ID: "1"
+    RMLX_REQUIRE_TOOLS: "1"
+
+services:
+  fixture:
+    image: busybox:1.37@sha256:a7dbc319b1438115a207e11930dc4bb3e643dcb3ec0bdd694bb36cd8fad289ec
+    command: ["httpd", "-f", "-p", "8000", "-h", "/srv"]
+    volumes:
+      - ./steps:/srv:ro
+    networks:
+      default:
+        aliases: [fixture.test]
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:8000/docs.zip"]
+      interval: 1s
+      retries: 30
+
+  extract:
+    <<: *step
+    command: ["test-task", "http://fixture.test:8000/docs.zip", "--args", "-e"]
+    volumes:
+      - out-extract:/rmlx
+      - *binary
+
+  compress:
+    <<: *step
+    command: ["test-task", "http://fixture.test:8000/plain.txt", "--args", "-z"]
+    volumes:
+      - out-compress:/rmlx
+      - *binary
+
+  extract-compress:
+    <<: *step
+    command: ["test-task", "http://fixture.test:8000/docs.zip", "--args", "-e -z"]
+    volumes:
+      - out-extract-compress:/rmlx
+      - *binary
+
+  screenshots:
+    <<: *step
+    command: ["test-task", "http://fixture.test:8000/clip.mp4", "--args", "-ss 2"]
+    volumes:
+      - out-screenshots:/rmlx
+      - *binary
+
+  sample:
+    <<: *step
+    command: ["test-task", "http://fixture.test:8000/clip.mp4", "--args", "-sv 8:2"]
+    volumes:
+      - out-sample:/rmlx
+      - *binary
+
+  convert:
+    <<: *step
+    command: ["test-task", "http://fixture.test:8000/clip.mp4", "--args", "-cv mkv"]
+    volumes:
+      - out-convert:/rmlx
+      - *binary
+
+  check:
+    image: busybox:1.37@sha256:a7dbc319b1438115a207e11930dc4bb3e643dcb3ec0bdd694bb36cd8fad289ec
+    depends_on:
+      extract:
+        condition: service_completed_successfully
+      compress:
+        condition: service_completed_successfully
+      extract-compress:
+        condition: service_completed_successfully
+      screenshots:
+        condition: service_completed_successfully
+      sample:
+        condition: service_completed_successfully
+      convert:
+        condition: service_completed_successfully
+    volumes:
+      - ./steps/expected:/expected:ro
+      - out-extract:/out/extract:ro
+      - out-compress:/out/compress:ro
+      - out-extract-compress:/out/extract-compress:ro
+      - out-screenshots:/out/screenshots:ro
+      - out-sample:/out/sample:ro
+      - out-convert:/out/convert:ro
+    command:
+      - sh
+      - -ec
+      - |
+        fail=0
+        for step in extract compress extract-compress screenshots sample convert; do
+          cd "/out/$$step/output" || { echo "no output from $$step"; fail=1; continue; }
+          find . -type f | sed 's|^\./||' | LC_ALL=C sort > /tmp/listed
+          : > /tmp/hashed
+          while IFS= read -r f; do
+            sha256sum "$$f" >> /tmp/hashed
+          done < /tmp/listed
+          awk 'NR==FNR { want[$$2] = $$1; next } { f = $$2; sub(/^\*/, "", f); print (want[f] == "-" ? "-" : $$1) "  " f }' \
+            "/expected/$$step.txt" /tmp/hashed > /tmp/actual
+          if ! diff "/expected/$$step.txt" /tmp/actual; then
+            echo "$$step: output differs from expected/$$step.txt"
+            fail=1
+          fi
+        done
+        exit $$fail
+
+volumes:
+  out-extract:
+  out-compress:
+  out-extract-compress:
+  out-screenshots:
+  out-sample:
+  out-convert:

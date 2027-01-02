@@ -1,0 +1,5 @@
+name = "uploader"
+version = "0.1.0"
+kind = "uploader"
+api = "0.3"
+permissions = ["fs:task"]

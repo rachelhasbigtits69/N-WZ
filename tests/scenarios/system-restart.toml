@@ -1,0 +1,7 @@
+name = "system-restart"
+
+[[step]]
+send = "/restart"
+
+[[step]]
+expect = "restart_confirm"

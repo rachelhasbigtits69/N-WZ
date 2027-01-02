@@ -1,0 +1,19 @@
+# Strings for the core.
+
+[prompt]
+timeout = "No answer in time, so the task stopped."
+
+[core]
+restarting = "The bot is restarting. Unfinished tasks are saved and listed when it is back."
+no_task = "This task doesn't exist or is already done."
+closing = "The bot is shutting down, so it can't take new tasks."
+unavailable = "Something the bot needs isn't working right now. Try again later."
+unknown_setting = "There's no such setting."
+locked_setting = "This setting can only be changed in the bot's config.toml or its environment."
+invalid_value = "This setting doesn't accept that value. Check it and try again."
+session_vault = "Your user session is added in /usetting, Clone, User Session. Open it in a private chat."
+unknown_file = "The bot doesn't store a file of that name."
+bad_file = "{file} was refused: {why}."
+no_plugins = "Plugins aren't built into this bot."
+plugin = "{error}"
+plugin_choose = "This source holds several plugins. Choose one to install."

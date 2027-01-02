@@ -1,0 +1,16 @@
+---
+source: crates/frontend-telegram/src/ui/status/tests.rs
+expression: "super::sure(&tr(), &row.task, row.by.clone(), false)"
+---
+⧉ Cancel this task?
+❯ Name  file-1.mkv
+❯ Done  300 of 1000 MB
+❯ User  User
+~ Heading 0+19 "⧉ Cancel this task?"
+~ Code 20+7 "❯\u{a0}Name\u{a0}"
+~ Bold 28+10 "file-1.mkv"
+~ Code 39+7 "❯\u{a0}Done\u{a0}"
+~ Code 62+7 "❯\u{a0}User\u{a0}"
+~ Mention(9001) 70+4 "User"
+~ Bold 70+4 "User"
+[Yes, Cancel => status:xy:1]:Danger [Keep It => status:xn:1]:Success

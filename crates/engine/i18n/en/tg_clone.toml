@@ -1,0 +1,20 @@
+# Strings for /clone.
+
+[tg_clone]
+bad_link = "That isn't a link to a Telegram message."
+range_limit = "Messages in this link: {count}. You can copy up to {limit} at once."
+no_dest = "The bot doesn't know where to copy to. Add -ud with a chat, or set one in /usetting, Clone."
+bad_pattern = "{error}"
+error = "The copy failed: {error}"
+no_access = "The bot can't read that chat. Check that you and the bot are in it."
+no_match = "No message fits your filters, so nothing was copied."
+copied = "Copied"
+sent_to = "Chats"
+done_copied = "{done} of {total}"
+done_filtered = "Filtered"
+done_failed = "Failed"
+done_skipped = "Skipped"
+done_nothing = "Nothing copied"
+done_restricted_note = "Messages that can't be copied: {count}. Get them with:"
+done_more_ranges = "and {count} more"
+done_view = "View Copy"

@@ -1,0 +1,15 @@
+---
+source: crates/frontend-telegram/src/commands/admin/audit.rs
+expression: rendered
+---
+⧉ Audit log ⟩ newest last, times in UTC
+audit ⟩ refused
+14/11/23 10:13:20 PM  ·  7  ·  Telegram
+
+shell echo hi ⟩ exit 0
+14/11/23 10:13:20 PM  ·  101  ·  Telegram
+~ Heading 0+39 "⧉ Audit log ⟩ newest last, times in UTC"
+~ Blockquote { expandable: false } 40+121 "audit ⟩ refused\n14/11/23 10:13:20 PM  ·  7  ·  Telegram\n\nshell echo hi ⟩ exit 0\n14/11/23 10:13:20 PM  ·  101  ·  Telegram"
+~ Bold 40+5 "audit"
+~ Bold 97+5 "shell"
+~ Code 103+7 "echo hi"

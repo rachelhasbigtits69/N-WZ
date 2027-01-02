@@ -1,0 +1,4 @@
+# Strings for the ffmpeg steps.
+
+[media]
+files_failed = "The converted files could not be saved."

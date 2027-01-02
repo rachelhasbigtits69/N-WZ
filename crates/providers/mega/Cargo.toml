@@ -1,0 +1,22 @@
+[package]
+name = "rmlx-provider-mega"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish = false
+
+[dependencies]
+async-trait = "0.1.92"
+infer.workspace = true
+mega-rs.workspace = true
+rmlx-tools.workspace = true
+rmlx-types.workspace = true
+tokio = { version = "1.54.1", features = ["fs", "macros", "rt", "sync", "time"] }
+tracing = { version = "0.1.44", default-features = false, features = ["std"] }
+
+[lints]
+workspace = true
+
+[dev-dependencies]
+rmlx-testkit.workspace = true
+tokio = { version = "1.54.1", features = ["macros", "rt", "sync", "test-util", "time"] }

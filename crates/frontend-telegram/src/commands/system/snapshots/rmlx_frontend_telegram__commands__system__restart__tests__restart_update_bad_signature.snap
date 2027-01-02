@@ -1,0 +1,5 @@
+---
+source: crates/frontend-telegram/src/commands/system/restart.rs
+expression: rendered
+---
+The new version is not signed by the right key, so it was not installed.

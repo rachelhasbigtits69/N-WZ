@@ -1,0 +1,10 @@
+# Strings for the archive steps.
+
+[archive]
+unsafe = "The archive has a file that points outside its own folder, so it was not extracted."
+limit = "The files in this archive are too big for the limit or the free space, so extracting stopped."
+password = "The archive needs a password, or the one you gave is wrong. Add it with -e password."
+damaged = "The archive is damaged, so it was not extracted."
+used_up = "Extracting stopped partway. The disk had no room for both the archive and its files, so the archive was used up as they came out, and nothing was uploaded. Start the task again."
+failed = "The archive could not be made or opened."
+tool_missing = "7-Zip isn't installed, so this archive can't be processed."

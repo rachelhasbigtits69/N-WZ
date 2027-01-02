@@ -1,0 +1,19 @@
+---
+source: crates/frontend-telegram/src/commands/tasks/destination/picker/remote/tests.rs
+expression: "page(&by(&h, &actor, &tr), &state).await"
+---
+⧉ Choose a folder ⟩ to upload
+Items: 1  ·  closes in 4m
+Path  gd:
+Showing  folders
+Config   My config
+~ Heading 0+29 "⧉ Choose a folder ⟩ to upload"
+~ Blockquote { expandable: true } 56+9 "Path\u{a0} gd:"
+~ Code 56+5 "Path\u{a0}"
+~ Code 62+3 "gd:"
+~ Blockquote { expandable: true } 66+35 "Showing\u{a0} folders\nConfig\u{a0}\u{a0} My config"
+~ Code 66+8 "Showing\u{a0}"
+~ Code 83+8 "Config\u{a0}\u{a0}"
+[› Film A => rcq:pa:fo 0]
+[Use this folder => rcq:cur]:Primary [Set as default => rcq:def]
+[← Back => rcq:back:pa]:Primary [Cancel => rcq:cancel]:Danger

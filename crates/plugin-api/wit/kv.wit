@@ -1,0 +1,17 @@
+// The plugin's own storage, text by key; it survives restarts and goes with the plugin on uninstall. `get`, `set`,
+// `delete`: one key each.
+
+/// Small text values that the bot keeps for the plugin, by key. They outlive a restart and an update, and go with the
+/// plugin on uninstall. No other plugin sees them. They need no permission.
+///
+/// All keys and values of a plugin together may take 1 MiB.
+interface kv {
+    use types.{error};
+
+    /// Reads a value. None when there is none under this key.
+    get: func(key: string) -> result<option<string>, error>;
+    /// Saves a value, over the old one. Fails with `too-large` when the plugin's 1 MiB is full; the old value stays.
+    set: func(key: string, value: string) -> result<_, error>;
+    /// Removes a value. A key that has none is no error.
+    delete: func(key: string) -> result<_, error>;
+}

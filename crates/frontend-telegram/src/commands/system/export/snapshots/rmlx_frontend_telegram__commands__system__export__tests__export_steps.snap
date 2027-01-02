@@ -1,0 +1,163 @@
+---
+source: crates/frontend-telegram/src/commands/system/export/tests.rs
+expression: screens
+---
+⧉ Export a session
+Account  u101
+
+Send your API id.
+You find it on https://my.telegram.org
+You have 5 s to answer.
+~ Heading 0+18 "⧉ Export a session"
+~ Blockquote { expandable: true } 19+13 "Account\u{a0} u101"
+~ Code 19+8 "Account\u{a0}"
+[Cancel => export:stop]:Danger
+
+⧉ Export a session
+Account  u101
+API id   123456
+
+Send your API hash.
+You find it on https://my.telegram.org
+You have 5 s to answer.
+~ Heading 0+18 "⧉ Export a session"
+~ Blockquote { expandable: true } 19+29 "Account\u{a0} u101\nAPI\u{a0}id\u{a0}\u{a0} 123456"
+~ Code 19+8 "Account\u{a0}"
+~ Code 33+8 "API\u{a0}id\u{a0}\u{a0}"
+~ Code 42+6 "123456"
+[Cancel => export:stop]:Danger
+
+⧉ Export a session
+Account   u101
+API id    123456
+API hash  0123****************************
+
+Send the phone number of your Telegram account, with the country code.
++14154566376
+You have 5 s to answer.
+~ Heading 0+18 "⧉ Export a session"
+~ Blockquote { expandable: true } 19+74 "Account\u{a0}\u{a0} u101\nAPI\u{a0}id\u{a0}\u{a0}\u{a0} 123456\nAPI\u{a0}hash\u{a0} 0123****************************"
+~ Code 19+9 "Account\u{a0}\u{a0}"
+~ Code 34+9 "API\u{a0}id\u{a0}\u{a0}\u{a0}"
+~ Code 44+6 "123456"
+~ Code 51+9 "API\u{a0}hash\u{a0}"
+~ Code 61+32 "0123****************************"
+~ Code 166+12 "+14154566376"
+[Cancel => export:stop]:Danger
+
+⧉ Export a session
+Account   u101
+API id    123456
+API hash  0123****************************
+Phone     +14155550100
+
+Is +14155550100 right? Send yes or no.
+~ Heading 0+18 "⧉ Export a session"
+~ Blockquote { expandable: true } 19+97 "Account\u{a0}\u{a0} u101\nAPI\u{a0}id\u{a0}\u{a0}\u{a0} 123456\nAPI\u{a0}hash\u{a0} 0123****************************\nPhone\u{a0}\u{a0}\u{a0}\u{a0} +14155550100"
+~ Code 19+9 "Account\u{a0}\u{a0}"
+~ Code 34+9 "API\u{a0}id\u{a0}\u{a0}\u{a0}"
+~ Code 44+6 "123456"
+~ Code 51+9 "API\u{a0}hash\u{a0}"
+~ Code 61+32 "0123****************************"
+~ Code 94+9 "Phone\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 104+12 "+14155550100"
+[Cancel => export:stop]:Danger
+
+⧉ Export a session
+Account   u101
+API id    123456
+API hash  0123****************************
+
+Send the phone number of your Telegram account, with the country code.
++14154566376
+You have 5 s to answer.
+~ Heading 0+18 "⧉ Export a session"
+~ Blockquote { expandable: true } 19+74 "Account\u{a0}\u{a0} u101\nAPI\u{a0}id\u{a0}\u{a0}\u{a0} 123456\nAPI\u{a0}hash\u{a0} 0123****************************"
+~ Code 19+9 "Account\u{a0}\u{a0}"
+~ Code 34+9 "API\u{a0}id\u{a0}\u{a0}\u{a0}"
+~ Code 44+6 "123456"
+~ Code 51+9 "API\u{a0}hash\u{a0}"
+~ Code 61+32 "0123****************************"
+~ Code 166+12 "+14154566376"
+[Cancel => export:stop]:Danger
+
+⧉ Export a session
+Account   u101
+API id    123456
+API hash  0123****************************
+Phone     +14155550199
+
+Is +14155550199 right? Send yes or no.
+~ Heading 0+18 "⧉ Export a session"
+~ Blockquote { expandable: true } 19+97 "Account\u{a0}\u{a0} u101\nAPI\u{a0}id\u{a0}\u{a0}\u{a0} 123456\nAPI\u{a0}hash\u{a0} 0123****************************\nPhone\u{a0}\u{a0}\u{a0}\u{a0} +14155550199"
+~ Code 19+9 "Account\u{a0}\u{a0}"
+~ Code 34+9 "API\u{a0}id\u{a0}\u{a0}\u{a0}"
+~ Code 44+6 "123456"
+~ Code 51+9 "API\u{a0}hash\u{a0}"
+~ Code 61+32 "0123****************************"
+~ Code 94+9 "Phone\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 104+12 "+14155550199"
+[Cancel => export:stop]:Danger
+
+⧉ Export a session
+Account   u101
+API id    123456
+API hash  0123****************************
+Phone     +14155550199
+
+Telegram sent you a login code. Send it here with a space after each digit, like this:
+1 2 3 4 5
+If nothing happens, send /exportsession to start again.
+You have 5 s to answer.
+~ Heading 0+18 "⧉ Export a session"
+~ Blockquote { expandable: true } 19+97 "Account\u{a0}\u{a0} u101\nAPI\u{a0}id\u{a0}\u{a0}\u{a0} 123456\nAPI\u{a0}hash\u{a0} 0123****************************\nPhone\u{a0}\u{a0}\u{a0}\u{a0} +14155550199"
+~ Code 19+9 "Account\u{a0}\u{a0}"
+~ Code 34+9 "API\u{a0}id\u{a0}\u{a0}\u{a0}"
+~ Code 44+6 "123456"
+~ Code 51+9 "API\u{a0}hash\u{a0}"
+~ Code 61+32 "0123****************************"
+~ Code 94+9 "Phone\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 104+12 "+14155550199"
+~ Code 205+9 "1 2 3 4 5"
+[Cancel => export:stop]:Danger
+
+⧉ Export a session
+Account   u101
+API id    123456
+API hash  0123****************************
+Phone     +14155550199
+
+Your account has two-step verification. Send your password.
+You have 5 s to answer.
+Password hint  pet
+~ Heading 0+18 "⧉ Export a session"
+~ Blockquote { expandable: true } 19+97 "Account\u{a0}\u{a0} u101\nAPI\u{a0}id\u{a0}\u{a0}\u{a0} 123456\nAPI\u{a0}hash\u{a0} 0123****************************\nPhone\u{a0}\u{a0}\u{a0}\u{a0} +14155550199"
+~ Code 19+9 "Account\u{a0}\u{a0}"
+~ Code 34+9 "API\u{a0}id\u{a0}\u{a0}\u{a0}"
+~ Code 44+6 "123456"
+~ Code 51+9 "API\u{a0}hash\u{a0}"
+~ Code 61+32 "0123****************************"
+~ Code 94+9 "Phone\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 104+12 "+14155550199"
+~ Blockquote { expandable: true } 202+18 "Password\u{a0}hint\u{a0} pet"
+~ Code 202+14 "Password\u{a0}hint\u{a0}"
+[Cancel => export:stop]:Danger
+
+⧉ Export a session
+Account   u101
+API id    123456
+API hash  0123****************************
+Phone     +14155550199
+
+⧉ Session ready
+It is in your Saved Messages. Keep it secret: it gives full access to your account.
+~ Heading 0+18 "⧉ Export a session"
+~ Blockquote { expandable: true } 19+97 "Account\u{a0}\u{a0} u101\nAPI\u{a0}id\u{a0}\u{a0}\u{a0} 123456\nAPI\u{a0}hash\u{a0} 0123****************************\nPhone\u{a0}\u{a0}\u{a0}\u{a0} +14155550199"
+~ Code 19+9 "Account\u{a0}\u{a0}"
+~ Code 34+9 "API\u{a0}id\u{a0}\u{a0}\u{a0}"
+~ Code 44+6 "123456"
+~ Code 51+9 "API\u{a0}hash\u{a0}"
+~ Code 61+32 "0123****************************"
+~ Code 94+9 "Phone\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 104+12 "+14155550199"
+~ Heading 118+15 "⧉ Session ready"

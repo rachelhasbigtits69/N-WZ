@@ -1,0 +1,89 @@
+---
+source: crates/frontend-telegram/src/commands/search/tests.rs
+expression: written(true)
+---
+[
+  [
+    {
+      "children": [
+        "Torrents for ubuntu"
+      ],
+      "tag": "h4"
+    },
+    {
+      "children": [
+        {
+          "attrs": {
+            "href": "https://x.test/u"
+          },
+          "children": [
+            "Ubuntu <b>24</b>"
+          ],
+          "tag": "a"
+        }
+      ],
+      "tag": "b"
+    },
+    {
+      "tag": "br"
+    },
+    "Size 1.2 GB",
+    "  ·  Seeders 12",
+    "  ·  Leechers 3",
+    {
+      "tag": "br"
+    },
+    {
+      "attrs": {
+        "href": "https://t.me/share/url?url=magnet%3A%3Fxt%3Durn%3Abtih%3Aabc%26dn%3DUbuntu%2024"
+      },
+      "children": [
+        "Send magnet to Telegram"
+      ],
+      "tag": "a"
+    },
+    {
+      "tag": "br"
+    },
+    {
+      "tag": "br"
+    },
+    {
+      "children": [
+        {
+          "attrs": {
+            "href": "https://y.test/p"
+          },
+          "children": [
+            "Ubuntu <b>24</b>"
+          ],
+          "tag": "a"
+        }
+      ],
+      "tag": "b"
+    },
+    {
+      "tag": "br"
+    },
+    "Size 1.5 MB",
+    "  ·  Seeders 5",
+    {
+      "tag": "br"
+    },
+    {
+      "attrs": {
+        "href": "https://y.test/t.torrent"
+      },
+      "children": [
+        "Direct link"
+      ],
+      "tag": "a"
+    },
+    {
+      "tag": "br"
+    },
+    {
+      "tag": "br"
+    }
+  ]
+]

@@ -1,0 +1,45 @@
+---
+source: crates/frontend-telegram/src/commands/settings/bot/tests.rs
+expression: "prompt(&h, menu, \"botset:pnew\").await"
+---
+⧉ Write a file
+Send the file name on the first line, then an empty line and the contents. You can also send the file itself.
+shortener.txt
+
+contents of the file
+config.toml      ⬠ Not saved
+token.pickle     ⬠ Not saved
+rclone.conf      ⬠ Not saved
+accounts.zip     ⬠ Not saved
+list_drives.txt  ⬠ Not saved
+shortener.txt    ⬠ Not saved
+categories.txt   ⬠ Not saved
+cookies.txt      ⬠ Not saved
+terabox.txt      ⬠ Not saved
+.netrc           ⬠ Not saved
+❯ Time left  60 s
+~ Heading 0+14 "⧉ Write a file"
+~ Pre("") 125+35 "shortener.txt\n\ncontents of the file"
+~ Blockquote { expandable: true } 161+289 "config.toml\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} ⬠ Not saved\ntoken.pickle\u{a0}\u{a0}\u{a0}\u{a0} ⬠ Not saved\nrclone.conf\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} ⬠ Not saved\naccounts.zip\u{a0}\u{a0}\u{a0}\u{a0} ⬠ Not saved\nlist_drives.txt\u{a0} ⬠ Not saved\nshortener.txt\u{a0}\u{a0}\u{a0} ⬠ Not saved\ncategories.txt\u{a0}\u{a0} ⬠ Not saved\ncookies.txt\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} ⬠ Not saved\nterabox.txt\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} ⬠ Not saved\n.netrc\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} ⬠ Not saved"
+~ Code 161+16 "config.toml\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Italic 180+9 "Not saved"
+~ Code 190+16 "token.pickle\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Italic 209+9 "Not saved"
+~ Code 219+16 "rclone.conf\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Italic 238+9 "Not saved"
+~ Code 248+16 "accounts.zip\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Italic 267+9 "Not saved"
+~ Code 277+16 "list_drives.txt\u{a0}"
+~ Italic 296+9 "Not saved"
+~ Code 306+16 "shortener.txt\u{a0}\u{a0}\u{a0}"
+~ Italic 325+9 "Not saved"
+~ Code 335+16 "categories.txt\u{a0}\u{a0}"
+~ Italic 354+9 "Not saved"
+~ Code 364+16 "cookies.txt\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Italic 383+9 "Not saved"
+~ Code 393+16 "terabox.txt\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Italic 412+9 "Not saved"
+~ Code 422+16 ".netrc\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Italic 441+9 "Not saved"
+~ Code 451+12 "❯\u{a0}Time\u{a0}left\u{a0}"
+[← Back => botset:priv]:Primary [✕ Close => botset:close]:Danger

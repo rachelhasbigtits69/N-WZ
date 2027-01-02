@@ -1,0 +1,17 @@
+---
+source: crates/frontend-telegram/src/commands/plugins/tests.rs
+expression: "shows(&h, SUDO, at, \"plugins:mkt:0\").await"
+---
+⧉ Marketplace
+Plugins    8
+Installed  1
+~ Heading 0+13 "⧉ Marketplace"
+~ Blockquote { expandable: true } 14+25 "Plugins\u{a0}\u{a0}\u{a0} 8\nInstalled\u{a0} 1"
+~ Code 14+10 "Plugins\u{a0}\u{a0}\u{a0}"
+~ Code 27+10 "Installed\u{a0}"
+[plugin1 => plugins:show:plugin1] [plugin2 => plugins:show:plugin2]:Success
+[plugin3 => plugins:show:plugin3] [plugin4 => plugins:show:plugin4]
+[plugin5 => plugins:show:plugin5] [plugin6 => plugins:show:plugin6]
+[← => plugins:mkt:1] [1/2 => plugins:mkt:0] [→ => plugins:mkt:1]
+[⟳ Refresh => plugins:refresh]:Primary
+[← Back => plugins:main]:Primary [✕ Close => plugins:close]:Danger

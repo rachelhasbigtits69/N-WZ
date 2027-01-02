@@ -1,0 +1,7 @@
+---
+source: crates/frontend-telegram/src/commands/start.rs
+expression: "start(&h, STRANGER, &payload(&token, STRANGER)).await.1"
+---
+⧉ This link was already used
+Ask the bot for a new one.
+~ Heading 0+28 "⧉ This link was already used"

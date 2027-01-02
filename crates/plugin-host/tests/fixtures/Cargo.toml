@@ -1,0 +1,17 @@
+# Guests for the plugin-host tests, built for wasm32-wasip2 by the tests themselves. Its own workspace: the root one
+# builds for the host.
+[workspace]
+resolver = "3"
+members = ["echo", "probe", "spin", "hog", "tool", "files", "store", "resolver", "uploader", "search", "archive", "downloader"]
+
+[workspace.package]
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+[workspace.dependencies]
+rmlx-plugin-api = { path = "../../../plugin-api" }
+
+[profile.release]
+opt-level = "s"
+strip = true

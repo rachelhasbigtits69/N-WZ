@@ -1,0 +1,19 @@
+---
+source: crates/frontend-telegram/src/commands/rss/tests.rs
+expression: sent(first).1
+---
+⧉ RSS feeds
+Checking feeds    ⬟ On
+New posts go to   This chat
+Users with feeds  0
+~ Heading 0+11 "⧉ RSS feeds"
+~ Blockquote { expandable: true } 12+70 "Checking\u{a0}feeds\u{a0}\u{a0}\u{a0} ⬟ On\nNew\u{a0}posts\u{a0}go\u{a0}to\u{a0}\u{a0} This chat\nUsers\u{a0}with\u{a0}feeds\u{a0} 0"
+~ Code 12+17 "Checking\u{a0}feeds\u{a0}\u{a0}\u{a0}"
+~ Bold 32+2 "On"
+~ Code 35+17 "New\u{a0}posts\u{a0}go\u{a0}to\u{a0}\u{a0}"
+~ Code 63+17 "Users\u{a0}with\u{a0}feeds\u{a0}"
+[Add a feed => rss:sub:101]:Primary [My feeds => rss:list:101:0]
+[Latest posts => rss:get:101] [Edit a feed => rss:edit:101]
+[Pause => rss:pause:101] [Resume => rss:resume:101]
+[Unsubscribe => rss:unsubscribe:101]:Danger [All users => rss:admin:101]
+[✕ Close => rss:close:101]:Danger

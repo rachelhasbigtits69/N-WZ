@@ -1,0 +1,15 @@
+---
+source: crates/frontend-telegram/src/commands/admin/users/tests.rs
+expression: "run(&h, super::users, sent(\"/users\")).await.unwrap()"
+---
+⧉ Users and chats ⟩ 4 saved
+101 ⟩ Owner
+203 ⟩ blocked
+201 ⟩ Sudo user
+202 ⟩ blocked
+~ Heading 0+27 "⧉ Users and chats ⟩ 4 saved"
+~ Blockquote { expandable: false } 28+55 "101 ⟩ Owner\n203 ⟩ blocked\n201 ⟩ Sudo user\n202 ⟩ blocked"
+~ Code 28+3 "101"
+~ Code 40+3 "203"
+~ Code 54+3 "201"
+~ Code 70+3 "202"

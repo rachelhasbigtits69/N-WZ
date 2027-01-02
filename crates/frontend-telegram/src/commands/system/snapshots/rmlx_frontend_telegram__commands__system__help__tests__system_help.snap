@@ -1,0 +1,28 @@
+---
+source: crates/frontend-telegram/src/commands/system/help.rs
+expression: home
+---
+⧉ Help
+/leech1      Any link or torrent to Telegram
+/mirror1     Any link or file to your cloud
+/ytdlleech1  Video or music to Telegram
+/clone1      Copy between clouds or chats, no download
+/status1     See all running tasks
+/usetting1   Your settings: uploads, names, accounts
+/stats1      Server and bot numbers
+~ Heading 0+6 "⧉ Help"
+~ Blockquote { expandable: true } 7+307 "/leech1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Any link or torrent to Telegram\n/mirror1\u{a0}\u{a0}\u{a0}\u{a0} Any link or file to your cloud\n/ytdlleech1\u{a0} Video or music to Telegram\n/clone1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Copy between clouds or chats, no download\n/status1\u{a0}\u{a0}\u{a0}\u{a0} See all running tasks\n/usetting1\u{a0}\u{a0} Your settings: uploads, names, accounts\n/stats1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Server and bot numbers"
+~ Code 7+12 "/leech1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 52+12 "/mirror1\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 96+12 "/ytdlleech1\u{a0}"
+~ Code 136+12 "/clone1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 191+12 "/status1\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 226+12 "/usetting1\u{a0}\u{a0}"
+~ Code 279+12 "/stats1\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+[Leech => help:guide:telegram]:Primary [Mirror => help:guide:cloud]:Primary
+[YT-DLP => help:guide:videos] [Torrents => help:guide:torrents]
+[Clone => help:guide:copy] [Search => help:guide:find]
+[Stream => help:guide:watch] [RSS => help:guide:feeds]
+[Tasks => help:guide:tasks] [My Account => help:guide:account]
+[Owner & Sudo => help:guide:admin]
+[✕ Close => help:close]:Danger

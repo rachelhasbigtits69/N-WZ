@@ -1,0 +1,30 @@
+---
+source: crates/frontend-telegram/src/commands/system/stats.rs
+expression: sent(edit).1
+---
+⧉ System ⟩ linux x86_64
+Running for         3d 1h
+CPU                 ━━────────────── 12.5%
+Network             ↓ 5 GB  ·  ↑ 1 GB
+CPU speed           2.40 GHz
+CPU load            6.25% · 12.5% · 28.12% in 1, 5 and 15 minutes
+Network in total    6 GB
+Packets             ↓ 4567k  ·  ↑ 1234k
+CPU cores           8  ·  4 physical  ·  4 virtual
+Cores for this bot  4
+Usable cores        8
+⮚ MASTER_KEY isn't set, so the bot stores passwords and tokens without encryption.
+~ Heading 0+23 "⧉ System ⟩ linux x86_64"
+~ Blockquote { expandable: true } 24+361 "Running\u{a0}for\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} 3d 1h\nCPU\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} ━━────────────── 12.5%\nNetwork\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} ↓ 5 GB  ·  ↑ 1 GB\nCPU\u{a0}speed\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} 2.40 GHz\nCPU\u{a0}load\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} 6.25% · 12.5% · 28.12% in 1, 5 and 15 minutes\nNetwork\u{a0}in\u{a0}total\u{a0}\u{a0}\u{a0} 6 GB\nPackets\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} ↓ 4567k  ·  ↑ 1234k\nCPU\u{a0}cores\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} 8  ·  4 physical  ·  4 virtual\nCores\u{a0}for\u{a0}this\u{a0}bot\u{a0} 4\nUsable\u{a0}cores\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} 8"
+~ Code 24+19 "Running\u{a0}for\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 50+19 "CPU\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 93+19 "Network\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 131+19 "CPU\u{a0}speed\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 160+19 "CPU\u{a0}load\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 226+19 "Network\u{a0}in\u{a0}total\u{a0}\u{a0}\u{a0}"
+~ Code 251+19 "Packets\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 291+19 "CPU\u{a0}cores\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 342+19 "Cores\u{a0}for\u{a0}this\u{a0}bot\u{a0}"
+~ Code 364+19 "Usable\u{a0}cores\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Italic 388+80 "MASTER_KEY isn't set, so the bot stores passwords and tokens without encryption."
+[← Back => stats:home]:Primary [✕ Close => stats:close]:Danger

@@ -1,0 +1,9 @@
+---
+source: crates/frontend-telegram/src/commands/admin/users/tests.rs
+expression: "run(&h, super::add_sudo, sudo(\"/addsudo\")).await.unwrap()"
+---
+⧉ Add a sudo user
+Sudo users help you run the bot. Reply to a person's message, or send their id.
+/addsudo 123456789
+~ Heading 0+17 "⧉ Add a sudo user"
+~ Pre("") 98+18 "/addsudo 123456789"

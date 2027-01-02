@@ -1,0 +1,15 @@
+---
+source: crates/frontend-telegram/src/commands/stream/tests.rs
+expression: "run(&h, \"\", Some(video)).await"
+---
+⧉ Your link is ready
+Movie.mkv
+1.5 KB  ·  10m  ·  video/x-matroska
+Asked by  u101
+~ Heading 0+20 "⧉ Your link is ready"
+~ Code 21+9 "Movie.mkv"
+~ Blockquote { expandable: true } 67+14 "Asked\u{a0}by\u{a0} u101"
+~ Code 67+9 "Asked\u{a0}by\u{a0}"
+~ Mention(101) 77+4 "u101"
+[Watch -> https://x.example/xstrm/<token>]:Primary [Download -> https://x.example/dl/<token>]
+[Share -> https://t.me/share/url?url=https://x.example/xstrm/<token>]

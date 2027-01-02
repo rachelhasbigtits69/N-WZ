@@ -1,0 +1,26 @@
+---
+source: crates/frontend-telegram/src/commands/settings/user/tests.rs
+expression: "page(&h, menu, data).await"
+---
+⧉ Settings ⟩ FF Media
+FFmpeg Commands  mp3, srt
+Metadata         None
+Audio Metadata   None
+Video Metadata   None
+Sub Metadata     None
+~ Heading 0+21 "⧉ Settings ⟩ FF Media"
+~ Blockquote { expandable: true } 22+113 "FFmpeg\u{a0}Commands\u{a0} mp3, srt\nMetadata\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} None\nAudio\u{a0}Metadata\u{a0}\u{a0} None\nVideo\u{a0}Metadata\u{a0}\u{a0} None\nSub\u{a0}Metadata\u{a0}\u{a0}\u{a0}\u{a0} None"
+~ Code 22+16 "FFmpeg\u{a0}Commands\u{a0}"
+~ Code 39+8 "mp3, srt"
+~ Code 48+16 "Metadata\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Italic 65+4 "None"
+~ Code 70+16 "Audio\u{a0}Metadata\u{a0}\u{a0}"
+~ Italic 87+4 "None"
+~ Code 92+16 "Video\u{a0}Metadata\u{a0}\u{a0}"
+~ Italic 109+4 "None"
+~ Code 114+16 "Sub\u{a0}Metadata\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Italic 131+4 "None"
+[FFmpeg Commands => userset:menu:FFMPEG_CMDS] [Metadata => userset:menu:METADATA]
+[Audio Metadata => userset:menu:AUDIO_METADATA] [Video Metadata => userset:menu:VIDEO_METADATA]
+[Sub Metadata => userset:menu:SUBTITLE_METADATA]
+[← Back => userset:page:main]:Primary [✕ Close => userset:close]:Danger

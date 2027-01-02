@@ -1,22 +1,27 @@
-# Python bytecode / caches
-__pycache__/
-*.py[cod]
-*$py.class
+# What is never committed: secrets and runtime data, build output, OS and editor files, release files, and, in the public
+# repository, the notes for working on the private one.
+config.toml
+config.env
+.env
+*.env
+data/
+downloads/
+output/
+saved/
 
-# Local bot configuration (copy sample_config.py to config.py — never commit secrets)
-config.py
+/target/
+fuzz/target/
 
-.venv/*
-.netrc
-log.txt
-cfg.zip
-accounts/*
-thumbnails/*
-rclone/*
-tokens/*
-cookies/*
-mediainfo/*
-list_drives.txt
-shortener.txt
-cookies.txt
-downloads/*
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/settings.json
+.worktrees/
+
+/dist/
+
+/AGENTS.md
+/CLAUDE.md
+/llms.txt
+/docs/codebase.md

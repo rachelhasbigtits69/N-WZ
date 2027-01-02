@@ -1,0 +1,4 @@
+# Strings for /start, /login and the Telegram gate hook, in Bengali; a missing key falls back to en.
+
+[tg_access.start]
+updates = "আপডেট"

@@ -1,0 +1,8 @@
+# Strings for web login, sessions and API tokens.
+
+[web_auth]
+failed = "The link or password is wrong, used or expired."
+not_allowed = "You can use the bot, but not this website. Ask the owner or a sudo user for web access."
+no_session = "No such session."
+no_token = "No such token."
+not_by_token = "Sessions and tokens are managed from the web pages, not with a token."

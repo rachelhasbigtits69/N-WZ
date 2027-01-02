@@ -1,0 +1,8 @@
+name = "probe"
+version = "0.1.0"
+kind = "command"
+api = "0.3"
+permissions = ["net:example.com", "net:localhost", "fs:plugin-data"]
+
+[[commands]]
+name = "probe"

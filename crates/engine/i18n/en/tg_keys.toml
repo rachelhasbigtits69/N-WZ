@@ -1,0 +1,9 @@
+# Strings for INC_TASK_* and store links.
+
+[tg_keys]
+incomplete = "Unfinished tasks"
+
+store_link = "Save Link"
+share_link = "Share"
+stream_link = "Watch"
+download_link = "Download"

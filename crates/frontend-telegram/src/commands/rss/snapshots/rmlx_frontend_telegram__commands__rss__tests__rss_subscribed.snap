@@ -1,0 +1,29 @@
+---
+source: crates/frontend-telegram/src/commands/rss/tests.rs
+expression: card
+---
+⧉ Feed added ⟩ Title
+Newest post  ·  2 GB
+Item 1
+Site            Fixture Feed
+Post link       https://feeds.test/a/1
+Feed link       https://feeds.test/a
+Command         mirror
+Must have       1080 or 720
+Must not have   Not set
+Match capitals  ⬟ On
+~ Heading 0+20 "⧉ Feed added ⟩ Title"
+~ Code 42+6 "Item 1"
+~ Blockquote { expandable: true } 49+200 "Site\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Fixture Feed\nPost\u{a0}link\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} https://feeds.test/a/1\nFeed\u{a0}link\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} https://feeds.test/a\nCommand\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} mirror\nMust\u{a0}have\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} 1080 or 720\nMust\u{a0}not\u{a0}have\u{a0}\u{a0} Not set\nMatch\u{a0}capitals\u{a0} ⬟ On"
+~ Code 49+15 "Site\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 78+15 "Post\u{a0}link\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 94+22 "https://feeds.test/a/1"
+~ Code 117+15 "Feed\u{a0}link\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 133+20 "https://feeds.test/a"
+~ Code 154+15 "Command\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 170+6 "mirror"
+~ Code 177+15 "Must\u{a0}have\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 193+11 "1080 or 720"
+~ Code 205+15 "Must\u{a0}not\u{a0}have\u{a0}\u{a0}"
+~ Code 229+15 "Match\u{a0}capitals\u{a0}"
+~ Bold 247+2 "On"

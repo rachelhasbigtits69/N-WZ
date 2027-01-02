@@ -1,0 +1,55 @@
+/* The one look of every page, light and dark: the Sora font, all colours (`light-dark` picks by the theme that theme.js
+   sets), and the parts the browser draws: scroll bars, bullets, selected text, autofill; and theme.js's own button. */
+
+@font-face { font-family: Sora; src: url(fonts/sora.ttf); font-weight: 400; font-display: swap; }
+@font-face { font-family: Sora; src: url(fonts/sora-bold.ttf); font-weight: 600 800; font-display: swap; }
+
+:root {
+    color-scheme: dark;
+    accent-color: var(--accent);
+    scrollbar-color: var(--thumb) transparent;
+    --font: Sora, system-ui, sans-serif;
+    --bg: light-dark(#F7F4F1, #080706);
+    --side: light-dark(#FCFAF8, #0C0A09);
+    --card: light-dark(#FFFFFF, #110F0D);
+    --raised: light-dark(#F4EFEB, #191614);
+    --hover: light-dark(#EAE3DD, #221E1B);
+    --float: light-dark(#FFFFFF, #171412);
+    --field: light-dark(#FFFFFF, #0B0908);
+    --track: light-dark(#E7DFD8, #24201D);
+    --off: light-dark(#CBC0B7, #2A2623);
+    --knob: light-dark(#FFFFFF, #CFC6C0);
+    --thumb: light-dark(#CDC2BA, #37312D);
+    --tint: light-dark(rgb(60 32 14 / 0.045), rgb(255 238 226 / 0.05));
+    --line: light-dark(rgb(60 32 14 / 0.1), rgb(255 238 226 / 0.07));
+    --line-strong: light-dark(rgb(60 32 14 / 0.18), rgb(255 238 226 / 0.13));
+    --line-hover: light-dark(rgb(60 32 14 / 0.32), rgb(255 238 226 / 0.22));
+    --shade: light-dark(rgb(60 32 14 / 0.16), rgb(0 0 0 / 0.55));
+    --scrim: light-dark(rgb(45 28 16 / 0.42), rgb(4 3 2 / 0.7));
+    --text: light-dark(#1D1714, #F4EFEB);
+    --muted: light-dark(#5F554E, #A59B94);
+    --faint: light-dark(#736861, #8A807A);
+    --accent: #F26A1B;
+    --accent-high: #FF8A3C;
+    --accent-soft: light-dark(rgb(242 106 27 / 0.13), rgb(242 106 27 / 0.12));
+    --accent-text: light-dark(#A93E07, #FF9A55);
+    --on-accent: #180801;
+    --good: light-dark(#1C7546, #5CCB8A);
+    --bad: light-dark(#B5301D, #F2786B);
+    --warn: light-dark(#835300, #E8B45A);
+}
+
+:root[data-theme="light"] { color-scheme: light; }
+* { scrollbar-width: thin; }
+::selection { color: var(--on-accent); background: var(--accent-high); }
+::marker { color: var(--accent); }
+input, textarea { caret-color: var(--accent); }
+input:autofill { -webkit-text-fill-color: var(--text); box-shadow: inset 0 0 0 99px var(--field); }
+
+.topbar .theme { flex: none; display: grid; place-items: center; width: 2.25rem; height: 2.25rem; margin-left: auto; padding: 0; color: var(--muted); background: none; border: 1px solid var(--line-strong); border-radius: 10px; cursor: pointer; }
+.topbar .theme:hover { color: var(--text); background: var(--hover); }
+.topbar .theme:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.topbar .theme svg { width: 1.1rem; height: 1.1rem; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; }
+
+::view-transition-old(root), ::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
+[data-flow] *, [data-flow] *::before, [data-flow] *::after { transition: none !important; }

@@ -1,0 +1,4 @@
+# Strings for settings export and import in Telegram, and telemetry reports, in Bengali; a missing key falls back to
+# en.
+
+[tg_portal]

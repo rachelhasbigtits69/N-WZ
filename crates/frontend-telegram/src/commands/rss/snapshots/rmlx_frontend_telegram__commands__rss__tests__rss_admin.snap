@@ -1,0 +1,11 @@
+---
+source: crates/frontend-telegram/src/commands/rss/tests.rs
+expression: rendered
+---
+⧉ All users
+~ Heading 0+11 "⧉ All users"
+[Everyone's feeds => rss:listall:101:0] [Post here => rss:setchat:101]
+[Pause all => rss:allpause:101] [Resume all => rss:allresume:101]
+[Remove users => rss:deluser:101]:Danger [Unsubscribe all => rss:allunsub:101]:Danger
+[Start checking => rss:start:101]:Success
+[← Back => rss:back:101]:Primary [✕ Close => rss:close:101]:Danger

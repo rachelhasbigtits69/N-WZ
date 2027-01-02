@@ -1,0 +1,25 @@
+---
+source: crates/frontend-telegram/src/commands/settings/user/tests.rs
+expression: "page(&h, menu, data).await"
+---
+⧉ Settings ⟩ Mirror
+Drive Categories  ⬠ Off
+Prefix            None
+Suffix            None
+Rename Rules      Same as in General
+~ Heading 0+19 "⧉ Settings ⟩ Mirror"
+~ Blockquote { expandable: true } 20+106 "Drive\u{a0}Categories\u{a0} ⬠ Off\nPrefix\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} None\nSuffix\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} None\nRename\u{a0}Rules\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Same as in General"
+~ Code 20+17 "Drive\u{a0}Categories\u{a0}"
+~ Italic 40+3 "Off"
+~ Code 44+17 "Prefix\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Italic 62+4 "None"
+~ Code 67+17 "Suffix\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Italic 85+4 "None"
+~ Code 90+17 "Rename\u{a0}Rules\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Italic 108+18 "Same as in General"
+[RClone Tools => userset:page:rclone]:Primary [GDrive Tools => userset:page:gdrive]:Primary
+[MEGA Tools => userset:page:mega]:Primary [Seedr Tools => userset:page:seedr]:Primary
+[Prefix => userset:menu:MIRROR_PREFIX] [Suffix => userset:menu:MIRROR_SUFFIX]
+[Rename Rules => userset:menu:MIRROR_NAME_SWAP]
+[⬠ Drive Categories => userset:tog:DRIVE_CAT_MODE]
+[← Back => userset:page:main]:Primary [✕ Close => userset:close]:Danger

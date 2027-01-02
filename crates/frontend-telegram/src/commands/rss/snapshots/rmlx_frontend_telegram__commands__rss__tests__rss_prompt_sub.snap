@@ -1,0 +1,24 @@
+---
+source: crates/frontend-telegram/src/commands/rss/tests.rs
+expression: help
+---
+⧉ Add a feed
+Send a name without spaces, the feed's link and, if you want, options. One feed per line.
+The bot waits 60 seconds for your message.
+Movies https://example.com/rss -c leech -inf 1080 or 720
+-c    command to run for each new post, with its options, like leech -z password
+-inf  only posts with these words
+-exf  no posts with these words
+-stv  true if capital and small letters must match
+or    either word is enough: 1080 or 720
+|     every part is needed: 1080 or 720|mkv or mp4|hevc. Each part between two | is its own choice, so 1080|mp4 or 720|web needs 1080, mp4 or 720, and web. Add a dot or a bracket next to a word to match it more exactly: .web.
+~ Heading 0+12 "⧉ Add a feed"
+~ Pre("") 146+56 "Movies https://example.com/rss -c leech -inf 1080 or 720"
+~ Blockquote { expandable: true } 203+464 "-c\u{a0}\u{a0}\u{a0} command to run for each new post, with its options, like leech -z password\n-inf\u{a0} only posts with these words\n-exf\u{a0} no posts with these words\n-stv\u{a0} true if capital and small letters must match\nor\u{a0}\u{a0}\u{a0} either word is enough: 1080 or 720\n|\u{a0}\u{a0}\u{a0}\u{a0} every part is needed: 1080 or 720|mkv or mp4|hevc. Each part between two | is its own choice, so 1080|mp4 or 720|web needs 1080, mp4 or 720, and web. Add a dot or a bracket next to a word to match it more exactly: .web."
+~ Code 203+5 "-c\u{a0}\u{a0}\u{a0}"
+~ Code 284+5 "-inf\u{a0}"
+~ Code 318+5 "-exf\u{a0}"
+~ Code 350+5 "-stv\u{a0}"
+~ Code 401+5 "or\u{a0}\u{a0}\u{a0}"
+~ Code 442+5 "|\u{a0}\u{a0}\u{a0}\u{a0}"
+[← Back => rss:back:7]:Primary [✕ Close => rss:close:7]:Danger

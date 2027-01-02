@@ -1,0 +1,26 @@
+# cargo-deny: run only `cargo deny check advisories bans sources`; the bare command also runs the license check,
+# whose `allow` list is empty.
+
+[graph]
+all-features = true
+
+[advisories]
+unmaintained = "workspace"
+unsound = "all"
+yanked = "deny"
+ignore = [
+    { id = "RUSTSEC-2026-0293", reason = "librqbit-utp's ring buffers hold u8; no Drop can panic" },
+]
+
+[licenses]
+allow = []
+
+[bans]
+multiple-versions = "warn"
+wildcards = "deny"
+allow-wildcard-paths = true
+
+[sources]
+unknown-registry = "deny"
+unknown-git = "deny"
+allow-registry = ["https://github.com/rust-lang/crates.io-index"]

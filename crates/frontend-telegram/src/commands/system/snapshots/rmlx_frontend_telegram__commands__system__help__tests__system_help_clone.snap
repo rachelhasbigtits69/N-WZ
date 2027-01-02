@@ -1,0 +1,156 @@
+---
+source: crates/frontend-telegram/src/commands/system/help.rs
+expression: snapshot
+---
+⧉ Help ⟩ /clone
+/clone https://drive.google.com/file/d/...
+❯ Short  /cl
+❯ Or     reply to a link
+Options
+-up          Copy a Drive file or folder
+remote:path  Copy between rclone clouds
+-ud          Copy messages into one or more chats
+-i           Do the same for the next messages too
+-b           Do every link in a message or text file
+Examples
+Drive file or folder
+/clone https://drive.google.com/file/d/...
+One cloud folder to another
+/clone remote:films -up other:films
+Keep two cloud folders the same
+/clone remote:films -up other:films -sync
+100 Telegram messages into your chat A
+/clone https://t.me/channel/1-100 -ud A
+~ Heading 0+15 "⧉ Help ⟩ /clone"
+~ Pre("") 16+42 "/clone https://drive.google.com/file/d/..."
+~ Code 59+8 "❯\u{a0}Short\u{a0}"
+~ Code 68+3 "/cl"
+~ Code 72+8 "❯\u{a0}Or\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Bold 97+7 "Options"
+~ Blockquote { expandable: true } 105+234 "-up\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Copy a Drive file or folder\nremote:path\u{a0} Copy between rclone clouds\n-ud\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Copy messages into one or more chats\n-i\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Do the same for the next messages too\n-b\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Do every link in a message or text file"
+~ Code 105+12 "-up\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 146+12 "remote:path\u{a0}"
+~ Code 186+12 "-ud\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 236+12 "-i\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 287+12 "-b\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Bold 340+8 "Examples"
+~ Blockquote { expandable: true } 349+280 "Drive file or folder\n/clone https://drive.google.com/file/d/...\nOne cloud folder to another\n/clone remote:films -up other:films\nKeep two cloud folders the same\n/clone remote:films -up other:films -sync\n100 Telegram messages into your chat A\n/clone https://t.me/channel/1-100 -ud A"
+~ Bold 349+20 "Drive file or folder"
+~ Code 370+42 "/clone https://drive.google.com/file/d/..."
+~ Bold 413+27 "One cloud folder to another"
+~ Code 441+35 "/clone remote:films -up other:films"
+~ Bold 477+31 "Keep two cloud folders the same"
+~ Code 509+41 "/clone remote:films -up other:films -sync"
+~ Bold 551+38 "100 Telegram messages into your chat A"
+~ Code 590+39 "/clone https://t.me/channel/1-100 -ud A"
+[More Options => help:opts:clone]:Primary
+[← All commands => help:guide:home]:Primary [✕ Close => help:close]:Danger
+
+=== opts:clone
+⧉ Help ⟩ /clone ⟩ Options
+-up          Copy a Drive file or folder
+remote:path  Copy between rclone clouds
+-ud          Copy messages into one or more chats
+-i           Do the same for the next messages too
+-b           Do every link in a message or text file
+~ Heading 0+25 "⧉ Help ⟩ /clone ⟩ Options"
+~ Blockquote { expandable: true } 26+234 "-up\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Copy a Drive file or folder\nremote:path\u{a0} Copy between rclone clouds\n-ud\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Copy messages into one or more chats\n-i\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Do the same for the next messages too\n-b\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Do every link in a message or text file"
+~ Code 26+12 "-up\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 67+12 "remote:path\u{a0}"
+~ Code 107+12 "-ud\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 157+12 "-i\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 208+12 "-b\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+[Google Drive => help:flag:clone:0] [Other clouds => help:flag:clone:1]
+[Telegram chats => help:flag:clone:2] [Next messages => help:flag:clone:3]
+[List of links => help:flag:clone:4]
+[← Back => help:use:clone]:Primary [✕ Close => help:close]:Danger
+
+=== grp:clone:0
+⧉ Help ⟩ /clone ⟩ Options
+-up          Copy a Drive file or folder
+remote:path  Copy between rclone clouds
+-ud          Copy messages into one or more chats
+-i           Do the same for the next messages too
+-b           Do every link in a message or text file
+~ Heading 0+25 "⧉ Help ⟩ /clone ⟩ Options"
+~ Blockquote { expandable: true } 26+234 "-up\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Copy a Drive file or folder\nremote:path\u{a0} Copy between rclone clouds\n-ud\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Copy messages into one or more chats\n-i\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Do the same for the next messages too\n-b\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Do every link in a message or text file"
+~ Code 26+12 "-up\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 67+12 "remote:path\u{a0}"
+~ Code 107+12 "-ud\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 157+12 "-i\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 208+12 "-b\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+[Google Drive => help:flag:clone:0] [Other clouds => help:flag:clone:1]
+[Telegram chats => help:flag:clone:2] [Next messages => help:flag:clone:3]
+[List of links => help:flag:clone:4]
+[← Back => help:use:clone]:Primary [✕ Close => help:close]:Danger
+
+=== flag:clone:0
+⧉ Google Drive ⟩ -up
+Copy a Drive file or folder
+/clone https://drive.google.com/file/d/... -up gdl
+Also takes GDToT, FilePress, FileBee, AppDrive and GDFlix links.
+gdl lets you choose with buttons, gd is the bot's own folder, or write a folder id.
+Put this before a link or id to choose the account: tp: owner's token, sa: service accounts, mtp: your own token.
+~ Heading 0+20 "⧉ Google Drive ⟩ -up"
+~ Code 17+3 "-up"
+~ Pre("") 49+50 "/clone https://drive.google.com/file/d/... -up gdl"
+~ Blockquote { expandable: true } 100+262 "Also takes GDToT, FilePress, FileBee, AppDrive and GDFlix links.\ngdl lets you choose with buttons, gd is the bot's own folder, or write a folder id.\nPut this before a link or id to choose the account: tp: owner's token, sa: service accounts, mtp: your own token."
+[← Back => help:grp:clone:0]:Primary [✕ Close => help:close]:Danger
+
+=== flag:clone:1
+⧉ Other clouds ⟩ remote:path
+Copy between rclone clouds
+/clone remote:films -up other:films
+rcl lets you choose with buttons, rc is the bot's own path.
+mrcc: before a path uses your own cloud file from /usetting.
+-sync makes the second folder the same as the first.
+-rcf --flag:value|--flag adds rclone flags.
+~ Heading 0+28 "⧉ Other clouds ⟩ remote:path"
+~ Code 17+11 "remote:path"
+~ Pre("") 56+35 "/clone remote:films -up other:films"
+~ Blockquote { expandable: true } 92+217 "rcl lets you choose with buttons, rc is the bot's own path.\nmrcc: before a path uses your own cloud file from /usetting.\n-sync makes the second folder the same as the first.\n-rcf --flag:value|--flag adds rclone flags."
+[← Back => help:grp:clone:0]:Primary [✕ Close => help:close]:Danger
+
+=== flag:clone:2
+⧉ Telegram chats ⟩ -ud
+Copy messages into one or more chats
+/clone https://t.me/channel/55-90 -ud A B
+-ud your named chats, ids, @names or id|topic, with spaces between. Without it your saved chats are used.
+-ct doc, med or all: only files, only media, or everything
+-ex mkv srt: leave these file types out
+-mn and -xn: keep or leave out names that match a pattern. -mc and -xc do the same with captions
+-fwd: forward instead of copy. Keeps "forwarded from" and is much faster for many messages
+Chats that forbid copying are skipped, and the report tells you what to fetch with /leech.
+One task copies up to CLONE_TG_LIMIT messages (10000 unless the owner changed it).
+~ Heading 0+22 "⧉ Telegram chats ⟩ -ud"
+~ Code 19+3 "-ud"
+~ Pre("") 60+41 "/clone https://t.me/channel/55-90 -ud A B"
+~ Blockquote { expandable: true } 102+566 "-ud your named chats, ids, @names or id|topic, with spaces between. Without it your saved chats are used.\n-ct doc, med or all: only files, only media, or everything\n-ex mkv srt: leave these file types out\n-mn and -xn: keep or leave out names that match a pattern. -mc and -xc do the same with captions\n-fwd: forward instead of copy. Keeps \"forwarded from\" and is much faster for many messages\nChats that forbid copying are skipped, and the report tells you what to fetch with /leech.\nOne task copies up to CLONE_TG_LIMIT messages (10000 unless the owner changed it)."
+[← Back => help:grp:clone:0]:Primary [✕ Close => help:close]:Danger
+
+=== flag:clone:3
+⧉ Next messages ⟩ -i
+Do the same for the next messages too
+/clone -i 10
+Reply to the first link or file. The number says how many messages to take.
+~ Heading 0+20 "⧉ Next messages ⟩ -i"
+~ Code 18+2 "-i"
+~ Pre("") 59+12 "/clone -i 10"
+~ Blockquote { expandable: true } 72+75 "Reply to the first link or file. The number says how many messages to take."
+[← Back => help:grp:clone:0]:Primary [✕ Close => help:close]:Danger
+
+=== flag:clone:4
+⧉ List of links ⟩ -b
+Do every link in a message or text file
+/clone -b
+Reply to a text or .txt file with one link per line. A line can have its own options:
+link1 -n First film.mkv
+link2 -z -up remote:films
+Options after the command are used for all links.
+-b 5:20 takes lines 5 to 20, -b :20 the first 20, -b 5 from line 5 on.
+With -m all links share one upload place.
+~ Heading 0+20 "⧉ List of links ⟩ -b"
+~ Code 18+2 "-b"
+~ Pre("") 61+9 "/clone -b"
+~ Blockquote { expandable: true } 71+298 "Reply to a text or .txt file with one link per line. A line can have its own options:\nlink1 -n First film.mkv\nlink2 -z -up remote:films\nOptions after the command are used for all links.\n-b 5:20 takes lines 5 to 20, -b :20 the first 20, -b 5 from line 5 on.\nWith -m all links share one upload place."
+[← Back => help:grp:clone:0]:Primary [✕ Close => help:close]:Danger

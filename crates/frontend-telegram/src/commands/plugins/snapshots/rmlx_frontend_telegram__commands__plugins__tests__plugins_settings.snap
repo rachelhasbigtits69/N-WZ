@@ -1,0 +1,13 @@
+---
+source: crates/frontend-telegram/src/commands/plugins/tests.rs
+expression: "shows(&h, OWNER, *at, \"plugins:cfg:imdb\").await"
+---
+⧉ imdb settings
+API_KEY  ***abcd
+~ Heading 0+15 "⧉ imdb settings"
+~ Blockquote { expandable: true } 16+16 "API_KEY\u{a0} ***abcd"
+~ Code 16+8 "API_KEY\u{a0}"
+~ Code 25+7 "***abcd"
+[API_KEY => plugins:cfge:imdb:0]
+[Reset all => plugins:cfgr:imdb]:Danger
+[← Back => plugins:view:imdb]:Primary [✕ Close => plugins:close]:Danger

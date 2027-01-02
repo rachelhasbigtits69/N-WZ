@@ -1,0 +1,15 @@
+---
+source: crates/frontend-telegram/src/commands/tasks/cancel/tests.rs
+expression: "texts.join(\"\\n\")"
+---
+There is no task 77
+See /status for the tasks and their numbers.
+~ Code 17+2 "77"
+
+That message has no running task. Reply to the message that started it.
+
+⧉ Cancel a task
+Reply to the message that started the task, or add the task's number. The numbers are in /status.
+/cancel 12
+~ Heading 0+15 "⧉ Cancel a task"
+~ Pre("") 114+10 "/cancel 12"

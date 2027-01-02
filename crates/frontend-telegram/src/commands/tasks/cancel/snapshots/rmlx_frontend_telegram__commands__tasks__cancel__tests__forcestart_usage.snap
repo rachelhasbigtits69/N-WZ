@@ -1,0 +1,17 @@
+---
+source: crates/frontend-telegram/src/commands/tasks/cancel/tests.rs
+expression: text(&usage)
+---
+⧉ Start now ⟩ skip the waiting line
+Reply to the message that started the task, or add the task's number from /status.
+Both      /fs 12
+Download  /fs fd 12
+Upload    /fs fu 12
+~ Heading 0+35 "⧉ Start now ⟩ skip the waiting line"
+~ Blockquote { expandable: true } 119+56 "Both\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} /fs 12\nDownload\u{a0} /fs fd 12\nUpload\u{a0}\u{a0}\u{a0} /fs fu 12"
+~ Code 119+9 "Both\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 129+6 "/fs 12"
+~ Code 136+9 "Download\u{a0}"
+~ Code 146+9 "/fs fd 12"
+~ Code 156+9 "Upload\u{a0}\u{a0}\u{a0}"
+~ Code 166+9 "/fs fu 12"

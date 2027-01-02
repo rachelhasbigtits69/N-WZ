@@ -1,0 +1,31 @@
+---
+source: crates/frontend-telegram/src/commands/settings/user/tests.rs
+expression: "page(&h, menu, data).await"
+---
+⧉ Dump Chats
+Copies every file you leech to your own chats, so you keep them in one place.
+Now  
+Movies  -1001234567890
+Shows  -1001234567891|12
+
+Press Change, then send a name and a chat id, one chat per line.
+Movies -1001234567890
+First add the bot to each chat as an admin, because it checks every chat when you save. For a topic add | and its number: Movies -1001234567890|12
+This form works too: {'Movies': -1001234567890}
+To send one file to one chat only, add -ud Movies to the command. The owner's chats stay available; with the same name, yours is used. /clone has its own list.
+Setting Name ⟩ LEECH_DUMP_CHATS
+~ Heading 0+12 "⧉ Dump Chats"
+~ Blockquote { expandable: true } 91+53 "Now\u{a0} \nMovies  -1001234567890\nShows  -1001234567891|12"
+~ Code 91+4 "Now\u{a0}"
+~ Code 105+14 "-1001234567890"
+~ Code 127+17 "-1001234567891|12"
+~ Pre("") 211+21 "Movies -1001234567890"
+~ Blockquote { expandable: true } 233+386 "First add the bot to each chat as an admin, because it checks every chat when you save. For a topic add | and its number: Movies -1001234567890|12\nThis form works too: {'Movies': -1001234567890}\nTo send one file to one chat only, add -ud Movies to the command. The owner's chats stay available; with the same name, yours is used. /clone has its own list.\nSetting Name ⟩ LEECH_DUMP_CHATS"
+~ Code 355+24 "Movies -1001234567890|12"
+~ Code 401+26 "{'Movies': -1001234567890}"
+~ Code 467+10 "-ud Movies"
+~ Bold 588+12 "Setting Name"
+~ Code 603+16 "LEECH_DUMP_CHATS"
+[Change => userset:set:LEECH_DUMP_CHATS]:Primary [Reset => userset:reset:LEECH_DUMP_CHATS]:Danger
+[Add one => userset:addone:LEECH_DUMP_CHATS] [Remove one => userset:rmone:LEECH_DUMP_CHATS]
+[← Back => userset:page:leech]:Primary [✕ Close => userset:close]:Danger

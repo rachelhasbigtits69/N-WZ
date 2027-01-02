@@ -1,0 +1,1 @@
+import{n,r}from"./B3UJv6nq.js";import{u as e}from"./B6osuMbf.js";var t={name:`search`,size:24,node:[[`path`,{d:`m21 21-4.34-4.34`}],[`circle`,{cx:`11`,cy:`11`,r:`8`}]]};t.node;var i=new Set([`$$slots`,`$$events`,`$$legacy`]);function a(a,o){let s=n(o,i);e(a,r(()=>s,{get icon(){return t}}))}export{a as t};

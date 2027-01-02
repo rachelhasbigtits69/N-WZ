@@ -1,0 +1,17 @@
+---
+source: crates/frontend-telegram/src/commands/admin/broadcast.rs
+expression: "rendered.to_string().replace(&id, \"<id>\")"
+---
+⧉ Broadcast sent ⟩ 0s
+People reached: 1 of 4
+Blocked the bot   1
+Deleted accounts  1
+Not delivered     1
+Broadcast id      <id>
+~ Heading 0+21 "⧉ Broadcast sent ⟩ 0s"
+~ Blockquote { expandable: true } 45+88 "Blocked\u{a0}the\u{a0}bot\u{a0}\u{a0} 1\nDeleted\u{a0}accounts\u{a0} 1\nNot\u{a0}delivered\u{a0}\u{a0}\u{a0}\u{a0} 1\nBroadcast\u{a0}id\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} <id>"
+~ Code 45+17 "Blocked\u{a0}the\u{a0}bot\u{a0}\u{a0}"
+~ Code 65+17 "Deleted\u{a0}accounts\u{a0}"
+~ Code 85+17 "Not\u{a0}delivered\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 105+17 "Broadcast\u{a0}id\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 123+10 "<id>"

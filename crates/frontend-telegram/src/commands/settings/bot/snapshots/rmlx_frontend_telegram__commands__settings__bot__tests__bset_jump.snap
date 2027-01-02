@@ -1,0 +1,17 @@
+---
+source: crates/frontend-telegram/src/commands/settings/bot/tests.rs
+expression: "edited(&tap(&h, OWNER, menu, \"botset:var:all\").await)"
+---
+⧉ All settings
+~ Heading 0+14 "⧉ All settings"
+[AI API KEY => botset:var:0] [AI USER DAILY TOKENS => botset:var:10]
+[AUTO THUMBNAIL => botset:var:20] [CLONE DUMP CHATS => botset:var:30]
+[DEFAULT LANG => botset:var:40] [ENABLE MCP => botset:var:50]
+[FORCE SUB IDS => botset:var:60] [HYDRA API KEY => botset:var:70]
+[INC TASK RESUME => botset:var:80] [LEECH SPLIT SIZE => botset:var:90]
+[MEM BUDGET => botset:var:100] [PLUGIN GITHUB TOKEN => botset:var:110]
+[RCLONE SERVE PORT => botset:var:120] [SEARCH PLUGINS => botset:var:130]
+[STOP DUPLICATE => botset:var:140] [SUDO USERS => botset:var:150]
+[TRUSTED PROXIES => botset:var:160] [USER SESSION MAX CLIENTS => botset:var:170]
+[VIKINGFILE FOLDER => botset:var:180]
+[← Back => botset:var:0]:Primary [✕ Close => botset:close]:Danger

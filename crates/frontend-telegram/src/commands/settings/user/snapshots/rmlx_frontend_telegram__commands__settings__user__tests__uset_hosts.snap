@@ -1,0 +1,10 @@
+---
+source: crates/frontend-telegram/src/commands/settings/user/tests.rs
+expression: "page(&h, menu, data).await"
+---
+⧉ Uphoster ⟩ Upload To
+~ Heading 0+22 "⧉ Uphoster ⟩ Upload To"
+[⬟ Gofile => userset:uph:gofile]:Success [⬠ BuzzHeavier => userset:uph:buzzheavier]
+[⬠ PixelDrain => userset:uph:pixeldrain] [⬠ DevUploads => userset:uph:devuploads]
+[⬠ VikingFile => userset:uph:vikingfile] [⬠ Streamtape => userset:uph:streamtape]
+[← Back => userset:page:uphoster]:Primary [✕ Close => userset:close]:Danger

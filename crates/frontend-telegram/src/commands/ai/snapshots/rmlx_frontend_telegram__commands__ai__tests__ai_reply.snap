@@ -1,0 +1,5 @@
+---
+source: crates/frontend-telegram/src/commands/ai/tests.rs
+expression: rendered
+---
+<a href="tg:⁠//user?id=1">x</a> @⁠admin see tg:⁠//resolve?domain=a /⁠cancelall http://evil.example/?d=1

@@ -1,0 +1,8 @@
+# Strings for the engine's registry module.
+
+[registry]
+none_accepts = "The bot can't use this link or this place to upload to."
+unsupported = "The bot can't do that here."
+unavailable = "What you asked for is turned off or not set up on this bot."
+refused = "This link or place doesn't work with what you asked for."
+bad_options = "One of the options is not right for this. Check the command."

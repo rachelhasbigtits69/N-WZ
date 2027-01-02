@@ -1,0 +1,8 @@
+name = "echo"
+version = "0.1.0"
+kind = "command"
+api = "0.3"
+
+[[commands]]
+name = "echo"
+aliases = ["e"]

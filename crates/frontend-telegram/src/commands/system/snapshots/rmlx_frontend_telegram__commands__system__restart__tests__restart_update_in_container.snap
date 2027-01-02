@@ -1,0 +1,9 @@
+---
+source: crates/frontend-telegram/src/commands/system/restart.rs
+expression: rendered
+---
+⧉ Can't update from here
+This bot runs in a container. Pull the new image and start it again instead.
+docker compose pull && docker compose up -d
+~ Heading 0+24 "⧉ Can't update from here"
+~ Pre("") 102+43 "docker compose pull && docker compose up -d"

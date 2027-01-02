@@ -1,0 +1,13 @@
+---
+source: crates/frontend-telegram/src/commands/settings/bot/tests.rs
+expression: "edited(&tap(&h, OWNER, menu, \"botset:var:0\").await)"
+---
+⧉ All settings
+~ Heading 0+14 "⧉ All settings"
+[AI API KEY => botset:key:AI_API_KEY] [AI AUTO RUN => botset:key:AI_AUTO_RUN]
+[AI BASE URL => botset:key:AI_BASE_URL] [AI BOT DAILY TOKENS => botset:key:AI_BOT_DAILY_TOKENS]
+[AI CHAT => botset:key:AI_CHAT] [AI CLEAN NAMES => botset:key:AI_CLEAN_NAMES]
+[AI ENABLED => botset:key:AI_ENABLED] [AI FAST MODEL => botset:key:AI_FAST_MODEL]
+[AI MODEL => botset:key:AI_MODEL] [AI PROVIDER => botset:key:AI_PROVIDER]
+[← => botset:var:180] [1/19 => botset:var:all] [→ => botset:var:10]
+[← Back => botset:root]:Primary [✕ Close => botset:close]:Danger

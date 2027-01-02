@@ -1,0 +1,14 @@
+# Strings for /mirror and /leech and their argument parser.
+
+[args]
+bad_value = "The value of {flag} can't be used. Check it and send the command again."
+
+[tg_tasks]
+file_too_big = "That file is over {limit}. Send its link instead."
+ff_unknown = "No FFmpeg command is saved under: {keys}. See yours in /usetting, FF Media."
+bulk_empty = "Reply with -b to a message or a text file that has one link per line."
+cancel_multi = "Cancel the rest"
+multi_stopped = "The rest of these tasks won't start."
+multi_stopped_alert = "The rest won't start."
+multi_finished = "Nothing is left to cancel here."
+multi_cancelled = "The rest of these tasks were cancelled."

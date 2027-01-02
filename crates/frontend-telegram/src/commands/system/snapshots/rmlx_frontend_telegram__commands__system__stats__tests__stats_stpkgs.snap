@@ -1,0 +1,26 @@
+---
+source: crates/frontend-telegram/src/commands/system/stats.rs
+expression: sent(edit).1
+---
+⧉ Programs
+aria2        Not installed
+qBittorrent  Not installed
+SABnzbd+     Not installed
+rclone       Not installed
+yt-dlp       Not installed
+ffmpeg       Not installed
+7z           Not installed
+HatchZip     Not installed
+MegaSDK      Not installed
+~ Heading 0+10 "⧉ Programs"
+~ Blockquote { expandable: true } 11+242 "aria2\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Not installed\nqBittorrent\u{a0} Not installed\nSABnzbd+\u{a0}\u{a0}\u{a0}\u{a0} Not installed\nrclone\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Not installed\nyt-dlp\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Not installed\nffmpeg\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Not installed\n7z\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Not installed\nHatchZip\u{a0}\u{a0}\u{a0}\u{a0} Not installed\nMegaSDK\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Not installed"
+~ Code 11+12 "aria2\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 38+12 "qBittorrent\u{a0}"
+~ Code 65+12 "SABnzbd+\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 92+12 "rclone\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 119+12 "yt-dlp\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 146+12 "ffmpeg\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 173+12 "7z\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 200+12 "HatchZip\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 227+12 "MegaSDK\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+[← Back => stats:home]:Primary [✕ Close => stats:close]:Danger

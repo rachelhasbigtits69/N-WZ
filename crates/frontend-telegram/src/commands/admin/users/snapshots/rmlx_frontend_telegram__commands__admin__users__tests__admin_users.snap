@@ -1,0 +1,25 @@
+---
+source: crates/frontend-telegram/src/commands/admin/users/tests.rs
+expression: "run(&h, super::users, message(pm, OWNER, \"/users\", None)).await.unwrap()"
+---
+⧉ Users and chats ⟩ 7 saved
+101 ⟩ Owner
+105 ⟩ Sudo user
+55 ⟩ User
+201 ⟩ Sudo user
+202 ⟩ blocked, 1h 29m left
+
+Chats with access
+-300
+-100|7
+~ Heading 0+27 "⧉ Users and chats ⟩ 7 saved"
+~ Blockquote { expandable: false } 28+80 "101 ⟩ Owner\n105 ⟩ Sudo user\n55 ⟩ User\n201 ⟩ Sudo user\n202 ⟩ blocked, 1h 29m left"
+~ Code 28+3 "101"
+~ Code 40+3 "105"
+~ Code 56+2 "55"
+~ Code 66+3 "201"
+~ Code 82+3 "202"
+~ Bold 110+17 "Chats with access"
+~ Blockquote { expandable: false } 128+11 "-300\n-100|7"
+~ Code 128+4 "-300"
+~ Code 133+6 "-100|7"

@@ -1,0 +1,6 @@
+[gd]
+type = drive
+token = {}
+[u]
+type = union
+upstreams = gd:a gd:b:ro

@@ -1,0 +1,9 @@
+---
+source: crates/frontend-telegram/src/commands/tasks/destination/picker/remote/tests.rs
+expression: "accounts_page(&tr, &state, now)"
+---
+⧉ Choose an rclone config ⟩ to upload
+Closes in 4m
+~ Heading 0+37 "⧉ Choose an rclone config ⟩ to upload"
+[Bot's config => rcq:owner] [My config => rcq:user]
+[Cancel => rcq:cancel]:Danger

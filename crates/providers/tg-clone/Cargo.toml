@@ -1,0 +1,22 @@
+[package]
+name = "rmlx-provider-tg-clone"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish = false
+
+[dependencies]
+async-trait = "0.1.92"
+regex.workspace = true
+rmlx-telegram.workspace = true
+rmlx-tools.workspace = true
+rmlx-types.workspace = true
+tokio = { version = "1.54.1", features = ["time"] }
+tracing = { version = "0.1.44", default-features = false, features = ["std"] }
+vaegram = "0.4"
+
+[dev-dependencies]
+tokio = { version = "1.54.1", features = ["macros", "rt", "test-util"] }
+
+[lints]
+workspace = true

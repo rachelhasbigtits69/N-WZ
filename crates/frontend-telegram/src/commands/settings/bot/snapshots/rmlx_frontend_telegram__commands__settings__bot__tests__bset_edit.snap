@@ -1,0 +1,16 @@
+---
+source: crates/frontend-telegram/src/commands/settings/bot/tests.rs
+expression: "prompt(&h, menu, \"botset:edit:LEECH_PREFIX\").await"
+---
+⧉ LEECH_PREFIX
+Text put before each leeched file's caption.
+Now  [a]
+Send the new value as a message.
+❯ Time left  60 s
+~ Heading 0+14 "⧉ LEECH_PREFIX"
+~ Blockquote { expandable: true } 60+8 "Now\u{a0} [a]"
+~ Code 60+4 "Now\u{a0}"
+~ Code 65+3 "[a]"
+~ Code 102+12 "❯\u{a0}Time\u{a0}left\u{a0}"
+[Reset => botset:reset:LEECH_PREFIX]:Danger
+[← Back => botset:key:LEECH_PREFIX]:Primary [✕ Close => botset:close]:Danger

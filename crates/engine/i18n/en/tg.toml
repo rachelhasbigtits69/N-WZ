@@ -1,0 +1,20 @@
+# Strings for the Telegram frontend's shared parts: rendering, buttons, waiting for input.
+
+[tg.press]
+invalid = "This button doesn't work anymore. Send the command again."
+expired = "This menu is too old. Send the command again."
+not_yours = "Only the person who started this can use it."
+
+[tg]
+not_built = "This command isn't ready yet."
+
+[tg.refused]
+flood = "Telegram asks the bot to wait {seconds} s. Try again after that."
+gone = "The bot can't open that chat or message. Check that it still exists and that the bot is in the chat."
+too_big = "The file is over {limit}."
+other = "Telegram refused this. Try again later."
+
+[tg.input]
+time_left = "Time left"
+seconds = "{seconds} s"
+unlock_first = "Answer the bot's question about your passphrase first."

@@ -1,0 +1,11 @@
+---
+source: crates/frontend-telegram/src/commands/admin/broadcast.rs
+expression: "last(&sent).to_string().replace(&id, \"<id>\")"
+---
+⧉ Broadcast edited
+Messages changed: 2 of 2
+Broadcast id  <id>
+~ Heading 0+18 "⧉ Broadcast edited"
+~ Blockquote { expandable: true } 44+24 "Broadcast\u{a0}id\u{a0} <id>"
+~ Code 44+13 "Broadcast\u{a0}id\u{a0}"
+~ Code 58+10 "<id>"

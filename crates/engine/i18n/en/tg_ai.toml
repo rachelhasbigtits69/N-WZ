@@ -1,0 +1,10 @@
+# Strings for /ask, AI_CHAT, cards and "Why?" in Telegram.
+
+[tg_ai]
+not_built = "This bot has no AI assistant."
+title = "Ask the assistant"
+how = "Say what you want in your own words, or reply to a message with this command to ask about it."
+example = "{command} download this playlist as MP3"
+default_ask = "Help with the quoted message."
+empty = "The assistant gave no answer. Ask again in other words."
+why = "Why?"

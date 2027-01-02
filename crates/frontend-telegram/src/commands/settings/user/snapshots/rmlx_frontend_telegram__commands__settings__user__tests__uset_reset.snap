@@ -1,0 +1,9 @@
+---
+source: crates/frontend-telegram/src/commands/settings/user/tests.rs
+expression: "page(&h, menu, data).await"
+---
+⧉ Reset all settings
+This deletes all your settings, files and accounts saved in this bot. You cannot undo it.
+~ Heading 0+20 "⧉ Reset all settings"
+[Yes, Reset => userset:reset_all:yes]:Danger [Keep Them => userset:reset_all:no]
+[← Back => userset:page:main]:Primary [✕ Close => userset:close]:Danger

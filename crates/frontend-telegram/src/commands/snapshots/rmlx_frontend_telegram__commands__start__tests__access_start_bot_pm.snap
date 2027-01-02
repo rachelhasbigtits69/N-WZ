@@ -1,0 +1,22 @@
+---
+source: crates/frontend-telegram/src/commands/start.rs
+expression: "start(&h, STRANGER, \"\").await.1"
+---
+   ▄███████▄  RMLX
+  ███▀   ███  Hi, u
+  ██▄▄▄▄███▀  Version 1.2.3
+ ███▀▀███▀    Uptime 1h 30m
+ ██▀   ▀███▄  
+⮚ You're all set. Your files and links will arrive in this chat.
+~ Code 0+14 "\u{a0}\u{a0}\u{a0}▄███████▄\u{a0}\u{a0}"
+~ Bold 14+4 "RMLX"
+~ Code 19+14 "\u{a0}\u{a0}███▀\u{a0}\u{a0}\u{a0}███\u{a0}\u{a0}"
+~ Mention(202) 37+1 "u"
+~ Bold 37+1 "u"
+~ Code 39+14 "\u{a0}\u{a0}██▄▄▄▄███▀\u{a0}\u{a0}"
+~ Bold 61+5 "1.2.3"
+~ Code 67+14 "\u{a0}███▀▀███▀\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Bold 88+6 "1h 30m"
+~ Code 95+14 "\u{a0}██▀\u{a0}\u{a0}\u{a0}▀███▄\u{a0}\u{a0}"
+~ Italic 112+62 "You're all set. Your files and links will arrive in this chat."
+[Source -> https://github.com/SilentDemonSD/RMLX] [Updates -> https://t.me/WZMLX_Updates]

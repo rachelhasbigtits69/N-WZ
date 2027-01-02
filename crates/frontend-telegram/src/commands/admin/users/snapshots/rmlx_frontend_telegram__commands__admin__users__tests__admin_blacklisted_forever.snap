@@ -1,0 +1,7 @@
+---
+source: crates/frontend-telegram/src/commands/admin/users/tests.rs
+expression: "run(&h, super::blacklist,\nmessage(TOPIC, OWNER, \"/bl\", Some(OTHER))).await.unwrap()"
+---
+⧉ Blocked ⟩ 202 ⟩ until you unblock them
+~ Heading 0+40 "⧉ Blocked ⟩ 202 ⟩ until you unblock them"
+~ Code 12+3 "202"

@@ -1,0 +1,69 @@
+# Strings for /start, /login and the Telegram gate hook.
+
+[tg_access.start]
+hi = "Hi,"
+version = "Version"
+uptime = "Uptime"
+tasks = "Tasks"
+leech = "files to Telegram"
+mirror = "files to cloud"
+ytdlleech = "videos to Telegram"
+clone = "cloud to cloud"
+status = "running tasks"
+help = "Help"
+settings = "Settings"
+status_button = "Status"
+bot_pm = "You're all set. Your files and links will arrive in this chat."
+unauthorized = "You can't use this bot yet. Ask its owner for access, or run your own RMLX for free."
+repo = "Source"
+updates = "Updates"
+
+[tg_access.token]
+title = "One more tap"
+note = "Confirm below to use the bot."
+done = "You're in"
+done_note = "You can use the bot now."
+token = "Pass"
+validity = "Lasts"
+activate = "Confirm"
+activated = "Confirmed"
+
+[tg_access.not_yours]
+title = "This link belongs to someone else"
+hint = "Ask the bot for your own link."
+
+[tg_access.used]
+title = "This link was already used"
+hint = "Ask the bot for a new one."
+
+[tg_access.login]
+disabled = "This bot has no password login."
+title = "Sign in"
+usage = "Write the bot's password after the command."
+usage_cmd = "/login password"
+locked = "Too many wrong passwords. Try again in {time}."
+
+[tg_access.wrong]
+title = "Wrong password"
+hint = "Check it and try again."
+
+[tg_access.logged_in]
+title = "You are signed in"
+hint = "You can use the bot now."
+
+[tg_access.press]
+already = "This is already active."
+used = "This was already used. Ask for a new one."
+activated = "Done. You can use the bot now."
+
+[tg_access.checks]
+message = """
+Before you start:
+
+{checks}"""
+force_sub = "Join our channel to use the bot."
+join = "Join {title}"
+bot_pm = "Open a private chat with the bot and press Start."
+start_bot = "Start the bot"
+verify = "Confirm your access. It lasts {validity}."
+verify_button = "Confirm access"

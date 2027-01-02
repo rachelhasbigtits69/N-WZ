@@ -1,0 +1,16 @@
+---
+source: crates/frontend-telegram/src/commands/stream/tests.rs
+expression: "run(&h, \"-pl My Show https://t.me/c/1234/1-3\", None).await"
+---
+⧉ Your playlist is ready
+My Show
+6 KB
+Files     3 of 3
+Asked by  u101
+~ Heading 0+24 "⧉ Your playlist is ready"
+~ Code 25+7 "My Show"
+~ Blockquote { expandable: true } 38+31 "Files\u{a0}\u{a0}\u{a0}\u{a0} 3 of 3\nAsked\u{a0}by\u{a0} u101"
+~ Code 38+9 "Files\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 55+9 "Asked\u{a0}by\u{a0}"
+~ Mention(101) 65+4 "u101"
+[Open playlist -> https://x.example/playlist/<token>]:Primary [Share -> https://t.me/share/url?url=https://x.example/playlist/<token>]

@@ -1,0 +1,8 @@
+---
+source: crates/frontend-telegram/src/commands/tasks/destination/picker/remote/tests.rs
+expression: "accounts_page(&tr, &state, now)"
+---
+⧉ Choose a Google account ⟩ to upload
+Closes in 4m
+~ Heading 0+37 "⧉ Choose a Google account ⟩ to upload"
+[My account => gdq:user] [Cancel => gdq:cancel]:Danger

@@ -1,0 +1,9 @@
+---
+source: crates/frontend-telegram/src/commands/settings/user/tests.rs
+expression: "page(&h, menu, data).await"
+---
+⧉ This page does not exist
+nope
+~ Heading 0+26 "⧉ This page does not exist"
+~ Code 27+4 "nope"
+[← Back => userset:page:main]:Primary [✕ Close => userset:close]:Danger

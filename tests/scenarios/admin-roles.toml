@@ -1,0 +1,25 @@
+name = "admin-roles"
+
+[[step]]
+send = "/authorize 555"
+
+[[step]]
+expect = "admin_authorized"
+
+[[step]]
+send = "/addsudo 555"
+
+[[step]]
+expect = "admin_promoted"
+
+[[step]]
+send = "/rmblacklist 556"
+
+[[step]]
+expect = "admin_not_blacklisted"
+
+[[step]]
+send = "/blacklist 202"
+
+[[step]]
+expect = "admin_blacklisted_forever"

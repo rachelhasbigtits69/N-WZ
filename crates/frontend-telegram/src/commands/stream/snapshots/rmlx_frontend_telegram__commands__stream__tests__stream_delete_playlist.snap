@@ -1,0 +1,17 @@
+---
+source: crates/frontend-telegram/src/commands/stream/tests.rs
+expression: rendered
+---
+⧉ Links deleted
+My Show
+It no longer works.
+Type           Playlist
+Links deleted  2
+Asked by       u101
+~ Heading 0+15 "⧉ Links deleted"
+~ Code 16+7 "My Show"
+~ Blockquote { expandable: true } 44+60 "Type\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Playlist\nLinks\u{a0}deleted\u{a0} 2\nAsked\u{a0}by\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} u101"
+~ Code 44+14 "Type\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 68+14 "Links\u{a0}deleted\u{a0}"
+~ Code 85+14 "Asked\u{a0}by\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Mention(101) 100+4 "u101"

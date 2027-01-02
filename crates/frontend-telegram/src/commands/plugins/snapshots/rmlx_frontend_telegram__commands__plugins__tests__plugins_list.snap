@@ -1,0 +1,22 @@
+---
+source: crates/frontend-telegram/src/commands/plugins/tests.rs
+expression: "shows(&h, OWNER, *at, \"plugins:list\").await"
+---
+⧉ Installed plugins
+anilist    ⬟ On
+echo       ⬠ Waiting for approval
+imdb       ⬠ Off
+speedtest  ⬠ Not working  ·  the speedtest tool isn't installed
+~ Heading 0+19 "⧉ Installed plugins"
+~ Blockquote { expandable: true } 20+130 "anilist\u{a0}\u{a0}\u{a0} ⬟ On\necho\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} ⬠ Waiting for approval\nimdb\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} ⬠ Off\nspeedtest\u{a0} ⬠ Not working  ·  the speedtest tool isn't installed"
+~ Code 20+10 "anilist\u{a0}\u{a0}\u{a0}"
+~ Bold 33+2 "On"
+~ Code 36+10 "echo\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Italic 49+20 "Waiting for approval"
+~ Code 70+10 "imdb\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Italic 83+3 "Off"
+~ Code 87+10 "speedtest\u{a0}"
+~ Italic 100+50 "Not working  ·  the speedtest tool isn't installed"
+[⬟ anilist => plugins:view:anilist]:Success [⬠ echo => plugins:view:echo]
+[⬠ imdb => plugins:view:imdb] [⬠ speedtest => plugins:view:speedtest]
+[← Back => plugins:main]:Primary [✕ Close => plugins:close]:Danger

@@ -1,0 +1,27 @@
+---
+source: crates/frontend-telegram/src/commands/plugins/tests.rs
+expression: "shows(&h, SUDO, at, \"plugins:view:imdb\").await"
+---
+⧉ imdb ⟩ 1.0.0
+The imdb plugin.
+State     ⬠ Off
+Commands  /imdb
+Author    rmlx
+Source    SilentDemonSD/rmlx-plugins@imdb-v1.0.0
+Your id   7
+Owner id  101
+Only the bot's owner can change plugins.
+~ Heading 0+14 "⧉ imdb ⟩ 1.0.0"
+~ Code 9+5 "1.0.0"
+~ Blockquote { expandable: true } 32+121 "State\u{a0}\u{a0}\u{a0}\u{a0} ⬠ Off\nCommands\u{a0} /imdb\nAuthor\u{a0}\u{a0}\u{a0} rmlx\nSource\u{a0}\u{a0}\u{a0} SilentDemonSD/rmlx-plugins@imdb-v1.0.0\nYour\u{a0}id\u{a0}\u{a0} 7\nOwner\u{a0}id\u{a0} 101"
+~ Code 32+9 "State\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Italic 44+3 "Off"
+~ Code 48+9 "Commands\u{a0}"
+~ Code 64+9 "Author\u{a0}\u{a0}\u{a0}"
+~ Code 79+9 "Source\u{a0}\u{a0}\u{a0}"
+~ Code 89+38 "SilentDemonSD/rmlx-plugins@imdb-v1.0.0"
+~ Code 128+9 "Your\u{a0}id\u{a0}\u{a0}"
+~ Code 138+1 "7"
+~ Code 140+9 "Owner\u{a0}id\u{a0}"
+~ Code 150+3 "101"
+[← Back => plugins:list]:Primary [✕ Close => plugins:close]:Danger

@@ -1,0 +1,14 @@
+# Strings for Google Drive downloads.
+
+[dl_gdrive]
+bad_link = "This is not a Google Drive link."
+bad_token = "The Google account file can't be read: {error}"
+bad_accounts = "The service account file {file} can't be read: {error}"
+no_credentials = "No Google account is connected. Add a token.pickle, or turn on service accounts."
+no_accounts = "Service accounts are on, but there are no account files."
+not_found = "The file was not found, or this Google account can't open it."
+quota = "This file was downloaded too often today, so Google blocks it for now. Try again tomorrow."
+count_failed = "Google Drive answered with an error: {error}"
+failed = "{error}"
+delete_not_found = "The file was not found, or this Google account may not delete it."
+write = "Couldn't write the file: {error}"

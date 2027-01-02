@@ -1,0 +1,16 @@
+# Strings for Seedr.
+
+[tg_seedr]
+error = "{error}"
+cleared = "Seedr is empty now. Torrents deleted: {t}. Folders deleted: {f}."
+failed = "That didn't work: {error}"
+no_credentials = "Seedr needs your account. Add your Seedr email and password in /usetting, then try again."
+title = "Seedr links"
+bad_link = "Turns a torrent into direct download links, through your own Seedr account."
+example = "/seedrlink{suffix} magnet:?xt=urn:btih:..."
+processing = "Sending the link…"
+added = "Added"
+downloading = "Downloading"
+generating = "Making the links…"
+file = "File {number}"
+truncated = "More files are in the buttons below."

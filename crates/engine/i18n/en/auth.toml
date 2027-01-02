@@ -1,0 +1,10 @@
+# Strings for the engine's auth module.
+
+[auth]
+no_role = "You can't use this bot yet. Ask its owner for access."
+blacklisted = "You are blocked from using this bot."
+sudo_only = "Only sudo users and the owner can do this."
+owner_only = "Only the owner can do this."
+protected = "You can't do this to the owner or another sudo user."
+unavailable = "The bot can't check your access right now. Try again later."
+from_config = "This comes from the bot's settings (SUDO_USERS, AUTHORIZED_CHATS or BLACKLIST_USERS). Change it there."

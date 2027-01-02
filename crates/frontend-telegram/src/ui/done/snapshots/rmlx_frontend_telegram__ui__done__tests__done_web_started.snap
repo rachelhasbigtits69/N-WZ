@@ -1,0 +1,23 @@
+---
+source: crates/frontend-telegram/src/ui/done/tests.rs
+expression: started
+---
+⧉ Leech ⟩ Started
+❯ Source  Torrent
+❯ User    User
+Started   15/11/23, 03:43:20 AM
+In Mode   Torrent
+Out Mode  Telegram
+UserID    101
+~ Heading 0+17 "⧉ Leech ⟩ Started"
+~ Code 18+9 "❯\u{a0}Source\u{a0}"
+~ Link("https://t.me/share/url?url=magnet:finish") 28+7 "Torrent"
+~ Code 36+9 "❯\u{a0}User\u{a0}\u{a0}\u{a0}"
+~ Mention(101) 46+4 "User"
+~ Bold 46+4 "User"
+~ Blockquote { expandable: true } 51+82 "Started\u{a0}\u{a0} 15/11/23, 03:43:20 AM\nIn\u{a0}Mode\u{a0}\u{a0} Torrent\nOut\u{a0}Mode\u{a0} Telegram\nUserID\u{a0}\u{a0}\u{a0} 101"
+~ Code 51+9 "Started\u{a0}\u{a0}"
+~ Code 83+9 "In\u{a0}Mode\u{a0}\u{a0}"
+~ Code 101+9 "Out\u{a0}Mode\u{a0}"
+~ Code 120+9 "UserID\u{a0}\u{a0}\u{a0}"
+~ Code 130+3 "101"

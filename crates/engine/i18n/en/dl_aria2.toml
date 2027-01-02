@@ -1,0 +1,8 @@
+# Strings for aria2 downloads.
+
+[dl_aria2]
+failed = "{error}"
+dead = "Nobody is sharing this torrent now, so it can't be downloaded. Try another one."
+bad_link = "This link doesn't work. Check it and send it again."
+refused = "This link can't be downloaded: {reason}."
+none_selected = "No file was chosen, so nothing was downloaded."

@@ -1,0 +1,13 @@
+# Strings for /weblogin, the one-time web sign-in link.
+
+[tg_web]
+no_link = "No sign-in link"
+pm_only = "Send /weblogin in a private chat with the bot, so nobody else can use your link."
+not_personal = """
+Web sign-in is given to each person. Your Telegram id is {id}.
+Ask the owner or a sudo user to send /authorize{suffix} {id} -web, then send /weblogin{suffix} again."""
+no_base = "This bot has no web page yet. The owner has to set BASE_URL to its web address."
+needs_https = "The web address of this bot does not start with https, so browsers cannot keep you signed in. The owner has to change BASE_URL."
+link = "Sign in to the web panel"
+once = "Works once, for 5 minutes."
+open = "Sign in"

@@ -1,0 +1,6 @@
+# Strings for the file hosts.
+
+[tg_uphoster]
+change = "Upload To"
+select = "Upload To"
+last = "Keep at least one host on."

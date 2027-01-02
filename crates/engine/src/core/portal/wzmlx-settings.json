@@ -1,0 +1,12 @@
+{
+ "v": 1,
+ "kdf": "scrypt",
+ "n": 32768,
+ "r": 8,
+ "p": 1,
+ "salt": "CQ8zNniY+OR8at0uxcJkRA==",
+ "nonce": "CYfSVf8UNiD8fZJO",
+ "ct": "OFOpFJZpgfvZ9buD660AkCRL0dzfdf0/nJIWq7X9uSXxLOFnJaqff0G01+QNWwHJ7ahLa3KeCMidbVEjy+uRRyu1vmcFZ2/5vBAHClvlvulP6pMjUYoDgTpF3CftanPEMdhvE8i1ks5cmpzByG+/d/bw7gQ2pISbBT4gdA0vNG/3BjnDIoRn4tlBI9snsIcU/IqDIJMAcKmcjyMe7Bf4UBTQMtg27ki1Jk8FG9wk9PROEiLrjv6thV4FV0csthJtuIuibX5aJ1a3lKLSSchQuUcHQOLQAWasrTVLYBnvX2+8EDPkA3Rom3Y018ztrmrjs8jqutTR5YHuUI+vxiZFpdtUPFgSv+Z2aIb24Znx/MUXav+iwfNhPdVoUVBfaAJWcODeEpYu4hzMC7DYJ98sIQwGZc5f7tJTSlsZ9Ph6AZj7FzuNMknen1U37PyuvSB09tYBXD4Ty3agsBge28Wxxn1kemSfMcm9w74TiI8nJm30X3U15sy4jBxBGKBs4uGH+UTpqmNNPE5DB7wognMaNnhGkY6TZr8I5Mkefrfj3szroM70iiC7dvtYXBRJHpX4d/EaAuCs7ixdt0YC7JMZMA0uhP7GDlrI6uGc3b5mYnZuiVMBil9cJT8BYCMd6beqjHIRrMdmcKnlDDh+kHKtt0/yJsfASWuhYiCcT2KU",
+ "kind": "wzmlx-user-settings",
+ "count": 11
+}

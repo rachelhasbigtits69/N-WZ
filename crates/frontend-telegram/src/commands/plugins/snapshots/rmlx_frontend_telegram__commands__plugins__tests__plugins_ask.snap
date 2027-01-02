@@ -1,0 +1,18 @@
+---
+source: crates/frontend-telegram/src/commands/plugins/tests.rs
+expression: "asked(&h, *at, \"plugins:cfge:imdb:0\").await"
+---
+⧉ imdb settings
+The site's key.
+Setting  API_KEY
+Now      ***abcd
+Send the new value as a message.
+❯ Time left  120 s
+~ Heading 0+15 "⧉ imdb settings"
+~ Blockquote { expandable: true } 32+33 "Setting\u{a0} API_KEY\nNow\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} ***abcd"
+~ Code 32+8 "Setting\u{a0}"
+~ Code 41+7 "API_KEY"
+~ Code 49+8 "Now\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 58+7 "***abcd"
+~ Code 99+12 "❯\u{a0}Time\u{a0}left\u{a0}"
+[Cancel => plugins:stop:imdb]:Danger

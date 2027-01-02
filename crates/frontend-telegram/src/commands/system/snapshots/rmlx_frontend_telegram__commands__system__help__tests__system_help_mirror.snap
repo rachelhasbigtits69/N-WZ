@@ -1,0 +1,593 @@
+---
+source: crates/frontend-telegram/src/commands/system/help.rs
+expression: snapshot
+---
+⧉ Help ⟩ /leech
+/leech https://example.com/film.mkv
+❯ Short  /l
+❯ Or     reply to a link or file
+Options
+-n        Save it under another name
+-e  -z    Unpack an archive, or zip the files
+-s        Pick files before the download starts
+-up  -ud  Send it somewhere else this time
+Examples
+New name
+/leech link -n My film.mkv
+Unpack an archive that has a password
+/leech link -e password
+Choose files in a torrent
+/leech magnet -s
+The next 10 messages in one zip
+/leech -i 10 -m Holiday -z
+A list of links, one per line (reply to it)
+/leech -b
+~ Heading 0+15 "⧉ Help ⟩ /leech"
+~ Pre("") 16+35 "/leech https://example.com/film.mkv"
+~ Code 52+8 "❯\u{a0}Short\u{a0}"
+~ Code 61+2 "/l"
+~ Code 64+8 "❯\u{a0}Or\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Bold 97+7 "Options"
+~ Blockquote { expandable: true } 105+173 "-n\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Save it under another name\n-e\u{a0}\u{a0}-z\u{a0}\u{a0}\u{a0} Unpack an archive, or zip the files\n-s\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Pick files before the download starts\n-up\u{a0}\u{a0}-ud\u{a0} Send it somewhere else this time"
+~ Code 105+9 "-n\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 142+9 "-e\u{a0}\u{a0}-z\u{a0}\u{a0}\u{a0}"
+~ Code 188+9 "-s\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 236+9 "-up\u{a0}\u{a0}-ud\u{a0}"
+~ Bold 279+8 "Examples"
+~ Blockquote { expandable: true } 288+253 "New name\n/leech link -n My film.mkv\nUnpack an archive that has a password\n/leech link -e password\nChoose files in a torrent\n/leech magnet -s\nThe next 10 messages in one zip\n/leech -i 10 -m Holiday -z\nA list of links, one per line (reply to it)\n/leech -b"
+~ Bold 288+8 "New name"
+~ Code 297+26 "/leech link -n My film.mkv"
+~ Bold 324+37 "Unpack an archive that has a password"
+~ Code 362+23 "/leech link -e password"
+~ Bold 386+25 "Choose files in a torrent"
+~ Code 412+16 "/leech magnet -s"
+~ Bold 429+31 "The next 10 messages in one zip"
+~ Code 461+26 "/leech -i 10 -m Holiday -z"
+~ Bold 488+43 "A list of links, one per line (reply to it)"
+~ Code 532+9 "/leech -b"
+[More Options => help:opts:leech]:Primary
+[← All commands => help:guide:home]:Primary [✕ Close => help:close]:Danger
+
+=== opts:leech
+⧉ Help ⟩ /leech ⟩ Options
+-n        Save it under another name
+-e  -z    Unpack an archive, or zip the files
+-s        Pick files before the download starts
+-up  -ud  Send it somewhere else this time
+~ Heading 0+25 "⧉ Help ⟩ /leech ⟩ Options"
+~ Blockquote { expandable: true } 26+173 "-n\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Save it under another name\n-e\u{a0}\u{a0}-z\u{a0}\u{a0}\u{a0} Unpack an archive, or zip the files\n-s\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Pick files before the download starts\n-up\u{a0}\u{a0}-ud\u{a0} Send it somewhere else this time"
+~ Code 26+9 "-n\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 63+9 "-e\u{a0}\u{a0}-z\u{a0}\u{a0}\u{a0}"
+~ Code 109+9 "-s\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 157+9 "-up\u{a0}\u{a0}-ud\u{a0}"
+[Names and zip => help:grp:leech:0] [Torrents => help:grp:leech:1]
+[Many links => help:grp:leech:2] [Where and when => help:grp:leech:3]
+[Video and audio => help:grp:leech:4] [Telegram files => help:grp:leech:5]
+[Special links => help:grp:leech:6]
+[← Back => help:use:leech]:Primary [✕ Close => help:close]:Danger
+
+=== grp:leech:0
+⧉ Help ⟩ /leech ⟩ Names and zip
+-n      Save it under another name
+-e  -z  Unpack an archive, or zip the files
+-j      Join files that were split into parts
+-ns     Replace or remove words in file names
+~ Heading 0+31 "⧉ Help ⟩ /leech ⟩ Names and zip"
+~ Blockquote { expandable: true } 32+170 "-n\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Save it under another name\n-e\u{a0}\u{a0}-z\u{a0} Unpack an archive, or zip the files\n-j\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Join files that were split into parts\n-ns\u{a0}\u{a0}\u{a0}\u{a0} Replace or remove words in file names"
+~ Code 32+7 "-n\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 67+7 "-e\u{a0}\u{a0}-z\u{a0}"
+~ Code 111+7 "-j\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 157+7 "-ns\u{a0}\u{a0}\u{a0}\u{a0}"
+[New name => help:flag:leech:0] [Zip and unpack => help:flag:leech:1]
+[Join parts => help:flag:leech:2] [Replace words => help:flag:leech:3]
+[← Back => help:opts:leech]:Primary [✕ Close => help:close]:Danger
+
+=== grp:leech:1
+⧉ Help ⟩ /leech ⟩ Torrents
+-s       Pick files before the download starts
+-d       Keep sharing a torrent after the upload
+-stream  Download and send a big torrent in small steps
+-seedr   Let your Seedr account fetch the torrent
+~ Heading 0+26 "⧉ Help ⟩ /leech ⟩ Torrents"
+~ Blockquote { expandable: true } 27+201 "-s\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Pick files before the download starts\n-d\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Keep sharing a torrent after the upload\n-stream\u{a0} Download and send a big torrent in small steps\n-seedr\u{a0}\u{a0} Let your Seedr account fetch the torrent"
+~ Code 27+8 "-s\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 74+8 "-d\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 123+8 "-stream\u{a0}"
+~ Code 179+8 "-seedr\u{a0}\u{a0}"
+[Choose files => help:flag:leech:4] [Seed => help:flag:leech:5]
+[Few at a time => help:flag:leech:6] [Seedr => help:flag:leech:7]
+[← Back => help:opts:leech]:Primary [✕ Close => help:close]:Danger
+
+=== grp:leech:2
+⧉ Help ⟩ /leech ⟩ Many links
+-i  Do the same for the next messages too
+-b  Do every link in a message or text file
+-m  Put several links in one folder, sent as one task
+~ Heading 0+28 "⧉ Help ⟩ /leech ⟩ Many links"
+~ Blockquote { expandable: true } 29+139 "-i\u{a0} Do the same for the next messages too\n-b\u{a0} Do every link in a message or text file\n-m\u{a0} Put several links in one folder, sent as one task"
+~ Code 29+3 "-i\u{a0}"
+~ Code 71+3 "-b\u{a0}"
+~ Code 115+3 "-m\u{a0}"
+[Next messages => help:flag:leech:8] [List of links => help:flag:leech:9]
+[One folder => help:flag:leech:10]
+[← Back => help:opts:leech]:Primary [✕ Close => help:close]:Danger
+
+=== grp:leech:3
+⧉ Help ⟩ /leech ⟩ Where and when
+-up  -ud      Send it somewhere else this time
+-f  -fd  -fu  Start now, without waiting for other tasks
+-rcf          Extra rclone settings for this task
+~ Heading 0+32 "⧉ Help ⟩ /leech ⟩ Where and when"
+~ Blockquote { expandable: true } 33+153 "-up\u{a0}\u{a0}-ud\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Send it somewhere else this time\n-f\u{a0}\u{a0}-fd\u{a0}\u{a0}-fu\u{a0} Start now, without waiting for other tasks\n-rcf\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Extra rclone settings for this task"
+~ Code 33+13 "-up\u{a0}\u{a0}-ud\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 80+13 "-f\u{a0}\u{a0}-fd\u{a0}\u{a0}-fu\u{a0}"
+~ Code 137+13 "-rcf\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+[Upload place => help:flag:leech:11] [Skip the line => help:flag:leech:12]
+[RClone flags => help:flag:leech:13]
+[← Back => help:opts:leech]:Primary [✕ Close => help:close]:Danger
+
+=== grp:leech:4
+⧉ Help ⟩ /leech ⟩ Video and audio
+-cv  -ca  Change the video or audio format
+-ss       Take pictures from the video
+-sv       Make a short sample of the video
+-meta     Write title, artist and more into the file
+-ff       Run your own FFmpeg commands on the files
+~ Heading 0+33 "⧉ Help ⟩ /leech ⟩ Video and audio"
+~ Blockquote { expandable: true } 34+229 "-cv\u{a0}\u{a0}-ca\u{a0} Change the video or audio format\n-ss\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Take pictures from the video\n-sv\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Make a short sample of the video\n-meta\u{a0}\u{a0}\u{a0}\u{a0} Write title, artist and more into the file\n-ff\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Run your own FFmpeg commands on the files"
+~ Code 34+9 "-cv\u{a0}\u{a0}-ca\u{a0}"
+~ Code 77+9 "-ss\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 116+9 "-sv\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 159+9 "-meta\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 212+9 "-ff\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+[Convert => help:flag:leech:14] [Screenshots => help:flag:leech:15]
+[Short sample => help:flag:leech:16] [Metadata => help:flag:leech:17]
+[FFmpeg => help:flag:leech:18]
+[← Back => help:opts:leech]:Primary [✕ Close => help:close]:Danger
+
+=== grp:leech:5
+⧉ Help ⟩ /leech ⟩ Telegram files
+-doc  -med     Send as plain files, or as playable media
+-t             Use this picture as the cover
+-sp            Split big files into parts of this size
+-tl            Make the cover from several video pictures
+-bt  -ut  -hl  Send as the bot, the user account, or both
+~ Heading 0+32 "⧉ Help ⟩ /leech ⟩ Telegram files"
+~ Blockquote { expandable: true } 33+272 "-doc\u{a0}\u{a0}-med\u{a0}\u{a0}\u{a0}\u{a0} Send as plain files, or as playable media\n-t\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Use this picture as the cover\n-sp\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Split big files into parts of this size\n-tl\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Make the cover from several video pictures\n-bt\u{a0}\u{a0}-ut\u{a0}\u{a0}-hl\u{a0} Send as the bot, the user account, or both"
+~ Code 33+14 "-doc\u{a0}\u{a0}-med\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 90+14 "-t\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 135+14 "-sp\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 190+14 "-tl\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 248+14 "-bt\u{a0}\u{a0}-ut\u{a0}\u{a0}-hl\u{a0}"
+[File or media => help:flag:leech:19] [Thumbnail => help:flag:leech:20]
+[Part size => help:flag:leech:21] [Picture grid => help:flag:leech:22]
+[Who sends it => help:flag:leech:23]
+[← Back => help:opts:leech]:Primary [✕ Close => help:close]:Danger
+
+=== grp:leech:6
+⧉ Help ⟩ /leech ⟩ Special links
+t.me/...        Get files from a Telegram message link
+remote:path     Download from a cloud
+-au  -ap        User name and password of the site
+-h              Send your own headers with the request
+tp:  sa:  mtp:  Choose which Google account downloads
+-ad             Fetch it with AllDebrid
+-rd             Fetch it with Real-Debrid
+~ Heading 0+31 "⧉ Help ⟩ /leech ⟩ Special links"
+~ Blockquote { expandable: true } 32+334 "t.me/...\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Get files from a Telegram message link\nremote:path\u{a0}\u{a0}\u{a0}\u{a0} Download from a cloud\n-au\u{a0}\u{a0}-ap\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} User name and password of the site\n-h\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Send your own headers with the request\ntp:\u{a0}\u{a0}sa:\u{a0}\u{a0}mtp:\u{a0} Choose which Google account downloads\n-ad\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Fetch it with AllDebrid\n-rd\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} Fetch it with Real-Debrid"
+~ Code 32+15 "t.me/...\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 87+15 "remote:path\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 125+15 "-au\u{a0}\u{a0}-ap\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 176+15 "-h\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 231+15 "tp:\u{a0}\u{a0}sa:\u{a0}\u{a0}mtp:\u{a0}"
+~ Code 285+15 "-ad\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 325+15 "-rd\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+[Telegram links => help:flag:leech:24] [Cloud paths => help:flag:leech:25]
+[Password link => help:flag:leech:26] [Headers => help:flag:leech:27]
+[Drive account => help:flag:leech:28] [AllDebrid => help:flag:leech:29]
+[Real-Debrid => help:flag:leech:30]
+[← Back => help:opts:leech]:Primary [✕ Close => help:close]:Danger
+
+=== flag:leech:0
+⧉ New name ⟩ -n
+Save it under another name
+/leech link -n My film.mkv
+Doesn't work with torrents.
+~ Heading 0+15 "⧉ New name ⟩ -n"
+~ Code 13+2 "-n"
+~ Pre("") 43+26 "/leech link -n My film.mkv"
+~ Blockquote { expandable: true } 70+27 "Doesn't work with torrents."
+[← Back => help:grp:leech:0]:Primary [✕ Close => help:close]:Danger
+
+=== flag:leech:1
+⧉ Zip and unpack ⟩ -e  -z
+Unpack an archive, or zip the files
+/leech link -e
+/leech link -z
+With a password: -e password or -z password.
+Both together unpack first, then zip: -e -z newpassword.
+~ Heading 0+25 "⧉ Zip and unpack ⟩ -e  -z"
+~ Code 19+6 "-e  -z"
+~ Pre("") 62+29 "/leech link -e\n/leech link -z"
+~ Blockquote { expandable: true } 92+101 "With a password: -e password or -z password.\nBoth together unpack first, then zip: -e -z newpassword."
+[← Back => help:grp:leech:0]:Primary [✕ Close => help:close]:Danger
+
+=== flag:leech:2
+⧉ Join parts ⟩ -j
+Join files that were split into parts
+/leech link -j
+It works before unpacking and zipping.
+Parts in 3 messages, reply to the first: /leech -i 3 -j -m folder
+Parts in a list of links, reply to it: /leech -b -j -m folder
+~ Heading 0+17 "⧉ Join parts ⟩ -j"
+~ Code 15+2 "-j"
+~ Pre("") 56+14 "/leech link -j"
+~ Blockquote { expandable: true } 71+166 "It works before unpacking and zipping.\nParts in 3 messages, reply to the first: /leech -i 3 -j -m folder\nParts in a list of links, reply to it: /leech -b -j -m folder"
+[← Back => help:grp:leech:0]:Primary [✕ Close => help:close]:Danger
+
+=== flag:leech:3
+⧉ Replace words ⟩ -ns
+Replace or remove words in file names
+/leech link -ns old/new | sample/
+Form: word/new word/s. Put | between rules.
+Leave the new word empty to remove the word. The s at the end means big and small letters matter.
+script/code/s turns script into code. tea/ /s turns tea into a space. clone removes clone.
+Rules are patterns (regex), so put \ before these characters: \^$.|?*+()[]{}-
+Example: \[site\]/mine turns [site] into mine.
+~ Heading 0+21 "⧉ Replace words ⟩ -ns"
+~ Code 18+3 "-ns"
+~ Pre("") 60+33 "/leech link -ns old/new | sample/"
+~ Blockquote { expandable: true } 94+357 "Form: word/new word/s. Put | between rules.\nLeave the new word empty to remove the word. The s at the end means big and small letters matter.\nscript/code/s turns script into code. tea/ /s turns tea into a space. clone removes clone.\nRules are patterns (regex), so put \\ before these characters: \\^$.|?*+()[]{}-\nExample: \\[site\\]/mine turns [site] into mine."
+[← Back => help:grp:leech:0]:Primary [✕ Close => help:close]:Danger
+
+=== flag:leech:4
+⧉ Choose files ⟩ -s
+Pick files before the download starts
+/leech magnet -s
+For torrents, JDownloader links and Usenet files.
+~ Heading 0+19 "⧉ Choose files ⟩ -s"
+~ Code 17+2 "-s"
+~ Pre("") 58+16 "/leech magnet -s"
+~ Blockquote { expandable: true } 75+49 "For torrents, JDownloader links and Usenet files."
+[← Back => help:grp:leech:1]:Primary [✕ Close => help:close]:Danger
+
+=== flag:leech:5
+⧉ Seed ⟩ -d
+Keep sharing a torrent after the upload
+/leech magnet -d 0.7:10
+Form: ratio:minutes.
+-d 0.7 stops at that ratio, -d :10 stops after 10 minutes, -d 0.7:10 at whichever comes first.
+Without a number the bot's own limits are used.
+~ Heading 0+11 "⧉ Seed ⟩ -d"
+~ Code 9+2 "-d"
+~ Pre("") 52+23 "/leech magnet -d 0.7:10"
+~ Blockquote { expandable: true } 76+163 "Form: ratio:minutes.\n-d 0.7 stops at that ratio, -d :10 stops after 10 minutes, -d 0.7:10 at whichever comes first.\nWithout a number the bot's own limits are used."
+[← Back => help:grp:leech:1]:Primary [✕ Close => help:close]:Danger
+
+=== flag:leech:6
+⧉ Few at a time ⟩ -stream
+Download and send a big torrent in small steps
+/leech magnet -stream 3
+Takes 3 files, sends them, deletes them, then takes the next 3. Without a number it takes 1.
+A torrent that doesn't fit on the disk already goes this way when you leech it.
+Only for torrents to Telegram, and not with -d, -e, -z, -j, -m, -ad or -seedr.
+~ Heading 0+25 "⧉ Few at a time ⟩ -stream"
+~ Code 18+7 "-stream"
+~ Pre("") 73+23 "/leech magnet -stream 3"
+~ Blockquote { expandable: true } 97+251 "Takes 3 files, sends them, deletes them, then takes the next 3. Without a number it takes 1.\nA torrent that doesn't fit on the disk already goes this way when you leech it.\nOnly for torrents to Telegram, and not with -d, -e, -z, -j, -m, -ad or -seedr."
+[← Back => help:grp:leech:1]:Primary [✕ Close => help:close]:Danger
+
+=== flag:leech:7
+⧉ Seedr ⟩ -seedr
+Let your Seedr account fetch the torrent
+/leech magnet -seedr
+Good for slow torrents, or a server where torrents are blocked.
+Works with magnet links and .torrent links.
+Add your Seedr email and password in /usetting first.
+~ Heading 0+16 "⧉ Seedr ⟩ -seedr"
+~ Code 10+6 "-seedr"
+~ Pre("") 58+20 "/leech magnet -seedr"
+~ Blockquote { expandable: true } 79+161 "Good for slow torrents, or a server where torrents are blocked.\nWorks with magnet links and .torrent links.\nAdd your Seedr email and password in /usetting first."
+[← Back => help:grp:leech:1]:Primary [✕ Close => help:close]:Danger
+
+=== flag:leech:8
+⧉ Next messages ⟩ -i
+Do the same for the next messages too
+/leech -i 10
+Reply to the first link or file. The number says how many messages to take.
+~ Heading 0+20 "⧉ Next messages ⟩ -i"
+~ Code 18+2 "-i"
+~ Pre("") 59+12 "/leech -i 10"
+~ Blockquote { expandable: true } 72+75 "Reply to the first link or file. The number says how many messages to take."
+[← Back => help:grp:leech:2]:Primary [✕ Close => help:close]:Danger
+
+=== flag:leech:9
+⧉ List of links ⟩ -b
+Do every link in a message or text file
+/leech -b
+Reply to a text or .txt file with one link per line. A line can have its own options:
+link1 -n First film.mkv
+link2 -z -up remote:films
+Options after the command are used for all links.
+-b 5:20 takes lines 5 to 20, -b :20 the first 20, -b 5 from line 5 on.
+With -m all links share one upload place.
+~ Heading 0+20 "⧉ List of links ⟩ -b"
+~ Code 18+2 "-b"
+~ Pre("") 61+9 "/leech -b"
+~ Blockquote { expandable: true } 71+298 "Reply to a text or .txt file with one link per line. A line can have its own options:\nlink1 -n First film.mkv\nlink2 -z -up remote:films\nOptions after the command are used for all links.\n-b 5:20 takes lines 5 to 20, -b :20 the first 20, -b 5 from line 5 on.\nWith -m all links share one upload place."
+[← Back => help:grp:leech:2]:Primary [✕ Close => help:close]:Danger
+
+=== flag:leech:10
+⧉ One folder ⟩ -m
+Put several links in one folder, sent as one task
+/leech -i 10 -m Holiday
+One link in a new folder: /leech link -m Holiday
+A list of links: /leech -b -m Holiday
+In a list each line can name its own folder. Lines with the same name go together:
+link1 -m films
+link2 -m films
+link3 -m music
+~ Heading 0+17 "⧉ One folder ⟩ -m"
+~ Code 15+2 "-m"
+~ Pre("") 68+23 "/leech -i 10 -m Holiday"
+~ Blockquote { expandable: true } 92+214 "One link in a new folder: /leech link -m Holiday\nA list of links: /leech -b -m Holiday\nIn a list each line can name its own folder. Lines with the same name go together:\nlink1 -m films\nlink2 -m films\nlink3 -m music"
+[← Back => help:grp:leech:2]:Primary [✕ Close => help:close]:Danger
+
+=== flag:leech:11
+⧉ Upload place ⟩ -up  -ud
+Send it somewhere else this time
+/leech link -up remote:films
+/leech link -ud A
+Cloud
+-up gdl or -up rcl: choose with buttons
+-up remote:folder: a cloud folder, or a Google Drive folder id
+-up gd or -up rc: the bot's own Drive or cloud folder
+mtp: or mrcc: before it: your own token or cloud file from /usetting
+tp: or sa: before a Drive id: the owner's token or service accounts
+
+Telegram
+-up @name, an id, or pm for your private chat
+-up id|topic: a topic of a group
+b: before it sends as the bot, u: as the user account, h: as both by file size
+
+Named chats
+-ud A: a chat you named in /usetting, Leech, Dump Chats. Without a match you choose with buttons.
+~ Heading 0+25 "⧉ Upload place ⟩ -up  -ud"
+~ Code 17+8 "-up  -ud"
+~ Pre("") 59+46 "/leech link -up remote:films\n/leech link -ud A"
+~ Blockquote { expandable: true } 106+578 "Cloud\n-up gdl or -up rcl: choose with buttons\n-up remote:folder: a cloud folder, or a Google Drive folder id\n-up gd or -up rc: the bot's own Drive or cloud folder\nmtp: or mrcc: before it: your own token or cloud file from /usetting\ntp: or sa: before a Drive id: the owner's token or service accounts\n\nTelegram\n-up @name, an id, or pm for your private chat\n-up id|topic: a topic of a group\nb: before it sends as the bot, u: as the user account, h: as both by file size\n\nNamed chats\n-ud A: a chat you named in /usetting, Leech, Dump Chats. Without a match you choose with buttons."
+[← Back => help:grp:leech:3]:Primary [✕ Close => help:close]:Danger
+
+=== flag:leech:12
+⧉ Skip the line ⟩ -f  -fd  -fu
+Start now, without waiting for other tasks
+/leech link -f
+-fd skips only the download line, -fu only the upload line.
+~ Heading 0+30 "⧉ Skip the line ⟩ -f  -fd  -fu"
+~ Code 18+12 "-f  -fd  -fu"
+~ Pre("") 74+14 "/leech link -f"
+~ Blockquote { expandable: true } 89+59 "-fd skips only the download line, -fu only the upload line."
+[← Back => help:grp:leech:3]:Primary [✕ Close => help:close]:Danger
+
+=== flag:leech:13
+⧉ RClone flags ⟩ -rcf
+Extra rclone settings for this task
+/leech link -up remote:films -rcf --buffer-size:8M|--drive-starred-only
+Put | between flags and : between a flag and its value.
+They replace your saved flags, except --exclude.
+All flags: rclone.org/flags
+~ Heading 0+21 "⧉ RClone flags ⟩ -rcf"
+~ Code 17+4 "-rcf"
+~ Pre("") 58+71 "/leech link -up remote:films -rcf --buffer-size:8M|--drive-starred-only"
+~ Blockquote { expandable: true } 130+132 "Put | between flags and : between a flag and its value.\nThey replace your saved flags, except --exclude.\nAll flags: rclone.org/flags"
+[← Back => help:grp:leech:3]:Primary [✕ Close => help:close]:Danger
+
+=== flag:leech:14
+⧉ Convert ⟩ -cv  -ca
+Change the video or audio format
+/leech link -cv mp4
+/leech link -ca mp3
+Both together: -ca mp3 -cv mp4.
+Only some formats: -ca mp3 + flac ogg
+All but some formats: -cv mkv - webm flv
+~ Heading 0+20 "⧉ Convert ⟩ -cv  -ca"
+~ Code 12+8 "-cv  -ca"
+~ Pre("") 54+39 "/leech link -cv mp4\n/leech link -ca mp3"
+~ Blockquote { expandable: true } 94+110 "Both together: -ca mp3 -cv mp4.\nOnly some formats: -ca mp3 + flac ogg\nAll but some formats: -cv mkv - webm flv"
+[← Back => help:grp:leech:4]:Primary [✕ Close => help:close]:Danger
+
+=== flag:leech:15
+⧉ Screenshots ⟩ -ss
+Take pictures from the video
+/leech link -ss 6
+Without a number it takes 10. A folder of videos works too.
+~ Heading 0+19 "⧉ Screenshots ⟩ -ss"
+~ Code 16+3 "-ss"
+~ Pre("") 49+17 "/leech link -ss 6"
+~ Blockquote { expandable: true } 67+59 "Without a number it takes 10. A folder of videos works too."
+[← Back => help:grp:leech:4]:Primary [✕ Close => help:close]:Danger
+
+=== flag:leech:16
+⧉ Short sample ⟩ -sv
+Make a short sample of the video
+/leech link -sv 70:5
+Form: length:part, in seconds. Here 70 seconds made of 5 second parts.
+Without numbers it makes 60 seconds of 4 second parts. -sv 70 or -sv :5 sets only one.
+~ Heading 0+20 "⧉ Short sample ⟩ -sv"
+~ Code 17+3 "-sv"
+~ Pre("") 54+20 "/leech link -sv 70:5"
+~ Blockquote { expandable: true } 75+157 "Form: length:part, in seconds. Here 70 seconds made of 5 second parts.\nWithout numbers it makes 60 seconds of 4 second parts. -sv 70 or -sv :5 sets only one."
+[← Back => help:grp:leech:4]:Primary [✕ Close => help:close]:Danger
+
+=== flag:leech:17
+⧉ Metadata ⟩ -meta
+Write title, artist and more into the file
+/leech link -meta title={basename}|year={year}
+Form: key=value|key=value. For a | inside a value write \|.
+The bot fills these in:
+{filename} full name, {basename} name without extension, {extension}
+{year} year found in the name
+{audiolang} and {sublang} language of the audio or subtitles
+Different values for video, audio and subtitles: /usetting, FF Media.
+~ Heading 0+18 "⧉ Metadata ⟩ -meta"
+~ Code 13+5 "-meta"
+~ Pre("") 62+46 "/leech link -meta title={basename}|year={year}"
+~ Blockquote { expandable: true } 109+313 "Form: key=value|key=value. For a | inside a value write \\|.\nThe bot fills these in:\n{filename} full name, {basename} name without extension, {extension}\n{year} year found in the name\n{audiolang} and {sublang} language of the audio or subtitles\nDifferent values for video, audio and subtitles: /usetting, FF Media."
+[← Back => help:grp:leech:4]:Primary [✕ Close => help:close]:Danger
+
+=== flag:leech:18
+⧉ FFmpeg ⟩ -ff
+Run your own FFmpeg commands on the files
+/leech link -ff ["-i mltb.mkv -c copy -c:s srt mltb.mkv"]
+A list of commands, without the word ffmpeg. Or the name of a list you saved: -ff subtitle
+mltb stands for the file:
+mltb.mkv only mkv files, mltb.video every video, mltb.audio every audio
+mltb as output keeps the extension, mltb.mp3 makes an mp3
+Add -del to a command to delete the original file afterwards.
+["-i mltb.audio -c:a libmp3lame -q:a 2 mltb.mp3"] turns every audio file into mp3.
+~ Heading 0+14 "⧉ FFmpeg ⟩ -ff"
+~ Code 11+3 "-ff"
+~ Pre("") 57+57 "/leech link -ff [\"-i mltb.mkv -c copy -c:s srt mltb.mkv\"]"
+~ Blockquote { expandable: true } 115+391 "A list of commands, without the word ffmpeg. Or the name of a list you saved: -ff subtitle\nmltb stands for the file:\nmltb.mkv only mkv files, mltb.video every video, mltb.audio every audio\nmltb as output keeps the extension, mltb.mp3 makes an mp3\nAdd -del to a command to delete the original file afterwards.\n[\"-i mltb.audio -c:a libmp3lame -q:a 2 mltb.mp3\"] turns every audio file into mp3."
+[← Back => help:grp:leech:4]:Primary [✕ Close => help:close]:Danger
+
+=== flag:leech:19
+⧉ File or media ⟩ -doc  -med
+Send as plain files, or as playable media
+/leech link -doc
+~ Heading 0+28 "⧉ File or media ⟩ -doc  -med"
+~ Code 18+10 "-doc  -med"
+~ Pre("") 71+16 "/leech link -doc"
+[← Back => help:grp:leech:5]:Primary [✕ Close => help:close]:Danger
+
+=== flag:leech:20
+⧉ Thumbnail ⟩ -t
+Use this picture as the cover
+/leech link -t https://example.com/cover.jpg
+A picture link, or a link to a Telegram message with a picture. -t none sends it without a cover.
+~ Heading 0+16 "⧉ Thumbnail ⟩ -t"
+~ Code 14+2 "-t"
+~ Pre("") 47+44 "/leech link -t https://example.com/cover.jpg"
+~ Blockquote { expandable: true } 92+97 "A picture link, or a link to a Telegram message with a picture. -t none sends it without a cover."
+[← Back => help:grp:leech:5]:Primary [✕ Close => help:close]:Danger
+
+=== flag:leech:21
+⧉ Part size ⟩ -sp
+Split big files into parts of this size
+/leech link -sp 500mb
+Use mb or gb, or a number of bytes.
+~ Heading 0+17 "⧉ Part size ⟩ -sp"
+~ Code 14+3 "-sp"
+~ Pre("") 58+21 "/leech link -sp 500mb"
+~ Blockquote { expandable: true } 80+35 "Use mb or gb, or a number of bytes."
+[← Back => help:grp:leech:5]:Primary [✕ Close => help:close]:Danger
+
+=== flag:leech:22
+⧉ Picture grid ⟩ -tl
+Make the cover from several video pictures
+/leech link -tl 3x3
+Width x height: 3x3 is 3 pictures in a row and 3 rows.
+~ Heading 0+20 "⧉ Picture grid ⟩ -tl"
+~ Code 17+3 "-tl"
+~ Pre("") 64+19 "/leech link -tl 3x3"
+~ Blockquote { expandable: true } 84+54 "Width x height: 3x3 is 3 pictures in a row and 3 rows."
+[← Back => help:grp:leech:5]:Primary [✕ Close => help:close]:Danger
+
+=== flag:leech:23
+⧉ Who sends it ⟩ -bt  -ut  -hl
+Send as the bot, the user account, or both
+/leech link -hl
+-bt the bot only
+-ut the user account only
+-hl both: the user account for files over 2 GB, the bot for the rest
+~ Heading 0+30 "⧉ Who sends it ⟩ -bt  -ut  -hl"
+~ Code 17+13 "-bt  -ut  -hl"
+~ Pre("") 74+15 "/leech link -hl"
+~ Blockquote { expandable: true } 90+111 "-bt the bot only\n-ut the user account only\n-hl both: the user account for files over 2 GB, the bot for the rest"
+[← Back => help:grp:leech:5]:Primary [✕ Close => help:close]:Danger
+
+=== flag:leech:24
+⧉ Telegram links ⟩ t.me/...
+Get files from a Telegram message link
+/leech https://t.me/channel/100-150
+Public chat: https://t.me/channel/100
+Private chat: https://t.me/c/1234567/100
+Private messages: tg://openmessage?user_id=123&message_id=100
+100-150 takes a range. Send the range as a message and reply to it with the command.
+Some chats need a user session, which you add in /usetting.
+~ Heading 0+27 "⧉ Telegram links ⟩ t.me/..."
+~ Code 19+8 "t.me/..."
+~ Pre("") 67+35 "/leech https://t.me/channel/100-150"
+~ Blockquote { expandable: true } 103+285 "Public chat: https://t.me/channel/100\nPrivate chat: https://t.me/c/1234567/100\nPrivate messages: tg://openmessage?user_id=123&message_id=100\n100-150 takes a range. Send the range as a message and reply to it with the command.\nSome chats need a user session, which you add in /usetting."
+[← Back => help:grp:leech:6]:Primary [✕ Close => help:close]:Danger
+
+=== flag:leech:25
+⧉ Cloud paths ⟩ remote:path
+Download from a cloud
+/leech remote:films/film.mkv
+rcl instead of a path lets you choose with buttons.
+mrcc:remote:path uses your own cloud file from /usetting.
+~ Heading 0+27 "⧉ Cloud paths ⟩ remote:path"
+~ Code 16+11 "remote:path"
+~ Pre("") 50+28 "/leech remote:films/film.mkv"
+~ Blockquote { expandable: true } 79+109 "rcl instead of a path lets you choose with buttons.\nmrcc:remote:path uses your own cloud file from /usetting."
+[← Back => help:grp:leech:6]:Primary [✕ Close => help:close]:Danger
+
+=== flag:leech:26
+⧉ Password link ⟩ -au  -ap
+User name and password of the site
+/leech link -au name -ap password
+~ Heading 0+26 "⧉ Password link ⟩ -au  -ap"
+~ Code 18+8 "-au  -ap"
+~ Pre("") 62+33 "/leech link -au name -ap password"
+[← Back => help:grp:leech:6]:Primary [✕ Close => help:close]:Danger
+
+=== flag:leech:27
+⧉ Headers ⟩ -h
+Send your own headers with the request
+/leech link -h Referer: https://example.com
+For more than one: -h key: value key1: value1
+~ Heading 0+14 "⧉ Headers ⟩ -h"
+~ Code 12+2 "-h"
+~ Pre("") 54+43 "/leech link -h Referer: https://example.com"
+~ Blockquote { expandable: true } 98+45 "For more than one: -h key: value key1: value1"
+[← Back => help:grp:leech:6]:Primary [✕ Close => help:close]:Danger
+
+=== flag:leech:28
+⧉ Drive account ⟩ tp:  sa:  mtp:
+Choose which Google account downloads
+/leech mtp:https://drive.google.com/file/d/...
+Put it before a Drive link or id:
+tp: the owner's token
+sa: the service accounts
+mtp: your own token from /usetting
+mrcc: your own cloud file, before remote:path
+~ Heading 0+32 "⧉ Drive account ⟩ tp:  sa:  mtp:"
+~ Code 18+14 "tp:  sa:  mtp:"
+~ Pre("") 71+46 "/leech mtp:https://drive.google.com/file/d/..."
+~ Blockquote { expandable: true } 118+161 "Put it before a Drive link or id:\ntp: the owner's token\nsa: the service accounts\nmtp: your own token from /usetting\nmrcc: your own cloud file, before remote:path"
+[← Back => help:grp:leech:6]:Primary [✕ Close => help:close]:Danger
+
+=== flag:leech:29
+⧉ AllDebrid ⟩ -ad
+Fetch it with AllDebrid
+/leech link -ad
+For file hosts, and for magnets and torrent files. A slow or dead torrent often works this way.
+Needs the AllDebrid plugin with your API key.
+~ Heading 0+17 "⧉ AllDebrid ⟩ -ad"
+~ Code 14+3 "-ad"
+~ Pre("") 42+15 "/leech link -ad"
+~ Blockquote { expandable: true } 58+141 "For file hosts, and for magnets and torrent files. A slow or dead torrent often works this way.\nNeeds the AllDebrid plugin with your API key."
+[← Back => help:grp:leech:6]:Primary [✕ Close => help:close]:Danger
+
+=== flag:leech:30
+⧉ Real-Debrid ⟩ -rd
+Fetch it with Real-Debrid
+/leech link -rd
+Uses the bot owner's account. A torrent it doesn't have ready goes to the normal torrent engine.
+Without -rd a torrent is never sent there. Needs the Real-Debrid plugin with an API key.
+~ Heading 0+19 "⧉ Real-Debrid ⟩ -rd"
+~ Code 16+3 "-rd"
+~ Pre("") 46+15 "/leech link -rd"
+~ Blockquote { expandable: true } 62+185 "Uses the bot owner's account. A torrent it doesn't have ready goes to the normal torrent engine.\nWithout -rd a torrent is never sent there. Needs the Real-Debrid plugin with an API key."
+[← Back => help:grp:leech:6]:Primary [✕ Close => help:close]:Danger

@@ -1,0 +1,17 @@
+---
+source: crates/frontend-telegram/src/commands/system/stats.rs
+expression: sent(edit).1
+---
+⧉ Processes
+Press a number to stop that process.
+1  rmlx  CPU 8.5% · RAM 0.3% · pid 4242
+2  aria2c  CPU 2.0% · RAM 1.5% · pid 77
+~ Heading 0+11 "⧉ Processes"
+~ Blockquote { expandable: true } 49+79 "1\u{a0} rmlx  CPU 8.5% · RAM 0.3% · pid 4242\n2\u{a0} aria2c  CPU 2.0% · RAM 1.5% · pid 77"
+~ Code 49+2 "1\u{a0}"
+~ Code 52+4 "rmlx"
+~ Code 89+2 "2\u{a0}"
+~ Code 92+6 "aria2c"
+[⟳ Refresh => stats:systasks]:Primary
+[1 => stats:killproc:4242] [2 => stats:killproc:77]
+[← Back => stats:home]:Primary [✕ Close => stats:close]:Danger

@@ -1,0 +1,13 @@
+---
+source: crates/frontend-telegram/src/commands/settings/bot/tests.rs
+expression: "edited(&tap(&h, OWNER, menu, \"botset:key:BOT_PM\").await)"
+---
+⧉ BOT_PM
+Also send finished files and links to the user's PM.
+Now  ⬟ On
+~ Heading 0+8 "⧉ BOT_PM"
+~ Blockquote { expandable: true } 62+9 "Now\u{a0} ⬟ On"
+~ Code 62+4 "Now\u{a0}"
+~ Bold 69+2 "On"
+[On => botset:bool:BOT_PM:on]:Success [Off => botset:bool:BOT_PM:off]
+[← Back => botset:var:20]:Primary [✕ Close => botset:close]:Danger

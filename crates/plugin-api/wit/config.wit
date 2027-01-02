@@ -1,0 +1,25 @@
+// The plugin's own settings from its `config_schema`. `get`: a setting's value; an unset one reads as its default.
+
+/// The plugin's own settings: those in `config_schema` of `plugin.toml`. The owner changes them in `/plugins`.
+interface config {
+    /// A setting's value. The case follows the setting's `type`, with one exception: a `float` setting whose `default`
+    /// is written without a point, such as `2`, arrives as an `integer`.
+    variant value {
+        /// A setting of the type `integer`.
+        integer(s64),
+        /// A setting of the type `float`.
+        float(f64),
+        /// A setting of the type `string`, secret or not.
+        text(string),
+        /// A setting of the type `boolean`.
+        boolean(bool),
+        /// A setting of the type `list`.
+        %list(list<string>),
+    }
+
+    /// Reads one setting: the owner's value, or else the `default` in `plugin.toml`.
+    ///
+    /// None when the setting has neither, or when `key` isn't in `config_schema`. A plugin can't read the bot's
+    /// settings or another plugin's.
+    get: func(key: string) -> option<value>;
+}

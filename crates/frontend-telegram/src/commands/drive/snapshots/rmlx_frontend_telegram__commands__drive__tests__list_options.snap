@@ -1,0 +1,13 @@
+---
+source: crates/frontend-telegram/src/commands/drive/tests.rs
+expression: rendered
+---
+⧉ Google Drive search
+money heist
+What are you looking for?
+~ Heading 0+21 "⧉ Google Drive search"
+~ Code 22+11 "money heist"
+[Folders => gdlist:folders:True False] [Files => gdlist:files:True False]
+[Files and folders => gdlist:both:True False]:Primary
+[⬟ Inside folders => gdlist:rec:True False]:Success [⬠ My own Drive => gdlist:ut:True False]
+[Cancel => gdlist:cancel:True False]:Danger

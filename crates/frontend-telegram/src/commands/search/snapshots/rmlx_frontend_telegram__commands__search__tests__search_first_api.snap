@@ -1,0 +1,12 @@
+---
+source: crates/frontend-telegram/src/commands/search/tests.rs
+expression: sent(first).1
+---
+⧉ Torrent search
+dune
+Choose a site.
+~ Heading 0+16 "⧉ Torrent search"
+~ Code 17+4 "dune"
+[1337x => torser:site:torrent-api 1337x apisearch] [Piratebay => torser:site:torrent-api piratebay apisearch]
+[All sites => torser:site:torrent-api all apisearch]:Primary
+[Cancel => torser:cancel]:Danger

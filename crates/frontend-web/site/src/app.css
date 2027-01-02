@@ -1,0 +1,53 @@
+/* Tailwind with RMLX's names: `bg-card`, `text-muted`, `border-line` and the rest are the colours of assets/theme.css,
+   so a page never writes a colour or a light and dark variant itself. */
+
+@import 'tailwindcss';
+
+@theme inline {
+    --color-*: initial;
+    --color-transparent: transparent;
+    --color-current: currentColor;
+    --color-bg: var(--bg);
+    --color-side: var(--side);
+    --color-card: var(--card);
+    --color-raised: var(--raised);
+    --color-hover: var(--hover);
+    --color-float: var(--float);
+    --color-field: var(--field);
+    --color-track: var(--track);
+    --color-off: var(--off);
+    --color-knob: var(--knob);
+    --color-tint: var(--tint);
+    --color-line: var(--line);
+    --color-line-strong: var(--line-strong);
+    --color-line-hover: var(--line-hover);
+    --color-scrim: var(--scrim);
+    --color-text: var(--text);
+    --color-muted: var(--muted);
+    --color-faint: var(--faint);
+    --color-accent: var(--accent);
+    --color-accent-high: var(--accent-high);
+    --color-accent-soft: var(--accent-soft);
+    --color-accent-text: var(--accent-text);
+    --color-on-accent: var(--on-accent);
+    --color-good: var(--good);
+    --color-bad: var(--bad);
+    --color-warn: var(--warn);
+    --font-sans: var(--font);
+    --font-mono: var(--font);
+    --shadow-float: 0 12px 32px var(--shade);
+    --radius-field: 10px;
+    --radius-card: 14px;
+}
+
+@layer base {
+    html { color: var(--text); background: var(--bg); font-size: 16px; }
+    body { min-height: 100dvh; font-size: 0.9375rem; line-height: 1.55; -webkit-font-smoothing: antialiased; }
+    h1 { font-size: 1.625rem; font-weight: 700; letter-spacing: -0.02em; line-height: 1.25; }
+    h2 { font-size: 1rem; font-weight: 600; }
+    b, strong { font-weight: 600; }
+    button:not(:disabled), [role='button'], label:has(input) { cursor: pointer; }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    ::placeholder { color: var(--faint); opacity: 1; }
+    @media (prefers-reduced-motion: reduce) { *, ::before, ::after { animation: none !important; transition: none !important; } }
+}

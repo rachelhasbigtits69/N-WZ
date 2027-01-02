@@ -1,0 +1,4 @@
+RMLX system test fixture.
+
+The fixture service serves this file, the bot downloads it through `rmlx test-task`, the test uploader keeps it,
+and the check compares the copy with this original by its SHA-256 hash. Change it freely: nothing records its hash.

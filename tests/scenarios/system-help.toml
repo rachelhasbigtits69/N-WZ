@@ -1,0 +1,8 @@
+name = "system-help"
+config = "CMD_SUFFIX = \"1\""
+
+[[step]]
+send = "/help1"
+
+[[step]]
+expect = "system_help"

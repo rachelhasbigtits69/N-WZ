@@ -1,0 +1,9 @@
+# Strings for probing, thumbnails and screenshots.
+
+[media]
+tool_missing = "{tool} is not installed, so this step can't run."
+probe_failed = "The details of this file could not be read. It may be damaged."
+ffmpeg_failed = "The video or audio could not be converted."
+thumbnail_failed = "The thumbnail couldn't be made."
+image_too_large = "The image is too large. It may have at most 20 MiB and 50 megapixels."
+not_an_image = "This is not an image."

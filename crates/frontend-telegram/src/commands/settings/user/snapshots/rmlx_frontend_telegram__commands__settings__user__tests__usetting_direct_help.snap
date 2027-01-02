@@ -1,0 +1,43 @@
+---
+source: crates/frontend-telegram/src/commands/settings/user/tests.rs
+expression: direct_help(&h).await
+---
+⧉ Quick set
+Send the value as a message, then reply to it with one of these commands. The setting changes at once, without the menu.
+/us1 -s prefix
+Thumbnail     /us1 -s thumb
+Prefix        /us1 -s prefix
+Suffix        /us1 -s suffix
+Caption       /us1 -s cap
+Options       /us1 -s yt_opt
+Dump Chats    /us1 -s dump
+Rename Rules  /us1 -s lremname
+Metadata      /us1 -s lmeta
+Prefix        /us1 -s mprefix
+Suffix        /us1 -s msuffix
+Rename Rules  /us1 -s mremname
+~ Heading 0+11 "⧉ Quick set"
+~ Pre("") 133+14 "/us1 -s prefix"
+~ Blockquote { expandable: true } 148+317 "Thumbnail\u{a0}\u{a0}\u{a0}\u{a0} /us1 -s thumb\nPrefix\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} /us1 -s prefix\nSuffix\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} /us1 -s suffix\nCaption\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} /us1 -s cap\nOptions\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} /us1 -s yt_opt\nDump\u{a0}Chats\u{a0}\u{a0}\u{a0} /us1 -s dump\nRename\u{a0}Rules\u{a0} /us1 -s lremname\nMetadata\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} /us1 -s lmeta\nPrefix\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} /us1 -s mprefix\nSuffix\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} /us1 -s msuffix\nRename\u{a0}Rules\u{a0} /us1 -s mremname"
+~ Code 148+13 "Thumbnail\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 162+13 "/us1 -s thumb"
+~ Code 176+13 "Prefix\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 190+14 "/us1 -s prefix"
+~ Code 205+13 "Suffix\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 219+14 "/us1 -s suffix"
+~ Code 234+13 "Caption\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 248+11 "/us1 -s cap"
+~ Code 260+13 "Options\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 274+14 "/us1 -s yt_opt"
+~ Code 289+13 "Dump\u{a0}Chats\u{a0}\u{a0}\u{a0}"
+~ Code 303+12 "/us1 -s dump"
+~ Code 316+13 "Rename\u{a0}Rules\u{a0}"
+~ Code 330+16 "/us1 -s lremname"
+~ Code 347+13 "Metadata\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 361+13 "/us1 -s lmeta"
+~ Code 375+13 "Prefix\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 389+15 "/us1 -s mprefix"
+~ Code 405+13 "Suffix\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 419+15 "/us1 -s msuffix"
+~ Code 435+13 "Rename\u{a0}Rules\u{a0}"
+~ Code 449+16 "/us1 -s mremname"

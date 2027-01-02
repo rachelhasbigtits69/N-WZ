@@ -1,0 +1,18 @@
+# Strings for /lockmysession, the session steps on the Clone page of /usetting and the passphrase prompt.
+
+[tg_session]
+cancel = "Cancel"
+purged = "Session locked"
+purged_about = "The bot forgot the key to your Telegram session. Running tasks will still finish."
+purged_alert = "Your Telegram session is locked. Running tasks will still finish."
+private_only = "Open a private chat with the bot to set your session."
+step_passphrase = "⧉ <b>Telegram session</b> ⟩ step 1 of 2\nChoose a passphrase of at least 8 characters and send it here within 2 minutes.\nThe bot never saves it. If you lose it, you have to set the session again."
+step_session = "⧉ <b>Telegram session</b> ⟩ step 2 of 2\nNow send your session string (Pyrogram V2) within 2 minutes. You can make one with /exportsession.\nThe bot deletes your message at once."
+failed = "Session not saved"
+short_passphrase = "The passphrase needs at least 8 characters. Press the button again and choose a longer one."
+not_session = "That is not a session string. Make one with /exportsession, then try again."
+sealed = "Session saved"
+sealed_about = "It is locked with your passphrase, and open for now. You can lock it on the Clone page."
+locked = "Locked"
+unlocked = "Open, {left} left"
+lock_now = "Lock Session"

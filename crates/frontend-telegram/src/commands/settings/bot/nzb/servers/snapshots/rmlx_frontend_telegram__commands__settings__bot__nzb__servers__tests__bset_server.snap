@@ -1,0 +1,12 @@
+---
+source: crates/frontend-telegram/src/commands/settings/bot/nzb/servers/tests.rs
+expression: page
+---
+⧉ main ⟩ Usenet servers
+Tap an option to see its value.
+~ Heading 0+23 "⧉ main ⟩ Usenet servers"
+[name => botset:nzb:sev:0:v:name] [host => botset:nzb:sev:0:v:host]
+[username => botset:nzb:sev:0:v:username] [password => botset:nzb:sev:0:v:password]
+[port => botset:nzb:sev:0:v:port] [connections => botset:nzb:sev:0:v:connections]
+[Change options => botset:nzb:ser:0:0:e]:Primary [Remove server => botset:nzb:rem:0]:Danger
+[← Back => botset:nzb:srv:0:v]:Primary [✕ Close => botset:close]:Danger

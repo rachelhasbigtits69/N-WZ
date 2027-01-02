@@ -1,0 +1,19 @@
+# yt-dlp cases: the flags /ytdl's help lists (`-opt` takes a yt-dlp Python dict, `-s` shows the quality buttons).
+
+[[case]]
+name = "ytdl_720p"
+request = "download https://www.youtube.com/watch?v=dQw4w9WgXcQ in 720p please"
+role = "user"
+expect = { tool = "submit", input = { link = "https://www.youtube.com/watch?v=dQw4w9WgXcQ", args = '-opt {"format": "bestvideo[height<=720]+bestaudio/best[height<=720]"}' } }
+
+[[case]]
+name = "ytdl_audio_mp3"
+request = "grab just the audio from https://www.youtube.com/watch?v=aqz-KE-bpKQ as an mp3"
+role = "user"
+expect = { tool = "submit", input = { link = "https://www.youtube.com/watch?v=aqz-KE-bpKQ", args = '-opt {"format": "bestaudio", "postprocessors": [{"key": "FFmpegExtractAudio", "preferredcodec": "mp3"}]}' } }
+
+[[case]]
+name = "ytdl_quality_buttons"
+request = "for https://youtu.be/aqz-KE-bpKQ let me pick the video quality myself before it downloads"
+role = "user"
+expect = { tool = "submit", input = { link = "https://youtu.be/aqz-KE-bpKQ", args = "-s" } }

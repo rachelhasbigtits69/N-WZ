@@ -1,0 +1,34 @@
+---
+source: crates/frontend-telegram/src/commands/start.rs
+expression: "start(&h, OWNER, \"\").await.1"
+---
+   ▄███████▄  RMLX
+  ███▀   ███  Hi, u
+  ██▄▄▄▄███▀  Version 1.2.3
+ ███▀▀███▀    Uptime 1h 30m
+ ██▀   ▀███▄  Tasks 0
+/leech      files to Telegram
+/mirror     files to cloud
+/ytdlleech  videos to Telegram
+/clone      cloud to cloud
+/status     running tasks
+~ Code 0+14 "\u{a0}\u{a0}\u{a0}▄███████▄\u{a0}\u{a0}"
+~ Bold 14+4 "RMLX"
+~ Code 19+14 "\u{a0}\u{a0}███▀\u{a0}\u{a0}\u{a0}███\u{a0}\u{a0}"
+~ Mention(101) 37+1 "u"
+~ Bold 37+1 "u"
+~ Code 39+14 "\u{a0}\u{a0}██▄▄▄▄███▀\u{a0}\u{a0}"
+~ Bold 61+5 "1.2.3"
+~ Code 67+14 "\u{a0}███▀▀███▀\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Bold 88+6 "1h 30m"
+~ Code 95+14 "\u{a0}██▀\u{a0}\u{a0}\u{a0}▀███▄\u{a0}\u{a0}"
+~ Bold 115+1 "0"
+~ Blockquote { expandable: true } 117+140 "/leech\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} files to Telegram\n/mirror\u{a0}\u{a0}\u{a0}\u{a0} files to cloud\n/ytdlleech\u{a0} videos to Telegram\n/clone\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} cloud to cloud\n/status\u{a0}\u{a0}\u{a0}\u{a0} running tasks"
+~ Code 117+11 "/leech\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 147+11 "/mirror\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 174+11 "/ytdlleech\u{a0}"
+~ Code 205+11 "/clone\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 232+11 "/status\u{a0}\u{a0}\u{a0}\u{a0}"
+[Help => run:cmd:help]:Primary [Settings => run:cmd:usetting]:Primary
+[Status => run:cmd:status]
+[Source -> https://github.com/SilentDemonSD/RMLX] [Updates -> https://t.me/WZMLX_Updates]

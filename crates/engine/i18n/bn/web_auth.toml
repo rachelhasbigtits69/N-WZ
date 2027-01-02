@@ -1,0 +1,7 @@
+# Strings for web login, sessions and API tokens, in Bengali; a missing key falls back to en.
+
+[web_auth]
+failed = "The link or password is wrong, used or expired."
+no_session = "No such session."
+no_token = "No such token."
+not_by_token = "Sessions and tokens are managed from the web pages, not with a token."

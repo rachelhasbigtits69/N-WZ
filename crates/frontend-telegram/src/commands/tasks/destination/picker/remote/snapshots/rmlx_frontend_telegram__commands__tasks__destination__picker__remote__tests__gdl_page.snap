@@ -1,0 +1,28 @@
+---
+source: crates/frontend-telegram/src/commands/tasks/destination/picker/remote/tests.rs
+expression: "page(&by(&h, &actor, &tr), &state).await"
+---
+⧉ Choose a folder ⟩ to upload
+Items: 8  ·  page 1 of 2  ·  closes in 4m
+Path  f0
+Showing    folders
+Folder ID  f0
+Account    My account
+~ Heading 0+29 "⧉ Choose a folder ⟩ to upload"
+~ Blockquote { expandable: true } 72+8 "Path\u{a0} f0"
+~ Code 72+5 "Path\u{a0}"
+~ Code 78+2 "f0"
+~ Blockquote { expandable: true } 81+54 "Showing\u{a0}\u{a0}\u{a0} folders\nFolder\u{a0}ID\u{a0} f0\nAccount\u{a0}\u{a0}\u{a0} My account"
+~ Code 81+10 "Showing\u{a0}\u{a0}\u{a0}"
+~ Code 100+10 "Folder\u{a0}ID\u{a0}"
+~ Code 111+2 "f0"
+~ Code 114+10 "Account\u{a0}\u{a0}\u{a0}"
+[› f0 => gdq:pa:fo 0]
+[› f1 => gdq:pa:fo 1]
+[› f2 => gdq:pa:fo 2]
+[› f3 => gdq:pa:fo 3]
+[› f4 => gdq:pa:fo 4]
+[› f5 => gdq:pa:fo 5]
+[← => gdq:pre] [→ => gdq:nex]
+[Use this folder => gdq:cur]:Primary [Set as default => gdq:def]
+[Cancel => gdq:cancel]:Danger

@@ -1,0 +1,7 @@
+---
+source: crates/frontend-telegram/src/commands/system/restart.rs
+expression: rendered
+---
+⧉ Can't update from here
+Updates are off, because UPDATE_URL is empty in config.toml.
+~ Heading 0+24 "⧉ Can't update from here"

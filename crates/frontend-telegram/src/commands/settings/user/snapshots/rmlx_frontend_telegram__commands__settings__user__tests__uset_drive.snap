@@ -1,0 +1,26 @@
+---
+source: crates/frontend-telegram/src/commands/settings/user/tests.rs
+expression: "page(&h, menu, data).await"
+---
+⧉ Mirror ⟩ GDrive
+Token File      None
+Drive ID        0Bxx
+Index URL       None
+Stop Duplicate  ⬠ Off
+Categories      TV
+~ Heading 0+17 "⧉ Mirror ⟩ GDrive"
+~ Blockquote { expandable: true } 18+103 "Token\u{a0}File\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} None\nDrive\u{a0}ID\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} 0Bxx\nIndex\u{a0}URL\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} None\nStop\u{a0}Duplicate\u{a0} ⬠ Off\nCategories\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} TV"
+~ Code 18+15 "Token\u{a0}File\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Italic 34+4 "None"
+~ Code 39+15 "Drive\u{a0}ID\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 55+4 "0Bxx"
+~ Code 60+15 "Index\u{a0}URL\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Italic 76+4 "None"
+~ Code 81+15 "Stop\u{a0}Duplicate\u{a0}"
+~ Italic 99+3 "Off"
+~ Code 103+15 "Categories\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 119+2 "TV"
+[Token File => userset:menu:TOKEN_PICKLE] [Drive ID => userset:menu:GDRIVE_ID]
+[Index URL => userset:menu:INDEX_URL] [Categories => userset:menu:DRIVE_CAT]
+[⬠ Stop Duplicate => userset:tog:STOP_DUPLICATE]
+[← Back => userset:page:mirror]:Primary [✕ Close => userset:close]:Danger

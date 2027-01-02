@@ -1,0 +1,15 @@
+---
+source: crates/frontend-telegram/src/commands/plugins/tests.rs
+expression: "shows(&h, SUDO, at, \"plugins:show:plugin2\").await"
+---
+⧉ plugin2 ⟩ 1.0.0
+The plugin2 plugin.
+Author  rmlx
+Tags    search
+~ Heading 0+17 "⧉ plugin2 ⟩ 1.0.0"
+~ Code 12+5 "1.0.0"
+~ Blockquote { expandable: true } 38+27 "Author\u{a0} rmlx\nTags\u{a0}\u{a0}\u{a0} search"
+~ Code 38+7 "Author\u{a0}"
+~ Code 51+7 "Tags\u{a0}\u{a0}\u{a0}"
+[Installed => plugins:dup:plugin2]:Success
+[← Back => plugins:mkt:0]:Primary [✕ Close => plugins:close]:Danger

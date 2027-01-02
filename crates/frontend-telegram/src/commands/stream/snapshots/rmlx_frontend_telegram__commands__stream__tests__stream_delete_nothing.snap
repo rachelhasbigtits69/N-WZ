@@ -1,0 +1,7 @@
+---
+source: crates/frontend-telegram/src/commands/stream/tests.rs
+expression: "run(&h, \"-d https://x.example/stream/deadbeef12\").await"
+---
+⧉ There is nothing to delete
+The link was already deleted, or its time ran out.
+~ Heading 0+28 "⧉ There is nothing to delete"

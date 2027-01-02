@@ -1,0 +1,12 @@
+---
+source: crates/frontend-telegram/src/commands/search/tests.rs
+expression: sent(first).1
+---
+⧉ Torrent search
+dune
+Choose a site.
+~ Heading 0+16 "⧉ Torrent search"
+~ Code 17+4 "dune"
+[Nyaa => torser:site:qbittorrent nyaa plugin]
+[All sites => torser:site:qbittorrent all plugin]:Primary
+[Cancel => torser:cancel]:Danger

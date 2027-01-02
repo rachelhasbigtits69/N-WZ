@@ -1,0 +1,11 @@
+---
+source: crates/frontend-telegram/src/commands/search/tests.rs
+expression: sent(first).1
+---
+⧉ Torrent search
+dune
+Where should the bot look?
+~ Heading 0+16 "⧉ Torrent search"
+~ Code 17+4 "dune"
+[Torrent sites => torser:apisearch] [qBittorrent => torser:plugin]
+[Cancel => torser:cancel]:Danger

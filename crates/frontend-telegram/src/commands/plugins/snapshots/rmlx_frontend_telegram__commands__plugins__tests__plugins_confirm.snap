@@ -1,0 +1,8 @@
+---
+source: crates/frontend-telegram/src/commands/plugins/tests.rs
+expression: "shows(&h, OWNER, *at, \"plugins:rmask:imdb\").await"
+---
+⧉ Remove imdb?
+Its folder and settings are deleted. You can't undo this.
+~ Heading 0+14 "⧉ Remove imdb?"
+[Remove => plugins:rm:imdb]:Danger [Keep it => plugins:view:imdb]

@@ -1,0 +1,27 @@
+[package]
+name = "rmlx-provider-tg-transfer"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish = false
+
+[dependencies]
+async-trait = "0.1.92"
+bytes = "1.12.2"
+futures-util = { version = "0.3.34", default-features = false, features = ["std"] }
+md-5 = "0.11.0"
+rmlx-telegram.workspace = true
+rmlx-tools.workspace = true
+rmlx-types.workspace = true
+tokio = { version = "1.54.1", features = ["fs", "io-util", "sync", "time"] }
+tokio-util = { version = "0.7.20", default-features = false }
+tracing = { version = "0.1.44", default-features = false, features = ["std"] }
+vaegram = "0.4"
+
+[lints]
+workspace = true
+
+[dev-dependencies]
+rmlx-testkit.workspace = true
+tokio = { version = "1.54.1", features = ["macros", "rt"] }
+vaegram = { version = "0.4", features = ["unstable-raw"] }

@@ -1,0 +1,7 @@
+---
+source: crates/frontend-telegram/src/testing/scenario.rs
+expression: "said(&h, \"/rmblacklist 556\", None).await[0]"
+---
+⧉ Not blocked ⟩ 556
+~ Heading 0+19 "⧉ Not blocked ⟩ 556"
+~ Code 16+3 "556"

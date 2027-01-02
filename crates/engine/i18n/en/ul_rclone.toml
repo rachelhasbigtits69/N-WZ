@@ -1,0 +1,9 @@
+# Strings for rclone uploads.
+
+[ul_rclone]
+failed = "{error}"
+no_destination = "You have no cloud folder set. Use /leech to get files here in Telegram, or set your rclone path in /usetting."
+bad_destination = "This rclone path is not right: {path}. Write it like remote:folder."
+no_files = "There is nothing to upload. Your Skip File Types setting may leave out all the files."
+same_config = "Copying needs the same rclone config for the link and the folder you copy to."
+stat_failed = "rclone could not read {path}: {error}"

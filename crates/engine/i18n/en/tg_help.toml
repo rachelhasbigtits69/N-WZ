@@ -1,0 +1,554 @@
+# Strings for /help and the command pages: topics, one line per command (also shown in Telegram's own command menu),
+# and each option with its short text, an example and the details that open on a tap. "/cmd" becomes the command
+# typed, and "{{" a "{".
+
+[help]
+title = "Help"
+not_sudo = "Only the owner and sudo users can open this."
+all = "← All commands"
+how = "How to use {cmd}"
+short = "Short forms"
+also = "Short"
+or = "Or"
+options = "Options"
+more_options = "More Options"
+examples = "Examples"
+
+[help.open]
+status = "Status"
+usetting = "My Settings"
+rss = "My Feeds"
+
+[help.topic.telegram]
+button = "Leech"
+
+[help.topic.cloud]
+button = "Mirror"
+
+[help.topic.videos]
+button = "YT-DLP"
+
+[help.topic.torrents]
+button = "Torrents"
+
+[help.topic.copy]
+button = "Clone"
+
+[help.topic.find]
+button = "Search"
+
+[help.topic.watch]
+button = "Stream"
+
+[help.topic.feeds]
+button = "RSS"
+
+[help.topic.tasks]
+button = "Tasks"
+
+[help.topic.account]
+button = "My Account"
+
+[help.topic.admin]
+button = "Owner & Sudo"
+
+[help.topic.plugins]
+button = "Plugins"
+
+[help.section]
+people = "People"
+bot = "Bot"
+files = "Files and tasks"
+
+[help.cmd]
+mirror = "Any link or file to your cloud"
+leech = "Any link or torrent to Telegram"
+qbmirror = "Torrent to your cloud with qBittorrent"
+qbleech = "Torrent to Telegram with qBittorrent"
+ytdl = "Video or music to your cloud"
+ytdlleech = "Video or music to Telegram"
+jdmirror = "File host link to your cloud with JDownloader"
+jdleech = "File host link to Telegram with JDownloader"
+nzbmirror = "Usenet file to your cloud"
+nzbleech = "Usenet file to Telegram"
+zipmirror = "Zip it, then to your cloud"
+unzipmirror = "Unpack it, then to your cloud"
+qbzipmirror = "Torrent, zipped, to your cloud"
+qbunzipmirror = "Torrent, unpacked, to your cloud"
+ytdlzip = "Video or playlist, zipped, to your cloud"
+zipleech = "Zip it, then to Telegram"
+unzipleech = "Unpack it, then to Telegram"
+qbzipleech = "Torrent, zipped, to Telegram"
+qbunzipleech = "Torrent, unpacked, to Telegram"
+ytdlzipleech = "Video or playlist, zipped, to Telegram"
+uphoster = "Upload to file hosts such as GoFile"
+seedrlink = "Turn a magnet into direct links with Seedr"
+clone = "Copy between clouds or chats, no download"
+count = "Count the files and size of a Drive folder"
+del = "Delete a file or folder from Google Drive"
+list = "Search the bot's Google Drives"
+search = "Search torrent sites"
+rss = "Follow feeds and get new items"
+status = "See all running tasks"
+cancel = "Stop a task: reply to it or add its number"
+cancelall = "Stop many tasks at once"
+forcestart = "Start a waiting task now"
+stream = "Watch a file or link in the browser"
+select = "Choose the files of a running torrent"
+category = "Choose the cloud folder of a running task"
+authorize = "Let a person or chat use the bot, -web adds the website"
+unauthorize = "Take that away again, -web only the website"
+addsudo = "Make a person sudo user (owner only)"
+rmsudo = "Remove a sudo user (owner only)"
+blacklist = "Block a person from the bot"
+rmblacklist = "Unblock a person"
+users = "See who uses the bot"
+broadcast = "Send a message to everyone who started the bot"
+ping = "Check how fast the bot answers"
+help = "See what the bot can do"
+log = "Get the bot's log"
+stats = "Server and bot numbers"
+memory = "See what uses the bot's memory"
+restart = "Restart the bot"
+restartses = "Restart the users' Telegram sessions"
+shell = "Run a command on the server (owner only)"
+audit = "See who changed what (owner only)"
+exportsession = "Make a Telegram session string"
+plugins = "Add and manage plugins"
+usetting = "Your settings: uploads, names, accounts"
+bsetting = "The bot's settings"
+ask = "Ask the AI assistant to do or explain something"
+addimage = "Add a picture to the bot's gallery"
+images = "See the picture gallery"
+weblogin = "Get a link to sign in to the website"
+login = "Unlock the bot with its password"
+gdclean = "Delete everything in a Drive folder"
+
+[help.usage]
+mirror = "reply to a link or file"
+yt = "reply to a video link"
+clone = "reply to a link"
+
+[help.example]
+mirror = "/cmd https://example.com/film.mkv"
+torrent = "/cmd magnet:?xt=urn:btih:..."
+nzb = "/cmd https://example.com/film.nzb"
+yt = "/cmd https://youtu.be/aqz-KE-bpKQ"
+clone = "/cmd https://drive.google.com/file/d/..."
+
+[help.examples_of]
+mirror = """
+New name
+/cmd link -n My film.mkv
+Unpack an archive that has a password
+/cmd link -e password
+Choose files in a torrent
+/cmd magnet -s
+The next 10 messages in one zip
+/cmd -i 10 -m Holiday -z
+A list of links, one per line (reply to it)
+/cmd -b"""
+yt = """
+Choose the quality
+/cmd link -s
+New name
+/cmd link -n My video
+A playlist as one zip
+/cmd link -z
+A list of links, one per line (reply to it)
+/cmd -b"""
+clone = """
+Drive file or folder
+/cmd https://drive.google.com/file/d/...
+One cloud folder to another
+/cmd remote:films -up other:films
+Keep two cloud folders the same
+/cmd remote:films -up other:films -sync
+100 Telegram messages into your chat A
+/cmd https://t.me/channel/1-100 -ud A"""
+
+[help.group]
+names = "Names and zip"
+torrents = "Torrents"
+many = "Many links"
+place = "Where and when"
+video = "Video and audio"
+telegram = "Telegram files"
+links = "Special links"
+quality = "Quality"
+all = "Options"
+
+[help.flag.new_name]
+button = "New name"
+use = "-n"
+about = "Save it under another name"
+example = "/cmd link -n My film.mkv"
+more = "Doesn't work with torrents."
+
+[help.flag.yt_new_name]
+button = "New name"
+use = "-n"
+about = "Save it under another name"
+example = "/cmd link -n My video"
+more = "Leave the file extension out, the bot adds it."
+
+[help.flag.extract_zip]
+button = "Zip and unpack"
+use = "-e  -z"
+about = "Unpack an archive, or zip the files"
+example = """
+/cmd link -e
+/cmd link -z"""
+more = """
+With a password: -e password or -z password.
+Both together unpack first, then zip: -e -z newpassword."""
+
+[help.flag.zip_arg]
+button = "Zip"
+use = "-z"
+about = "Put the files in one zip"
+example = "/cmd link -z"
+more = "With a password: -z password."
+
+[help.flag.join]
+button = "Join parts"
+use = "-j"
+about = "Join files that were split into parts"
+example = "/cmd link -j"
+more = """
+It works before unpacking and zipping.
+Parts in 3 messages, reply to the first: /cmd -i 3 -j -m folder
+Parts in a list of links, reply to it: /cmd -b -j -m folder"""
+
+[help.flag.name_swap]
+button = "Replace words"
+use = "-ns"
+about = "Replace or remove words in file names"
+example = "/cmd link -ns old/new | sample/"
+more = """
+Form: word/new word/s. Put | between rules.
+Leave the new word empty to remove the word. The s at the end means big and small letters matter.
+script/code/s turns script into code. tea/ /s turns tea into a space. clone removes clone.
+Rules are patterns (regex), so put \\ before these characters: \\^$.|?*+()[]{}-
+Example: \\[site\\]/mine turns [site] into mine."""
+
+[help.flag.select_files]
+button = "Choose files"
+use = "-s"
+about = "Pick files before the download starts"
+example = "/cmd magnet -s"
+more = "For torrents, JDownloader links and Usenet files."
+
+[help.flag.seed]
+button = "Seed"
+use = "-d"
+about = "Keep sharing a torrent after the upload"
+example = "/cmd magnet -d 0.7:10"
+more = """
+Form: ratio:minutes.
+-d 0.7 stops at that ratio, -d :10 stops after 10 minutes, -d 0.7:10 at whichever comes first.
+Without a number the bot's own limits are used."""
+
+[help.flag.stream]
+button = "Few at a time"
+use = "-stream"
+about = "Download and send a big torrent in small steps"
+example = "/cmd magnet -stream 3"
+more = """
+Takes 3 files, sends them, deletes them, then takes the next 3. Without a number it takes 1.
+A torrent that doesn't fit on the disk already goes this way when you leech it.
+Only for torrents to Telegram, and not with -d, -e, -z, -j, -m, -ad or -seedr."""
+
+[help.flag.seedr_arg]
+button = "Seedr"
+use = "-seedr"
+about = "Let your Seedr account fetch the torrent"
+example = "/cmd magnet -seedr"
+more = """
+Good for slow torrents, or a server where torrents are blocked.
+Works with magnet links and .torrent links.
+Add your Seedr email and password in /usetting first."""
+
+[help.flag.multi_link]
+button = "Next messages"
+use = "-i"
+about = "Do the same for the next messages too"
+example = "/cmd -i 10"
+more = "Reply to the first link or file. The number says how many messages to take."
+
+[help.flag.bulk]
+button = "List of links"
+use = "-b"
+about = "Do every link in a message or text file"
+example = "/cmd -b"
+more = """
+Reply to a text or .txt file with one link per line. A line can have its own options:
+link1 -n First film.mkv
+link2 -z -up remote:films
+Options after the command are used for all links.
+-b 5:20 takes lines 5 to 20, -b :20 the first 20, -b 5 from line 5 on.
+With -m all links share one upload place."""
+
+[help.flag.same_dir]
+button = "One folder"
+use = "-m"
+about = "Put several links in one folder, sent as one task"
+example = "/cmd -i 10 -m Holiday"
+more = """
+One link in a new folder: /cmd link -m Holiday
+A list of links: /cmd -b -m Holiday
+In a list each line can name its own folder. Lines with the same name go together:
+link1 -m films
+link2 -m films
+link3 -m music"""
+
+[help.flag.upload]
+button = "Upload place"
+use = "-up  -ud"
+about = "Send it somewhere else this time"
+example = """
+/cmd link -up remote:films
+/cmd link -ud A"""
+more = """
+Cloud
+-up gdl or -up rcl: choose with buttons
+-up remote:folder: a cloud folder, or a Google Drive folder id
+-up gd or -up rc: the bot's own Drive or cloud folder
+mtp: or mrcc: before it: your own token or cloud file from /usetting
+tp: or sa: before a Drive id: the owner's token or service accounts
+
+Telegram
+-up @name, an id, or pm for your private chat
+-up id|topic: a topic of a group
+b: before it sends as the bot, u: as the user account, h: as both by file size
+
+Named chats
+-ud A: a chat you named in /usetting, Leech, Dump Chats. Without a match you choose with buttons."""
+
+[help.flag.force_start]
+button = "Skip the line"
+use = "-f  -fd  -fu"
+about = "Start now, without waiting for other tasks"
+example = "/cmd link -f"
+more = "-fd skips only the download line, -fu only the upload line."
+
+[help.flag.rcf]
+button = "RClone flags"
+use = "-rcf"
+about = "Extra rclone settings for this task"
+example = "/cmd link -up remote:films -rcf --buffer-size:8M|--drive-starred-only"
+more = """
+Put | between flags and : between a flag and its value.
+They replace your saved flags, except --exclude.
+All flags: rclone.org/flags"""
+
+[help.flag.convert_media]
+button = "Convert"
+use = "-cv  -ca"
+about = "Change the video or audio format"
+example = """
+/cmd link -cv mp4
+/cmd link -ca mp3"""
+more = """
+Both together: -ca mp3 -cv mp4.
+Only some formats: -ca mp3 + flac ogg
+All but some formats: -cv mkv - webm flv"""
+
+[help.flag.screenshot]
+button = "Screenshots"
+use = "-ss"
+about = "Take pictures from the video"
+example = "/cmd link -ss 6"
+more = "Without a number it takes 10. A folder of videos works too."
+
+[help.flag.sample_video]
+button = "Short sample"
+use = "-sv"
+about = "Make a short sample of the video"
+example = "/cmd link -sv 70:5"
+more = """
+Form: length:part, in seconds. Here 70 seconds made of 5 second parts.
+Without numbers it makes 60 seconds of 4 second parts. -sv 70 or -sv :5 sets only one."""
+
+[help.flag.metadata]
+button = "Metadata"
+use = "-meta"
+about = "Write title, artist and more into the file"
+example = "/cmd link -meta title={{basename}|year={{year}"
+more = """
+Form: key=value|key=value. For a | inside a value write \\|.
+The bot fills these in:
+{{filename} full name, {{basename} name without extension, {{extension}
+{{year} year found in the name
+{{audiolang} and {{sublang} language of the audio or subtitles
+Different values for video, audio and subtitles: /usetting, FF Media."""
+
+[help.flag.ffmpeg_cmds]
+button = "FFmpeg"
+use = "-ff"
+about = "Run your own FFmpeg commands on the files"
+example = '/cmd link -ff ["-i mltb.mkv -c copy -c:s srt mltb.mkv"]'
+more = """
+A list of commands, without the word ffmpeg. Or the name of a list you saved: -ff subtitle
+mltb stands for the file:
+mltb.mkv only mkv files, mltb.video every video, mltb.audio every audio
+mltb as output keeps the extension, mltb.mp3 makes an mp3
+Add -del to a command to delete the original file afterwards.
+["-i mltb.audio -c:a libmp3lame -q:a 2 mltb.mp3"] turns every audio file into mp3."""
+
+[help.flag.leech_as]
+button = "File or media"
+use = "-doc  -med"
+about = "Send as plain files, or as playable media"
+example = "/cmd link -doc"
+more = ""
+
+[help.flag.thumb]
+button = "Thumbnail"
+use = "-t"
+about = "Use this picture as the cover"
+example = "/cmd link -t https://example.com/cover.jpg"
+more = "A picture link, or a link to a Telegram message with a picture. -t none sends it without a cover."
+
+[help.flag.split_size]
+button = "Part size"
+use = "-sp"
+about = "Split big files into parts of this size"
+example = "/cmd link -sp 500mb"
+more = "Use mb or gb, or a number of bytes."
+
+[help.flag.thumbnail_layout]
+button = "Picture grid"
+use = "-tl"
+about = "Make the cover from several video pictures"
+example = "/cmd link -tl 3x3"
+more = "Width x height: 3x3 is 3 pictures in a row and 3 rows."
+
+[help.flag.transmission]
+button = "Who sends it"
+use = "-bt  -ut  -hl"
+about = "Send as the bot, the user account, or both"
+example = "/cmd link -hl"
+more = """
+-bt the bot only
+-ut the user account only
+-hl both: the user account for files over 2 GB, the bot for the rest"""
+
+[help.flag.tg_links]
+button = "Telegram links"
+use = "t.me/..."
+about = "Get files from a Telegram message link"
+example = "/cmd https://t.me/channel/100-150"
+more = """
+Public chat: https://t.me/channel/100
+Private chat: https://t.me/c/1234567/100
+Private messages: tg://openmessage?user_id=123&message_id=100
+100-150 takes a range. Send the range as a message and reply to it with the command.
+Some chats need a user session, which you add in /usetting."""
+
+[help.flag.rclone_dl]
+button = "Cloud paths"
+use = "remote:path"
+about = "Download from a cloud"
+example = "/cmd remote:films/film.mkv"
+more = """
+rcl instead of a path lets you choose with buttons.
+mrcc:remote:path uses your own cloud file from /usetting."""
+
+[help.flag.user_download]
+button = "Drive account"
+use = "tp:  sa:  mtp:"
+about = "Choose which Google account downloads"
+example = "/cmd mtp:https://drive.google.com/file/d/..."
+more = """
+Put it before a Drive link or id:
+tp: the owner's token
+sa: the service accounts
+mtp: your own token from /usetting
+mrcc: your own cloud file, before remote:path"""
+
+[help.flag.dl_auth]
+button = "Password link"
+use = "-au  -ap"
+about = "User name and password of the site"
+example = "/cmd link -au name -ap password"
+more = ""
+
+[help.flag.headers]
+button = "Headers"
+use = "-h"
+about = "Send your own headers with the request"
+example = "/cmd link -h Referer: https://example.com"
+more = "For more than one: -h key: value key1: value1"
+
+[help.flag.alldebrid_arg]
+button = "AllDebrid"
+use = "-ad"
+about = "Fetch it with AllDebrid"
+example = "/cmd link -ad"
+more = """
+For file hosts, and for magnets and torrent files. A slow or dead torrent often works this way.
+Needs the AllDebrid plugin with your API key."""
+
+[help.flag.real_debrid_arg]
+button = "Real-Debrid"
+use = "-rd"
+about = "Fetch it with Real-Debrid"
+example = "/cmd link -rd"
+more = """
+Uses the bot owner's account. A torrent it doesn't have ready goes to the normal torrent engine.
+Without -rd a torrent is never sent there. Needs the Real-Debrid plugin with an API key."""
+
+[help.flag.qual]
+button = "Quality"
+use = "-s"
+about = "Choose the quality with buttons"
+example = "/cmd link -s"
+more = "For when a default quality is saved, or for many links at once."
+
+[help.flag.yt_opt]
+button = "YT-DLP options"
+use = "-opt"
+about = "Any yt-dlp option for this task"
+example = '/cmd link -opt {"format": "bv*+ba/b", "writesubtitles": True}'
+more = """
+{"playliststart": 10} starts a playlist at number 10
+{"matchtitle": "S13"} takes only titles with S13
+{"live_from_start": True} records a live video from its start
+{"download_ranges": [{"start_time": 0, "end_time": 10}]} takes only the first 10 seconds
+All options: github.com/yt-dlp/yt-dlp, file yt_dlp/YoutubeDL.py"""
+
+[help.flag.gdrive]
+button = "Google Drive"
+use = "-up"
+about = "Copy a Drive file or folder"
+example = "/cmd https://drive.google.com/file/d/... -up gdl"
+more = """
+Also takes GDToT, FilePress, FileBee, AppDrive and GDFlix links.
+gdl lets you choose with buttons, gd is the bot's own folder, or write a folder id.
+Put this before a link or id to choose the account: tp: owner's token, sa: service accounts, mtp: your own token."""
+
+[help.flag.rclone_cl]
+button = "Other clouds"
+use = "remote:path"
+about = "Copy between rclone clouds"
+example = "/cmd remote:films -up other:films"
+more = """
+rcl lets you choose with buttons, rc is the bot's own path.
+mrcc: before a path uses your own cloud file from /usetting.
+-sync makes the second folder the same as the first.
+-rcf --flag:value|--flag adds rclone flags."""
+
+[help.flag.tg_clone]
+button = "Telegram chats"
+use = "-ud"
+about = "Copy messages into one or more chats"
+example = "/cmd https://t.me/channel/55-90 -ud A B"
+more = """
+-ud your named chats, ids, @names or id|topic, with spaces between. Without it your saved chats are used.
+-ct doc, med or all: only files, only media, or everything
+-ex mkv srt: leave these file types out
+-mn and -xn: keep or leave out names that match a pattern. -mc and -xc do the same with captions
+-fwd: forward instead of copy. Keeps "forwarded from" and is much faster for many messages
+Chats that forbid copying are skipped, and the report tells you what to fetch with /leech.
+One task copies up to CLONE_TG_LIMIT messages (10000 unless the owner changed it)."""

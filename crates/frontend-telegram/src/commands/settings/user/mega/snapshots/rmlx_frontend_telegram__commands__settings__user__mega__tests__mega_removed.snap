@@ -1,0 +1,15 @@
+---
+source: crates/frontend-telegram/src/commands/settings/user/mega/tests.rs
+expression: removed
+---
+⧉ Mirror ⟩ MEGA
+Email     None
+Password  None
+~ Heading 0+15 "⧉ Mirror ⟩ MEGA"
+~ Blockquote { expandable: true } 16+29 "Email\u{a0}\u{a0}\u{a0}\u{a0} None\nPassword\u{a0} None"
+~ Code 16+9 "Email\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Italic 26+4 "None"
+~ Code 31+9 "Password\u{a0}"
+~ Italic 41+4 "None"
+[Email => userset:menu:MEGA_EMAIL]
+[← Back => userset:page:mirror]:Primary [✕ Close => userset:close]:Danger

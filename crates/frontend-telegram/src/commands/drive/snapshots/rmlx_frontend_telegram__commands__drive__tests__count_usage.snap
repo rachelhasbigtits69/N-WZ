@@ -1,0 +1,10 @@
+---
+source: crates/frontend-telegram/src/commands/drive/tests.rs
+expression: rendered
+---
+⧉ Google Drive count
+See how big a file or folder is and what it holds. Send its link, or reply to a message that has one.
+/count https://drive.google.com/drive/folders/1AbC
+~ Heading 0+20 "⧉ Google Drive count"
+~ Pre("") 123+50 "/count https://drive.google.com/drive/folders/1AbC"
+[← All commands => run:cmd:help]:Primary

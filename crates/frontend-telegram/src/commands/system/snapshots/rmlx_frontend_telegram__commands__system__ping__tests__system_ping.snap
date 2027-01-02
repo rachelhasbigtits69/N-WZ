@@ -1,0 +1,6 @@
+---
+source: crates/frontend-telegram/src/commands/system/ping.rs
+expression: pong
+---
+⧉ Pong ⟩ 0 ms
+~ Heading 0+13 "⧉ Pong ⟩ 0 ms"

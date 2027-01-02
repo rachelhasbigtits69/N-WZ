@@ -1,0 +1,8 @@
+---
+source: crates/frontend-telegram/src/commands/tasks/cancel/tests.rs
+expression: text(&sent)
+---
+⧉ Cancel tasks ⟩ your own
+~ Heading 0+25 "⧉ Cancel tasks ⟩ your own"
+[Download queue => cancelall:ms:QD:m] [All tasks => cancelall:ms:ALL:m]
+[✕ Close => cancelall:close]:Danger

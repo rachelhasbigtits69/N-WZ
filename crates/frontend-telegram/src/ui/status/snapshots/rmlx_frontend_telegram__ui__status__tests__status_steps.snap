@@ -1,0 +1,133 @@
+---
+source: crates/frontend-telegram/src/ui/status/tests.rs
+expression: r
+---
+⧉ Tasks ⟩ 31
+29. file-29.mkv
+❯ ━━━━──────────── 30%
+❯ Status  Downloading
+❯ Done    300 of 1000 MB
+❯ User    User
+Speed    5 MB/s
+ETA      2m 20s
+Past     1m 30s
+Engine   Aria2 v1.37.0
+Mode     Leech
+Upload   Telegram
+UserID   9001
+Task ID  29
+Cancel
+30. file-30.mkv
+❯ ━━━━──────────── 30%
+❯ Status  Downloading
+❯ Done    300 of 1000 MB
+❯ User    User
+Speed    5 MB/s
+ETA      2m 20s
+Past     1m 30s
+Engine   Aria2 v1.37.0
+Mode     Leech
+Upload   Telegram
+UserID   9001
+Task ID  30
+Cancel
+31. file-31.mkv
+❯ ━━━━──────────── 30%
+❯ Status  Downloading
+❯ Done    300 of 1000 MB
+❯ User    User
+Speed    5 MB/s
+ETA      2m 20s
+Past     1m 30s
+Engine   Aria2 v1.37.0
+Mode     Leech
+Upload   Telegram
+UserID   9001
+Task ID  31
+Cancel
+CPU: 12%  |  FREE: 120 GB
+RAM: 38%  |  UPTM: 1h 30m
+DL: 155 MB/s  |  UL: 0 B/s
+⮚ Pages moved by ← and →: 4
+~ Heading 0+12 "⧉ Tasks ⟩ 31"
+~ Bold 13+15 "29. file-29.mkv"
+~ Code 29+18 "❯\u{a0}━━━━────────────"
+~ Bold 48+3 "30%"
+~ Code 52+9 "❯\u{a0}Status\u{a0}"
+~ Link("https://t.me/c/1234567890/55") 62+11 "Downloading"
+~ Bold 62+11 "Downloading"
+~ Code 74+9 "❯\u{a0}Done\u{a0}\u{a0}\u{a0}"
+~ Code 99+9 "❯\u{a0}User\u{a0}\u{a0}\u{a0}"
+~ Mention(9001) 109+4 "User"
+~ Bold 109+4 "User"
+~ Blockquote { expandable: true } 114+129 "Speed\u{a0}\u{a0}\u{a0} 5 MB/s\nETA\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} 2m 20s\nPast\u{a0}\u{a0}\u{a0}\u{a0} 1m 30s\nEngine\u{a0}\u{a0} Aria2 v1.37.0\nMode\u{a0}\u{a0}\u{a0}\u{a0} Leech\nUpload\u{a0}\u{a0} Telegram\nUserID\u{a0}\u{a0} 9001\nTask\u{a0}ID\u{a0} 29"
+~ Code 114+8 "Speed\u{a0}\u{a0}\u{a0}"
+~ Bold 123+6 "5 MB/s"
+~ Code 130+8 "ETA\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 146+8 "Past\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 162+8 "Engine\u{a0}\u{a0}"
+~ Code 185+8 "Mode\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 200+8 "Upload\u{a0}\u{a0}"
+~ Code 218+8 "UserID\u{a0}\u{a0}"
+~ Code 227+4 "9001"
+~ Code 232+8 "Task\u{a0}ID\u{a0}"
+~ Code 241+2 "29"
+~ Tap(Callback(Data { area: "status", action: "x", args: "29" }), Danger) 244+6 "Cancel"
+~ Bold 251+15 "30. file-30.mkv"
+~ Code 267+18 "❯\u{a0}━━━━────────────"
+~ Bold 286+3 "30%"
+~ Code 290+9 "❯\u{a0}Status\u{a0}"
+~ Link("https://t.me/c/1234567890/55") 300+11 "Downloading"
+~ Bold 300+11 "Downloading"
+~ Code 312+9 "❯\u{a0}Done\u{a0}\u{a0}\u{a0}"
+~ Code 337+9 "❯\u{a0}User\u{a0}\u{a0}\u{a0}"
+~ Mention(9001) 347+4 "User"
+~ Bold 347+4 "User"
+~ Blockquote { expandable: true } 352+129 "Speed\u{a0}\u{a0}\u{a0} 5 MB/s\nETA\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} 2m 20s\nPast\u{a0}\u{a0}\u{a0}\u{a0} 1m 30s\nEngine\u{a0}\u{a0} Aria2 v1.37.0\nMode\u{a0}\u{a0}\u{a0}\u{a0} Leech\nUpload\u{a0}\u{a0} Telegram\nUserID\u{a0}\u{a0} 9001\nTask\u{a0}ID\u{a0} 30"
+~ Code 352+8 "Speed\u{a0}\u{a0}\u{a0}"
+~ Bold 361+6 "5 MB/s"
+~ Code 368+8 "ETA\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 384+8 "Past\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 400+8 "Engine\u{a0}\u{a0}"
+~ Code 423+8 "Mode\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 438+8 "Upload\u{a0}\u{a0}"
+~ Code 456+8 "UserID\u{a0}\u{a0}"
+~ Code 465+4 "9001"
+~ Code 470+8 "Task\u{a0}ID\u{a0}"
+~ Code 479+2 "30"
+~ Tap(Callback(Data { area: "status", action: "x", args: "30" }), Danger) 482+6 "Cancel"
+~ Bold 489+15 "31. file-31.mkv"
+~ Code 505+18 "❯\u{a0}━━━━────────────"
+~ Bold 524+3 "30%"
+~ Code 528+9 "❯\u{a0}Status\u{a0}"
+~ Link("https://t.me/c/1234567890/55") 538+11 "Downloading"
+~ Bold 538+11 "Downloading"
+~ Code 550+9 "❯\u{a0}Done\u{a0}\u{a0}\u{a0}"
+~ Code 575+9 "❯\u{a0}User\u{a0}\u{a0}\u{a0}"
+~ Mention(9001) 585+4 "User"
+~ Bold 585+4 "User"
+~ Blockquote { expandable: true } 590+129 "Speed\u{a0}\u{a0}\u{a0} 5 MB/s\nETA\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} 2m 20s\nPast\u{a0}\u{a0}\u{a0}\u{a0} 1m 30s\nEngine\u{a0}\u{a0} Aria2 v1.37.0\nMode\u{a0}\u{a0}\u{a0}\u{a0} Leech\nUpload\u{a0}\u{a0} Telegram\nUserID\u{a0}\u{a0} 9001\nTask\u{a0}ID\u{a0} 31"
+~ Code 590+8 "Speed\u{a0}\u{a0}\u{a0}"
+~ Bold 599+6 "5 MB/s"
+~ Code 606+8 "ETA\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 622+8 "Past\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 638+8 "Engine\u{a0}\u{a0}"
+~ Code 661+8 "Mode\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 676+8 "Upload\u{a0}\u{a0}"
+~ Code 694+8 "UserID\u{a0}\u{a0}"
+~ Code 703+4 "9001"
+~ Code 708+8 "Task\u{a0}ID\u{a0}"
+~ Code 717+2 "31"
+~ Tap(Callback(Data { area: "status", action: "x", args: "31" }), Danger) 720+6 "Cancel"
+~ Blockquote { expandable: true } 727+78 "CPU: 12%  |  FREE: 120 GB\nRAM: 38%  |  UPTM: 1h 30m\nDL: 155 MB/s  |  UL: 0 B/s"
+~ Bold 727+4 "CPU:"
+~ Bold 740+5 "FREE:"
+~ Bold 753+4 "RAM:"
+~ Bold 766+5 "UPTM:"
+~ Bold 779+3 "DL:"
+~ Bold 796+3 "UL:"
+~ Italic 808+25 "Pages moved by ← and →: 4"
+[← => status:pre] [8/8 => status:ref] [→ => status:nex]
+[⟳ Refresh => status:ref]:Primary [Tasks Info => status:ov]
+[Downloading => status:st:DL]
+[1 => status:ps:1] [2 => status:ps:2] [4 => status:ps:4]:Success [6 => status:ps:6] [8 => status:ps:8] [10 => status:ps:10] [15 => status:ps:15]

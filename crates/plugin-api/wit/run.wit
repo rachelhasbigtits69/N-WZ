@@ -1,0 +1,42 @@
+// Runs a tool the owner approved (`run:<tool>`). `spawn`: runs it with text or file arguments (a file is passed as
+// its path), reads its progress as `progress-spec` says, and returns its exit code and output.
+
+/// Programs on the bot's machine that the owner approved, each a `run:` permission. There is no shell.
+interface run {
+    use types.{error, file-handle, progress-spec};
+
+    /// One argument.
+    variant arg {
+        /// Text. It is refused when it, or the part after its first `=`, is a path with `..` or an absolute path
+        /// outside the plugin's folders.
+        text(string),
+        /// An open file. The program gets its path. Open it for reading to let the program read it, or for writing to
+        /// let the program write it.
+        file(file-handle),
+    }
+
+    /// How a program ended.
+    record output {
+        /// The exit code, or -1 when a signal ended it. Not 0 is no error here: check it.
+        code: s32,
+        /// What it printed, line by line. Bytes that are not UTF-8 are replaced.
+        stdout: list<u8>,
+        /// The last 64 KiB of its error output.
+        stderr: list<u8>,
+    }
+
+    /// Runs a program and waits for its end.
+    ///
+    /// - `tool`: its name, without a path. The plugin needs `run:` with this name, and `requires` should list it.
+    /// - `args`: the arguments, passed as they are.
+    /// - `progress`: how to read the program's progress.
+    /// - `timeout-ms`: when to stop it, 48 hours when none.
+    ///
+    /// It starts in the task folder if `fs:task` is granted and there is a task, else in the plugin's data folder. Its
+    /// environment has none of the bot's variables.
+    ///
+    /// A program that ran is a success, whatever its code. Fails with `refused` for a missing permission or a path
+    /// outside the folders, with `not-found` when the program isn't installed, with `timeout`, with `too-large` when it
+    /// prints over 16 MiB, and with `failed` when it can't start or the pattern in `progress` is no regular expression.
+    spawn: func(tool: string, args: list<arg>, progress: progress-spec, timeout-ms: option<u32>) -> result<output, error>;
+}

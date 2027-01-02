@@ -1,0 +1,6 @@
+---
+source: crates/frontend-telegram/src/prompt.rs
+expression: "render(&tr, PromptId(4), &choose)"
+---
+Yes
+[720p => prompt:ch:4:0] [1080p => prompt:ch:4:1]

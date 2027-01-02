@@ -1,0 +1,7 @@
+---
+source: crates/frontend-telegram/src/commands/stream/tests.rs
+expression: "ready(\"BASE_URL = \\\"https://x.example\\\"\", \"\").await"
+---
+⧉ Streaming is not set up
+The bot's owner needs to add STREAM_TOKENS or HELPER_TOKENS in /bsetting and restart the bot.
+~ Heading 0+25 "⧉ Streaming is not set up"

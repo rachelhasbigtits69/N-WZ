@@ -1,0 +1,36 @@
+---
+source: crates/frontend-telegram/src/commands/stream/tests.rs
+expression: "run(&h, \"https://t.me/c/1234/1-25\", None).await"
+---
+⧉ Your links are ready
+File01.mkv
+325 KB
+These are the first 20. Add -pl to get all of them on one page.
+Files     25 of 25
+Asked by  u101
+~ Heading 0+22 "⧉ Your links are ready"
+~ Code 23+10 "File01.mkv"
+~ Blockquote { expandable: true } 105+33 "Files\u{a0}\u{a0}\u{a0}\u{a0} 25 of 25\nAsked\u{a0}by\u{a0} u101"
+~ Code 105+9 "Files\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 124+9 "Asked\u{a0}by\u{a0}"
+~ Mention(101) 134+4 "u101"
+[File01.mkv -> https://x.example/xstrm/<token>] [Download -> https://x.example/dl/<token>]
+[File02.mkv -> https://x.example/xstrm/<token>] [Download -> https://x.example/dl/<token>]
+[File03.mkv -> https://x.example/xstrm/<token>] [Download -> https://x.example/dl/<token>]
+[File04.mkv -> https://x.example/xstrm/<token>] [Download -> https://x.example/dl/<token>]
+[File05.mkv -> https://x.example/xstrm/<token>] [Download -> https://x.example/dl/<token>]
+[File06.mkv -> https://x.example/xstrm/<token>] [Download -> https://x.example/dl/<token>]
+[File07.mkv -> https://x.example/xstrm/<token>] [Download -> https://x.example/dl/<token>]
+[File08.mkv -> https://x.example/xstrm/<token>] [Download -> https://x.example/dl/<token>]
+[File09.mkv -> https://x.example/xstrm/<token>] [Download -> https://x.example/dl/<token>]
+[File10.mkv -> https://x.example/xstrm/<token>] [Download -> https://x.example/dl/<token>]
+[File11.mkv -> https://x.example/xstrm/<token>] [Download -> https://x.example/dl/<token>]
+[File12.mkv -> https://x.example/xstrm/<token>] [Download -> https://x.example/dl/<token>]
+[File13.mkv -> https://x.example/xstrm/<token>] [Download -> https://x.example/dl/<token>]
+[File14.mkv -> https://x.example/xstrm/<token>] [Download -> https://x.example/dl/<token>]
+[File15.mkv -> https://x.example/xstrm/<token>] [Download -> https://x.example/dl/<token>]
+[File16.mkv -> https://x.example/xstrm/<token>] [Download -> https://x.example/dl/<token>]
+[File17.mkv -> https://x.example/xstrm/<token>] [Download -> https://x.example/dl/<token>]
+[File18.mkv -> https://x.example/xstrm/<token>] [Download -> https://x.example/dl/<token>]
+[File19.mkv -> https://x.example/xstrm/<token>] [Download -> https://x.example/dl/<token>]
+[File20.mkv -> https://x.example/xstrm/<token>] [Download -> https://x.example/dl/<token>]

@@ -1,0 +1,1 @@
+import{n,r}from"./B3UJv6nq.js";import{u as e}from"./B6osuMbf.js";var t={name:`arrow-down-to-line`,size:24,node:[[`path`,{d:`M12 17V3`}],[`path`,{d:`m6 11 6 6 6-6`}],[`path`,{d:`M19 21H5`}]]};t.node;var i=new Set([`$$slots`,`$$events`,`$$legacy`]);function a(a,o){let s=n(o,i);e(a,r(()=>s,{get icon(){return t}}))}export{a as t};

@@ -1,0 +1,11 @@
+---
+source: crates/frontend-telegram/src/commands/settings/bot/nzb/tests.rs
+expression: page
+---
+⧉ SABnzbd options
+Tap an option to see its value.
+~ Heading 0+17 "⧉ SABnzbd options"
+[bandwidth max => botset:nzb:ov:bandwidth_max] [unwanted extensions => botset:nzb:ov:unwanted_extensions]
+[Change options => botset:nzb:p:0:e]:Primary [Servers => botset:nzb:srv:0:v]
+[Sync => botset:nzb:sync]
+[← Back => botset:root]:Primary [✕ Close => botset:close]:Danger

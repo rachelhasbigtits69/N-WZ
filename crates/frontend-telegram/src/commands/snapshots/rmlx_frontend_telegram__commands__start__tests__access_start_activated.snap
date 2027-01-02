@@ -1,0 +1,15 @@
+---
+source: crates/frontend-telegram/src/commands/start.rs
+expression: "rendered.to_string().replace(&token.to_string(), \"<token>\")"
+---
+⧉ You're in
+You can use the bot now.
+Lasts  1h
+Pass   <token>
+~ Heading 0+11 "⧉ You're in"
+~ Blockquote { expandable: true } 37+49 "Lasts\u{a0} 1h\nPass\u{a0}\u{a0} <token>"
+~ Code 37+6 "Lasts\u{a0}"
+~ Code 47+6 "Pass\u{a0}\u{a0}"
+~ Code 54+32 "<token>"
+[Confirmed => start:pass:activated]:Success
+[Source -> https://github.com/SilentDemonSD/RMLX] [Updates -> https://t.me/WZMLX_Updates]

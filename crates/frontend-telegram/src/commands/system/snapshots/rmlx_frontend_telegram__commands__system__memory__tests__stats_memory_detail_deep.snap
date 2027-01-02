@@ -1,0 +1,18 @@
+---
+source: crates/frontend-telegram/src/commands/system/memory.rs
+expression: "sent(&h.fake.take()[1]).1"
+---
+⧉ What the bot holds
+Tasks             0
+Waiting events    0
+Telegram clients  3
+User sessions     1
+Stored files      0
+~ Heading 0+20 "⧉ What the bot holds"
+~ Blockquote { expandable: true } 21+99 "Tasks\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} 0\nWaiting\u{a0}events\u{a0}\u{a0}\u{a0} 0\nTelegram\u{a0}clients\u{a0} 3\nUser\u{a0}sessions\u{a0}\u{a0}\u{a0}\u{a0} 1\nStored\u{a0}files\u{a0}\u{a0}\u{a0}\u{a0}\u{a0} 0"
+~ Code 21+17 "Tasks\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 41+17 "Waiting\u{a0}events\u{a0}\u{a0}\u{a0}"
+~ Code 61+17 "Telegram\u{a0}clients\u{a0}"
+~ Code 81+17 "User\u{a0}sessions\u{a0}\u{a0}\u{a0}\u{a0}"
+~ Code 101+17 "Stored\u{a0}files\u{a0}\u{a0}\u{a0}\u{a0}\u{a0}"
+[← Back => memory:main]:Primary [✕ Close => memory:close]:Danger

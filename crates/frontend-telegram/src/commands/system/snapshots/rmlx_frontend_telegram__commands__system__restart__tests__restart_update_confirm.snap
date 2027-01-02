@@ -1,0 +1,8 @@
+---
+source: crates/frontend-telegram/src/commands/system/restart.rs
+expression: menu
+---
+⧉ Update available
+Update RMLX from 1.2.3 to 9.0.0? The bot restarts after it.
+~ Heading 0+18 "⧉ Update available"
+[Update => restart:update:9.0.0]:Success [Back out => restart:cancel]

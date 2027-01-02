@@ -1,0 +1,29 @@
+{
+    "name": "rmlx-site",
+    "private": true,
+    "type": "module",
+    "imports": {
+        "#lib/*": "./src/lib/*"
+    },
+    "scripts": {
+        "dev": "vite dev",
+        "build": "vite build && node scripts/embed.js",
+        "check": "svelte-kit sync && svelte-check --fail-on-warnings"
+    },
+    "devDependencies": {
+        "@lucide/svelte": "^1.98.0",
+        "@sveltejs/adapter-static": "^4.0.2",
+        "@sveltejs/kit": "^3.7.0",
+        "@sveltejs/vite-plugin-svelte": "^7.4.0",
+        "@tailwindcss/vite": "^4.3.5",
+        "bits-ui": "^2.24.5",
+        "svelte": "^5.64.0",
+        "svelte-check": "^4.8.2",
+        "tailwindcss": "^4.3.5",
+        "typescript": "^6.0.3",
+        "vite": "^8.4.6"
+    },
+    "overrides": {
+        "@sveltejs/kit": "$@sveltejs/kit"
+    }
+}

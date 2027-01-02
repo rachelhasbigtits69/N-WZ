@@ -1,0 +1,6 @@
+---
+source: crates/frontend-telegram/src/commands/system/restart.rs
+expression: rendered
+---
+⧉ RMLX 1.2.3 is the latest release
+~ Heading 0+34 "⧉ RMLX 1.2.3 is the latest release"

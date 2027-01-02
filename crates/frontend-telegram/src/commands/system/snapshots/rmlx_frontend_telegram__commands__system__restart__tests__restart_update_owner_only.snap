@@ -1,0 +1,5 @@
+---
+source: crates/frontend-telegram/src/commands/system/restart.rs
+expression: rendered
+---
+Only the owner can do this.
