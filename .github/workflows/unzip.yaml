@@ -1,4 +1,4 @@
-name: Unzip and Commit to New Branch
+name: Extract ZIP and Replace Branch Contents
 
 on:
   push:
@@ -12,25 +12,42 @@ jobs:
       contents: write
 
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout repository
+        uses: actions/checkout@v4
 
-      - name: Create and switch to new branch
+      - name: Backup ZIP files
+        run: |
+          mkdir -p "$RUNNER_TEMP/archives"
+
+          find . -type f -iname '*.zip' -print0 |
+          while IFS= read -r -d '' file; do
+            cp --parents "$file" "$RUNNER_TEMP/archives/"
+          done
+
+          echo "ZIP files backed up:"
+          find "$RUNNER_TEMP/archives" -type f
+
+      - name: Switch to extracted-files branch
         run: |
           git checkout -B extracted-files
 
-      - name: Remove all existing repository files
+      - name: Clear existing repository contents
         run: |
-          git rm -rf .
-          # Also remove untracked files and directories, preserving .git
-          find . -mindepth 1 -maxdepth 1 ! -name '.git' -exec rm -rf {} +
+          git rm -rf . || true
 
-      - name: Extract ZIP contents into repository root
+          find . -mindepth 1 -maxdepth 1 \
+            ! -name '.git' -exec rm -rf {} +
+
+      - name: Extract all ZIP files
         run: |
-          for z in *.zip; do
-            [ -f "$z" ] || continue
-            unzip -o "$z" -d .
-            rm -f "$z"
+          find "$RUNNER_TEMP/archives" -type f -iname '*.zip' -print0 |
+          while IFS= read -r -d '' zipfile; do
+            echo "Extracting: $zipfile"
+            unzip -o "$zipfile" -d .
           done
+
+          echo "Extracted repository contents:"
+          find . -maxdepth 4 -type f | sort
 
       - name: Commit and push
         run: |
@@ -38,6 +55,9 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
           git add -A
-          git commit -m "Replace repository with extracted ZIP contents"
+
+          if ! git diff --cached --quiet; then
+            git commit -m "Replace repository with extracted ZIP contents"
+          fi
 
           git push -u origin extracted-files --force
