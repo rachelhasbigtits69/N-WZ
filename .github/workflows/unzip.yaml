@@ -1,55 +1,95 @@
-name: Extract ZIP and Replace Branch Contents
+
+name: Extract ZIP into Repository Root
 
 on:
   push:
     paths:
       - '**.zip'
 
+permissions:
+  contents: write
+
 jobs:
   extract:
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
 
     steps:
-      - name: Checkout repository
+      - name: Checkout current branch
         uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+          fetch-depth: 0
 
-      - name: Backup ZIP files
+      - name: Backup ZIP archives and workflow files
+        shell: bash
         run: |
-          mkdir -p "$RUNNER_TEMP/archives"
+          mkdir -p "$RUNNER_TEMP/zip-backup"
 
           find . -type f -iname '*.zip' -print0 |
           while IFS= read -r -d '' file; do
-            cp --parents "$file" "$RUNNER_TEMP/archives/"
+            cp --parents "$file" "$RUNNER_TEMP/zip-backup/"
           done
 
-          echo "ZIP files backed up:"
-          find "$RUNNER_TEMP/archives" -type f
+          if [ -d .github/workflows ]; then
+            mkdir -p "$RUNNER_TEMP/workflows"
+            cp -a .github/workflows/. "$RUNNER_TEMP/workflows/"
+          fi
 
-      - name: Switch to extracted-files branch
+          echo "ZIP archives found:"
+          find "$RUNNER_TEMP/zip-backup" -type f
+
+      - name: Remove old repository contents
+        shell: bash
         run: |
-          git checkout -B extracted-files
-
-      - name: Clear existing repository contents
-        run: |
-          git rm -rf . || true
-
           find . -mindepth 1 -maxdepth 1 \
             ! -name '.git' -exec rm -rf {} +
 
-      - name: Extract all ZIP files
+      - name: Extract ZIP and remove wrapper folder
+        shell: bash
         run: |
-          find "$RUNNER_TEMP/archives" -type f -iname '*.zip' -print0 |
+          set -e
+          shopt -s nullglob dotglob
+
+          count=0
+
           while IFS= read -r -d '' zipfile; do
+            count=$((count + 1))
+            temp="$RUNNER_TEMP/extract-$count"
+
+            mkdir -p "$temp"
             echo "Extracting: $zipfile"
-            unzip -o "$zipfile" -d .
-          done
 
-          echo "Extracted repository contents:"
-          find . -maxdepth 4 -type f | sort
+            unzip -q -o "$zipfile" -d "$temp"
 
-      - name: Commit and push
+            entries=("$temp"/*)
+
+            if [ "${#entries[@]}" -eq 1 ] && [ -d "${entries[0]}" ]; then
+              source_dir="${entries[0]}"
+              echo "Removing wrapper folder: $(basename "$source_dir")"
+            else
+              source_dir="$temp"
+            fi
+
+            cp -a "$source_dir/." .
+
+          done < <(find "$RUNNER_TEMP/zip-backup" -type f -iname '*.zip' -print0)
+
+          if [ "$count" -eq 0 ]; then
+            echo "ERROR: No ZIP files found"
+            exit 1
+          fi
+
+          # Restore GitHub Actions workflow files
+          if [ -d "$RUNNER_TEMP/workflows" ]; then
+            mkdir -p .github/workflows
+            cp -a "$RUNNER_TEMP/workflows/." .github/workflows/
+          fi
+
+          echo "Final repository files:"
+          find . -maxdepth 3 -type f -not -path './.git/*' | sort
+
+      - name: Commit extracted contents
+        shell: bash
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -57,7 +97,8 @@ jobs:
           git add -A
 
           if ! git diff --cached --quiet; then
-            git commit -m "Replace repository with extracted ZIP contents"
+            git commit -m "Extract ZIP contents into repository root"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          else
+            echo "No changes to commit"
           fi
-
-          git push -u origin extracted-files --force
